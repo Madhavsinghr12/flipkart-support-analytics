@@ -1,0 +1,1601 @@
+order_id,customer_id,customer_city,product_category,order_date,promised_delivery_date,actual_delivery_date,order_amount,order_status,delivery_delay_days,refund_count,total_refund_amount,pending_or_failed_refund_count,complaint_count,open_complaint_count,delayed_over_3_days,refund_needs_attention,repeated_complaints,signal_count,support_priority
+FKO000835,CUS00185,Indore,Appliances,2026-07-10,2026-07-17,2026-07-21,42906,Delivered,4.0,3,50985,2,2,2,True,True,True,3,High
+FKO001193,CUS00040,Mumbai,Sports,2026-04-01,2026-04-08,2026-04-15,11614,Delivered,7.0,4,36360,2,2,0,True,True,True,3,High
+FKO000852,CUS00735,Jaipur,Fashion,2026-03-04,2026-03-12,2026-03-16,55663,Delivered,4.0,2,30873,1,2,1,True,True,True,3,High
+FKO000247,CUS00486,Kolkata,Sports,2026-05-26,2026-06-03,2026-06-08,13010,Delivered,5.0,2,25666,2,4,2,True,True,True,3,High
+FKO000586,CUS00190,Indore,Appliances,2026-06-20,2026-06-25,2026-06-29,3350,Delivered,4.0,2,23670,2,2,1,True,True,True,3,High
+FKO000987,CUS00013,Mumbai,Beauty,2026-02-15,2026-02-17,2026-02-22,37575,Delivered,5.0,1,21609,1,2,1,True,True,True,3,High
+FKO001420,CUS00273,Pune,Electronics,2026-07-06,2026-07-09,2026-07-14,53867,Delivered,5.0,1,20953,1,2,0,True,True,True,3,High
+FKO000912,CUS00353,Hyderabad,Sports,2026-02-04,2026-02-10,2026-02-14,28343,Delivered,4.0,1,15306,1,2,0,True,True,True,3,High
+FKO001404,CUS00264,Chennai,Fashion,2026-02-19,2026-02-24,2026-03-06,33433,Delivered,10.0,2,13387,1,2,0,True,True,True,3,High
+FKO000591,CUS00341,Pune,Beauty,2026-07-31,2026-08-04,2026-08-14,61416,Delivered,10.0,2,12866,2,2,1,True,True,True,3,High
+FKO001090,CUS00368,Hyderabad,Grocery,2026-02-20,2026-02-26,2026-03-08,35373,Delivered,10.0,2,12548,1,2,1,True,True,True,3,High
+FKO000787,CUS00066,Jaipur,Beauty,2026-04-14,2026-04-19,2026-04-23,4147,Delivered,4.0,1,12457,1,3,1,True,True,True,3,High
+FKO000859,CUS00089,Mumbai,Electronics,2026-02-09,2026-02-17,2026-02-24,52734,Delivered,7.0,2,10657,1,2,1,True,True,True,3,High
+FKO000753,CUS00252,Jaipur,Beauty,2026-04-26,2026-05-01,2026-05-05,7768,Delivered,4.0,2,10173,1,3,1,True,True,True,3,High
+FKO001175,CUS00627,Chennai,Beauty,2026-02-08,2026-02-15,2026-02-22,14977,Delivered,7.0,1,10097,1,5,1,True,True,True,3,High
+FKO000213,CUS00649,Mumbai,Fashion,2026-04-20,2026-04-26,2026-05-03,10300,Delivered,7.0,1,9591,1,2,1,True,True,True,3,High
+FKO000036,CUS00062,Pune,Beauty,2026-03-31,2026-04-05,2026-04-12,51248,Delivered,7.0,1,8391,1,2,0,True,True,True,3,High
+FKO001010,CUS00627,Kolkata,Books,2026-04-15,2026-04-22,2026-04-29,35616,Delivered,7.0,1,7350,1,2,0,True,True,True,3,High
+FKO000685,CUS00702,Mumbai,Books,2026-03-26,2026-03-28,2026-04-02,26733,Delivered,5.0,1,6586,1,4,2,True,True,True,3,High
+FKO001182,CUS00721,Ahmedabad,Grocery,2026-03-07,2026-03-11,2026-03-15,45644,Delivered,4.0,1,5183,1,2,0,True,True,True,3,High
+FKO000212,CUS00015,Ahmedabad,Grocery,2026-05-03,2026-05-10,2026-05-20,10210,Delivered,10.0,2,4343,1,2,0,True,True,True,3,High
+FKO000879,CUS00213,Bengaluru,Sports,2026-07-07,2026-07-13,2026-07-20,15277,Delivered,7.0,1,4250,1,2,0,True,True,True,3,High
+FKO000592,CUS00369,Ahmedabad,Electronics,2026-01-17,2026-01-23,2026-01-28,37483,Delivered,5.0,1,1678,1,2,0,True,True,True,3,High
+FKO000311,CUS00423,Jaipur,Sports,2026-04-20,2026-04-24,2026-04-22,34642,Delivered,-2.0,5,49119,2,2,0,False,True,True,2,High
+FKO001539,CUS00216,Kolkata,Books,2026-08-17,2026-08-24,2026-08-28,30826,Delivered,4.0,3,43720,1,0,0,True,True,False,2,High
+FKO000727,CUS00611,Bengaluru,Fashion,2026-07-12,2026-07-19,2026-07-26,55208,Delivered,7.0,3,40927,1,1,0,True,True,False,2,High
+FKO000249,CUS00368,Ahmedabad,Fashion,2026-01-23,2026-01-27,,49067,Delivered,,2,39957,2,3,1,False,True,True,2,High
+FKO000569,CUS00115,Pune,Home & Kitchen,2026-07-17,2026-07-20,2026-07-27,53528,Delivered,7.0,3,39748,1,0,0,True,True,False,2,High
+FKO001150,CUS00274,Hyderabad,Books,2026-01-11,2026-01-13,2026-01-13,53398,Delivered,0.0,3,38965,1,2,2,False,True,True,2,High
+FKO000540,CUS00160,Hyderabad,Grocery,2026-05-20,2026-05-26,2026-05-26,34955,Delivered,0.0,3,38464,2,2,2,False,True,True,2,High
+FKO000518,CUS00250,Noida,Beauty,2026-03-01,2026-03-04,,41816,Shipped,,2,38459,1,2,0,False,True,True,2,High
+FKO000497,CUS00033,Pune,Appliances,2026-04-28,2026-05-03,2026-05-13,61473,Delivered,10.0,3,38447,1,0,0,True,True,False,2,High
+FKO001430,CUS00463,Noida,Electronics,2026-02-09,2026-02-13,2026-02-17,35694,Delivered,4.0,2,38356,2,0,0,True,True,False,2,High
+FKO000793,CUS00609,Indore,Fashion,2026-07-01,2026-07-05,2026-07-09,11316,Delivered,4.0,3,38005,2,0,0,True,True,False,2,High
+FKO001034,CUS00245,Jaipur,Electronics,2026-01-07,2026-01-12,2026-01-17,11341,Delivered,5.0,3,37736,2,1,0,True,True,False,2,High
+FKO000792,CUS00374,Ahmedabad,Books,2026-02-24,2026-03-01,2026-02-28,24323,Delivered,-1.0,2,37255,1,2,1,False,True,True,2,High
+FKO000496,CUS00426,Hyderabad,Books,2026-05-20,2026-05-22,2026-05-26,52032,Delivered,4.0,2,37089,1,0,0,True,True,False,2,High
+FKO001133,CUS00462,Noida,Fashion,2026-03-31,2026-04-02,,41889,Cancelled,,3,36330,3,2,0,False,True,True,2,High
+FKO001378,CUS00450,Delhi,Books,2026-08-14,2026-08-19,2026-08-16,51552,Delivered,-3.0,2,36041,1,2,0,False,True,True,2,High
+FKO001347,CUS00367,Hyderabad,Grocery,2026-02-07,2026-02-12,2026-02-12,57656,Delivered,0.0,4,35955,1,3,1,False,True,True,2,High
+FKO001089,CUS00499,Noida,Appliances,2026-06-09,2026-06-13,2026-06-13,24181,Delivered,0.0,3,35666,1,3,2,False,True,True,2,High
+FKO000758,CUS00144,Mumbai,Beauty,2026-08-06,2026-08-11,2026-08-12,61035,Delivered,1.0,3,33964,2,2,1,False,True,True,2,High
+FKO000705,CUS00176,Delhi,Appliances,2026-04-04,2026-04-07,,8264,Shipped,,2,33856,1,3,2,False,True,True,2,High
+FKO000579,CUS00671,Mumbai,Appliances,2026-03-23,2026-03-30,2026-04-02,46217,Delivered,3.0,2,33721,1,3,1,False,True,True,2,High
+FKO000663,CUS00430,Delhi,Appliances,2026-04-26,2026-04-30,,16339,Shipped,,2,33383,1,3,1,False,True,True,2,High
+FKO000226,CUS00695,Chennai,Appliances,2026-04-15,2026-04-18,2026-04-20,16594,Delivered,2.0,2,33346,2,3,2,False,True,True,2,High
+FKO001109,CUS00371,Jaipur,Home & Kitchen,2026-06-21,2026-06-26,,50437,Shipped,,2,31529,2,2,0,False,True,True,2,High
+FKO000823,CUS00585,Indore,Home & Kitchen,2026-03-11,2026-03-17,2026-03-22,25499,Delivered,5.0,3,31314,1,0,0,True,True,False,2,High
+FKO000094,CUS00321,Delhi,Beauty,2026-07-01,2026-07-09,2026-07-12,31407,Delivered,3.0,2,30743,2,2,1,False,True,True,2,High
+FKO001402,CUS00065,Chennai,Beauty,2026-02-13,2026-02-19,2026-02-24,41541,Delivered,5.0,2,29578,1,1,0,True,True,False,2,High
+FKO000967,CUS00495,Lucknow,Grocery,2026-01-03,2026-01-09,,31236,Pending,,2,29134,1,2,0,False,True,True,2,High
+FKO000151,CUS00618,Hyderabad,Home & Kitchen,2026-02-17,2026-02-25,2026-03-02,13511,Delivered,5.0,3,27851,2,1,0,True,True,False,2,High
+FKO000672,CUS00123,Jaipur,Home & Kitchen,2026-02-26,2026-03-03,2026-03-01,4635,Delivered,-2.0,2,27803,2,3,0,False,True,True,2,High
+FKO001474,CUS00530,Pune,Books,2026-05-13,2026-05-16,2026-05-16,22437,Delivered,0.0,2,27689,1,2,1,False,True,True,2,High
+FKO001360,CUS00519,Indore,Beauty,2026-01-09,2026-01-13,,12986,Pending,,2,27409,2,3,2,False,True,True,2,High
+FKO000484,CUS00666,Ahmedabad,Fashion,2026-07-30,2026-08-04,,39802,Shipped,,2,27216,2,3,2,False,True,True,2,High
+FKO000660,CUS00418,Indore,Fashion,2026-02-12,2026-02-15,2026-02-20,30409,Delivered,5.0,2,26808,1,0,0,True,True,False,2,High
+FKO000999,CUS00007,Chennai,Appliances,2026-01-26,2026-02-03,2026-02-08,379,Delivered,5.0,2,26696,1,1,0,True,True,False,2,High
+FKO001100,CUS00111,Delhi,Appliances,2026-01-24,2026-01-28,,6899,Shipped,,2,26325,2,2,0,False,True,True,2,High
+FKO001479,CUS00602,Mumbai,Books,2026-03-27,2026-04-04,,38375,Pending,,2,26318,2,2,2,False,True,True,2,High
+FKO000593,CUS00113,Ahmedabad,Sports,2026-04-22,2026-04-26,,40936,Cancelled,,2,26296,2,4,1,False,True,True,2,High
+FKO000291,CUS00495,Ahmedabad,Books,2026-01-30,2026-02-04,2026-02-05,15361,Delivered,1.0,2,25264,1,4,0,False,True,True,2,High
+FKO000088,CUS00736,Delhi,Home & Kitchen,2026-04-04,2026-04-11,2026-04-18,3877,Delivered,7.0,2,25089,1,0,0,True,True,False,2,High
+FKO000121,CUS00465,Lucknow,Sports,2026-05-05,2026-05-13,2026-05-17,55488,Delivered,4.0,2,24792,1,1,0,True,True,False,2,High
+FKO000550,CUS00362,Lucknow,Beauty,2026-03-13,2026-03-16,2026-03-16,14518,Delivered,0.0,2,24468,1,2,1,False,True,True,2,High
+FKO000259,CUS00536,Lucknow,Fashion,2026-03-07,2026-03-14,2026-03-18,16960,Delivered,4.0,2,24223,0,2,0,True,False,True,2,High
+FKO000597,CUS00020,Ahmedabad,Sports,2026-05-22,2026-05-27,2026-05-27,41021,Delivered,0.0,2,23459,1,2,0,False,True,True,2,High
+FKO000945,CUS00669,Bengaluru,Home & Kitchen,2026-03-17,2026-03-23,2026-03-28,55241,Delivered,5.0,3,23419,2,0,0,True,True,False,2,High
+FKO001215,CUS00603,Kolkata,Sports,2026-05-05,2026-05-08,2026-05-09,42459,Delivered,1.0,2,22811,1,2,0,False,True,True,2,High
+FKO001230,CUS00610,Ahmedabad,Fashion,2026-05-18,2026-05-26,2026-06-02,45457,Delivered,7.0,2,22052,1,1,1,True,True,False,2,High
+FKO000071,CUS00434,Kolkata,Home & Kitchen,2026-05-24,2026-05-26,2026-05-28,28784,Delivered,2.0,2,22038,2,2,1,False,True,True,2,High
+FKO001136,CUS00326,Delhi,Electronics,2026-05-20,2026-05-27,2026-06-03,52133,Delivered,7.0,1,21893,1,0,0,True,True,False,2,High
+FKO001453,CUS00748,Bengaluru,Appliances,2026-07-08,2026-07-12,2026-07-17,7076,Delivered,5.0,1,21879,1,1,0,True,True,False,2,High
+FKO000273,CUS00707,Mumbai,Fashion,2026-05-29,2026-06-01,,57252,Shipped,,2,21716,1,2,0,False,True,True,2,High
+FKO000926,CUS00542,Ahmedabad,Sports,2026-03-22,2026-03-24,2026-03-28,60879,Delivered,4.0,1,21703,1,0,0,True,True,False,2,High
+FKO000911,CUS00335,Indore,Fashion,2026-01-25,2026-02-02,2026-02-04,1078,Delivered,2.0,1,21295,1,2,1,False,True,True,2,High
+FKO000640,CUS00590,Noida,Grocery,2026-07-18,2026-07-25,2026-07-27,34725,Delivered,2.0,1,20952,1,2,0,False,True,True,2,High
+FKO001293,CUS00200,Chennai,Fashion,2026-04-08,2026-04-15,,12796,Cancelled,,1,20858,1,3,3,False,True,True,2,High
+FKO001240,CUS00024,Lucknow,Appliances,2026-06-19,2026-06-26,2026-07-01,15108,Delivered,5.0,1,20767,1,0,0,True,True,False,2,High
+FKO000650,CUS00306,Jaipur,Grocery,2026-01-10,2026-01-13,2026-01-12,23695,Delivered,-1.0,1,20756,1,2,2,False,True,True,2,High
+FKO000150,CUS00565,Jaipur,Electronics,2026-01-27,2026-02-01,2026-02-11,33510,Delivered,10.0,2,20732,1,0,0,True,True,False,2,High
+FKO000180,CUS00629,Bengaluru,Electronics,2026-01-27,2026-02-03,2026-02-03,40189,Delivered,0.0,1,20521,1,2,0,False,True,True,2,High
+FKO000353,CUS00081,Noida,Sports,2026-04-03,2026-04-07,,17375,Shipped,,1,20421,1,2,1,False,True,True,2,High
+FKO001395,CUS00301,Mumbai,Fashion,2026-01-15,2026-01-22,2026-01-22,12087,Delivered,0.0,1,20261,1,2,0,False,True,True,2,High
+FKO000423,CUS00629,Chennai,Fashion,2026-04-10,2026-04-17,2026-04-16,41114,Delivered,-1.0,1,20219,1,3,1,False,True,True,2,High
+FKO000543,CUS00308,Noida,Sports,2026-03-24,2026-03-26,2026-03-30,5792,Delivered,4.0,1,20188,1,0,0,True,True,False,2,High
+FKO001200,CUS00650,Ahmedabad,Grocery,2026-06-27,2026-07-01,2026-07-03,40404,Delivered,2.0,2,20086,1,2,0,False,True,True,2,High
+FKO001582,CUS00117,Noida,Home & Kitchen,2026-07-15,2026-07-20,2026-07-25,41341,Delivered,5.0,1,19834,1,1,0,True,True,False,2,High
+FKO001331,CUS00604,Noida,Home & Kitchen,2026-01-10,2026-01-18,,41870,Shipped,,3,19747,1,2,1,False,True,True,2,High
+FKO001054,CUS00611,Jaipur,Grocery,2026-05-07,2026-05-11,2026-05-18,46181,Delivered,7.0,1,19569,1,0,0,True,True,False,2,High
+FKO001526,CUS00742,Chennai,Books,2026-03-14,2026-03-18,2026-03-17,36396,Delivered,-1.0,2,19564,1,2,0,False,True,True,2,High
+FKO000099,CUS00215,Ahmedabad,Home & Kitchen,2026-08-18,2026-08-25,,47696,Shipped,,1,19530,1,2,1,False,True,True,2,High
+FKO000250,CUS00610,Ahmedabad,Appliances,2026-05-28,2026-06-04,,27076,Pending,,2,19511,1,2,1,False,True,True,2,High
+FKO000806,CUS00307,Bengaluru,Books,2026-02-18,2026-02-22,,29863,Shipped,,1,18919,1,2,1,False,True,True,2,High
+FKO000740,CUS00067,Bengaluru,Sports,2026-07-19,2026-07-24,2026-07-24,30415,Delivered,0.0,2,18819,1,2,0,False,True,True,2,High
+FKO000682,CUS00316,Mumbai,Electronics,2026-06-09,2026-06-12,2026-06-11,5742,Delivered,-1.0,2,18774,1,2,1,False,True,True,2,High
+FKO001238,CUS00137,Lucknow,Beauty,2026-05-16,2026-05-20,2026-05-18,52029,Delivered,-2.0,1,18462,1,3,2,False,True,True,2,High
+FKO001146,CUS00660,Mumbai,Home & Kitchen,2026-06-07,2026-06-09,2026-06-08,58710,Delivered,-1.0,1,18422,1,3,1,False,True,True,2,High
+FKO000844,CUS00664,Chennai,Sports,2026-01-17,2026-01-22,2026-01-26,61107,Delivered,4.0,2,18412,1,1,0,True,True,False,2,High
+FKO001441,CUS00688,Chennai,Appliances,2026-04-07,2026-04-12,,8225,Cancelled,,1,18243,1,2,0,False,True,True,2,High
+FKO001261,CUS00111,Jaipur,Books,2026-08-14,2026-08-21,2026-08-26,52849,Delivered,5.0,1,18208,1,1,0,True,True,False,2,High
+FKO000197,CUS00668,Ahmedabad,Books,2026-07-30,2026-08-07,2026-08-17,60920,Delivered,10.0,2,18018,1,0,0,True,True,False,2,High
+FKO000617,CUS00268,Noida,Appliances,2026-02-06,2026-02-12,2026-02-13,62691,Delivered,1.0,1,17986,1,2,1,False,True,True,2,High
+FKO001174,CUS00143,Mumbai,Electronics,2026-05-02,2026-05-04,2026-05-14,61874,Delivered,10.0,1,17868,0,2,1,True,False,True,2,High
+FKO000919,CUS00138,Bengaluru,Grocery,2026-07-21,2026-07-25,2026-07-26,16523,Delivered,1.0,2,17855,1,2,0,False,True,True,2,High
+FKO001394,CUS00514,Jaipur,Beauty,2026-01-30,2026-02-05,,7139,Pending,,1,17854,1,3,2,False,True,True,2,High
+FKO000120,CUS00581,Bengaluru,Fashion,2026-03-08,2026-03-16,,36792,Shipped,,1,17782,1,2,1,False,True,True,2,High
+FKO000061,CUS00125,Kolkata,Appliances,2026-04-05,2026-04-11,2026-04-21,26611,Delivered,10.0,1,17733,1,0,0,True,True,False,2,High
+FKO000111,CUS00411,Kolkata,Fashion,2026-06-22,2026-06-24,2026-06-24,3748,Delivered,0.0,1,17598,1,2,1,False,True,True,2,High
+FKO000267,CUS00344,Mumbai,Home & Kitchen,2026-07-28,2026-08-04,2026-08-06,58971,Delivered,2.0,3,17427,3,2,1,False,True,True,2,High
+FKO001267,CUS00091,Bengaluru,Beauty,2026-02-20,2026-02-26,,59645,Pending,,1,17415,1,2,0,False,True,True,2,High
+FKO000204,CUS00464,Chennai,Fashion,2026-08-04,2026-08-10,2026-08-10,10497,Delivered,0.0,1,17360,1,2,0,False,True,True,2,High
+FKO001283,CUS00173,Kolkata,Grocery,2026-03-21,2026-03-25,2026-03-30,52606,Delivered,5.0,1,17321,1,0,0,True,True,False,2,High
+FKO001117,CUS00140,Indore,Fashion,2026-07-26,2026-08-03,2026-08-10,58985,Delivered,7.0,1,17302,1,1,0,True,True,False,2,High
+FKO001242,CUS00551,Chennai,Books,2026-01-01,2026-01-05,,59423,Shipped,,1,17274,1,2,2,False,True,True,2,High
+FKO000302,CUS00062,Kolkata,Grocery,2026-08-16,2026-08-19,2026-08-19,40786,Delivered,0.0,1,16994,1,2,1,False,True,True,2,High
+FKO000149,CUS00363,Kolkata,Home & Kitchen,2026-06-22,2026-06-26,2026-06-25,34330,Delivered,-1.0,1,16823,1,2,0,False,True,True,2,High
+FKO001009,CUS00160,Jaipur,Electronics,2026-01-10,2026-01-13,2026-01-15,53863,Delivered,2.0,2,16790,1,3,0,False,True,True,2,High
+FKO001542,CUS00367,Bengaluru,Electronics,2026-06-06,2026-06-11,2026-06-12,3737,Delivered,1.0,1,16770,1,2,0,False,True,True,2,High
+FKO000723,CUS00341,Delhi,Sports,2026-04-06,2026-04-13,2026-04-13,15420,Delivered,0.0,2,16769,1,4,0,False,True,True,2,High
+FKO000968,CUS00111,Mumbai,Fashion,2026-01-24,2026-01-28,2026-02-01,23227,Delivered,4.0,1,16623,1,0,0,True,True,False,2,High
+FKO000075,CUS00527,Jaipur,Fashion,2026-04-16,2026-04-23,2026-05-03,29395,Delivered,10.0,1,16525,0,2,0,True,False,True,2,High
+FKO001046,CUS00278,Delhi,Beauty,2026-03-24,2026-03-30,,48183,Cancelled,,1,16502,1,2,1,False,True,True,2,High
+FKO001183,CUS00497,Delhi,Beauty,2026-04-26,2026-05-03,2026-05-07,21639,Delivered,4.0,1,16459,0,2,0,True,False,True,2,High
+FKO001137,CUS00253,Indore,Grocery,2026-05-06,2026-05-09,,59193,Shipped,,2,16370,1,2,1,False,True,True,2,High
+FKO000590,CUS00420,Hyderabad,Beauty,2026-05-11,2026-05-15,2026-05-15,16952,Delivered,0.0,2,16067,1,2,2,False,True,True,2,High
+FKO001288,CUS00487,Indore,Beauty,2026-03-13,2026-03-16,2026-03-18,54344,Delivered,2.0,2,15924,2,2,1,False,True,True,2,High
+FKO001361,CUS00156,Lucknow,Fashion,2026-01-16,2026-01-19,2026-01-29,41258,Delivered,10.0,1,15887,0,2,0,True,False,True,2,High
+FKO001114,CUS00673,Ahmedabad,Grocery,2026-04-24,2026-05-02,2026-05-06,41756,Delivered,4.0,1,15570,1,1,1,True,True,False,2,High
+FKO000750,CUS00534,Bengaluru,Home & Kitchen,2026-01-03,2026-01-11,2026-01-10,22154,Delivered,-1.0,1,15353,1,2,0,False,True,True,2,High
+FKO000403,CUS00426,Hyderabad,Appliances,2026-07-10,2026-07-12,2026-07-16,58461,Delivered,4.0,1,14975,0,2,2,True,False,True,2,High
+FKO000243,CUS00684,Hyderabad,Appliances,2026-02-06,2026-02-09,2026-02-12,59135,Delivered,3.0,1,14706,1,2,1,False,True,True,2,High
+FKO000138,CUS00089,Lucknow,Sports,2026-06-11,2026-06-18,2026-06-18,14352,Delivered,0.0,1,14541,1,4,0,False,True,True,2,High
+FKO001105,CUS00338,Chennai,Beauty,2026-01-06,2026-01-10,,51348,Shipped,,1,14211,1,2,0,False,True,True,2,High
+FKO000558,CUS00176,Kolkata,Beauty,2026-07-25,2026-07-28,2026-08-04,25268,Delivered,7.0,1,13748,1,0,0,True,True,False,2,High
+FKO001030,CUS00420,Indore,Appliances,2026-02-17,2026-02-23,,7243,Pending,,3,13430,3,2,1,False,True,True,2,High
+FKO001559,CUS00611,Hyderabad,Home & Kitchen,2026-07-22,2026-07-27,2026-07-31,45278,Delivered,4.0,1,13249,1,1,0,True,True,False,2,High
+FKO000332,CUS00240,Indore,Books,2026-02-09,2026-02-17,,48460,Delivered,,1,12966,1,2,1,False,True,True,2,High
+FKO001255,CUS00196,Hyderabad,Books,2026-03-24,2026-03-31,2026-03-31,36150,Delivered,0.0,1,12693,1,3,0,False,True,True,2,High
+FKO001308,CUS00575,Lucknow,Beauty,2026-03-13,2026-03-16,2026-03-21,2851,Delivered,5.0,1,12390,1,0,0,True,True,False,2,High
+FKO000216,CUS00305,Kolkata,Beauty,2026-08-01,2026-08-08,2026-08-09,7129,Delivered,1.0,1,12284,1,2,0,False,True,True,2,High
+FKO000861,CUS00290,Indore,Electronics,2026-08-06,2026-08-12,2026-08-17,13578,Delivered,5.0,1,12012,1,0,0,True,True,False,2,High
+FKO001524,CUS00539,Bengaluru,Fashion,2026-03-31,2026-04-08,2026-04-15,22844,Delivered,7.0,2,11961,1,1,1,True,True,False,2,High
+FKO000952,CUS00577,Mumbai,Appliances,2026-07-01,2026-07-07,2026-07-07,7890,Delivered,0.0,1,11810,1,3,0,False,True,True,2,High
+FKO000446,CUS00590,Ahmedabad,Grocery,2026-04-21,2026-04-29,,14528,Pending,,2,11784,2,2,1,False,True,True,2,High
+FKO000815,CUS00114,Hyderabad,Home & Kitchen,2026-02-16,2026-02-21,2026-02-28,37795,Delivered,7.0,1,11589,1,1,1,True,True,False,2,High
+FKO001281,CUS00612,Ahmedabad,Books,2026-05-25,2026-05-27,2026-05-31,11271,Delivered,4.0,1,11527,1,0,0,True,True,False,2,High
+FKO000361,CUS00461,Hyderabad,Sports,2026-03-20,2026-03-24,,19486,Pending,,2,11510,2,2,0,False,True,True,2,High
+FKO000534,CUS00383,Jaipur,Appliances,2026-07-01,2026-07-06,2026-07-16,46931,Delivered,10.0,1,11297,1,0,0,True,True,False,2,High
+FKO000658,CUS00364,Noida,Fashion,2026-07-18,2026-07-24,2026-07-31,40757,Delivered,7.0,1,11264,1,0,0,True,True,False,2,High
+FKO001418,CUS00127,Mumbai,Beauty,2026-06-17,2026-06-20,2026-06-24,31148,Delivered,4.0,1,11246,1,1,1,True,True,False,2,High
+FKO000165,CUS00339,Ahmedabad,Books,2026-01-01,2026-01-05,2026-01-09,54162,Delivered,4.0,1,11079,1,1,0,True,True,False,2,High
+FKO000122,CUS00464,Bengaluru,Fashion,2026-07-03,2026-07-05,2026-07-04,29270,Delivered,-1.0,1,11039,1,2,1,False,True,True,2,High
+FKO001499,CUS00673,Mumbai,Beauty,2026-07-27,2026-08-01,2026-08-03,15790,Delivered,2.0,1,11025,1,3,0,False,True,True,2,High
+FKO001386,CUS00127,Jaipur,Beauty,2026-02-15,2026-02-23,2026-02-27,52061,Delivered,4.0,1,10826,0,2,1,True,False,True,2,High
+FKO000851,CUS00549,Indore,Appliances,2026-07-11,2026-07-14,2026-07-15,22804,Delivered,1.0,2,10724,1,2,1,False,True,True,2,High
+FKO000954,CUS00114,Lucknow,Books,2026-05-07,2026-05-14,,51041,Pending,,1,10719,1,3,1,False,True,True,2,High
+FKO000069,CUS00592,Jaipur,Beauty,2026-07-12,2026-07-20,2026-07-25,49745,Delivered,5.0,1,10693,1,0,0,True,True,False,2,High
+FKO000145,CUS00364,Chennai,Fashion,2026-02-08,2026-02-13,2026-02-18,27689,Delivered,5.0,2,10590,1,0,0,True,True,False,2,High
+FKO000257,CUS00624,Mumbai,Appliances,2026-03-27,2026-03-31,2026-04-04,63961,Delivered,4.0,1,10570,0,2,1,True,False,True,2,High
+FKO000715,CUS00449,Noida,Electronics,2026-05-07,2026-05-11,2026-05-11,10162,Delivered,0.0,1,10122,1,2,2,False,True,True,2,High
+FKO001048,CUS00464,Chennai,Sports,2026-06-21,2026-06-26,2026-07-06,47358,Delivered,10.0,1,10048,1,0,0,True,True,False,2,High
+FKO000562,CUS00038,Mumbai,Appliances,2026-01-23,2026-01-29,2026-01-29,30547,Delivered,0.0,2,9969,1,2,1,False,True,True,2,High
+FKO000765,CUS00183,Indore,Electronics,2026-02-05,2026-02-10,2026-02-14,38174,Delivered,4.0,1,9832,0,2,2,True,False,True,2,High
+FKO001320,CUS00588,Jaipur,Appliances,2026-01-19,2026-01-23,,38675,Cancelled,,2,9820,2,2,0,False,True,True,2,High
+FKO001207,CUS00225,Hyderabad,Sports,2026-02-24,2026-02-27,2026-03-09,16914,Delivered,10.0,1,9772,1,0,0,True,True,False,2,High
+FKO000887,CUS00175,Indore,Home & Kitchen,2026-04-25,2026-05-03,,17269,Pending,,2,9749,1,2,1,False,True,True,2,High
+FKO000699,CUS00388,Mumbai,Beauty,2026-02-06,2026-02-11,2026-02-11,39718,Delivered,0.0,1,9660,1,2,1,False,True,True,2,High
+FKO000176,CUS00717,Jaipur,Grocery,2026-03-19,2026-03-23,2026-03-23,10486,Delivered,0.0,1,9565,1,4,3,False,True,True,2,High
+FKO000991,CUS00144,Mumbai,Home & Kitchen,2026-04-27,2026-04-29,,4183,Shipped,,1,9310,1,2,0,False,True,True,2,High
+FKO000526,CUS00159,Jaipur,Home & Kitchen,2026-01-29,2026-01-31,,23081,Cancelled,,1,9093,1,2,2,False,True,True,2,High
+FKO000156,CUS00470,Jaipur,Sports,2026-07-09,2026-07-13,2026-07-14,61827,Delivered,1.0,1,8734,1,2,0,False,True,True,2,High
+FKO001332,CUS00290,Lucknow,Electronics,2026-02-18,2026-02-25,2026-03-01,7604,Delivered,4.0,1,8700,1,0,0,True,True,False,2,High
+FKO001057,CUS00595,Ahmedabad,Grocery,2026-04-06,2026-04-08,2026-04-12,36169,Delivered,4.0,1,8686,1,0,0,True,True,False,2,High
+FKO001325,CUS00073,Noida,Electronics,2026-02-08,2026-02-16,2026-02-19,35391,Delivered,3.0,1,8555,1,2,1,False,True,True,2,High
+FKO001118,CUS00391,Hyderabad,Grocery,2026-07-30,2026-08-04,,32086,Shipped,,1,8550,1,4,4,False,True,True,2,High
+FKO001551,CUS00601,Delhi,Appliances,2026-08-14,2026-08-18,2026-08-17,31177,Delivered,-1.0,1,8515,1,2,1,False,True,True,2,High
+FKO000786,CUS00383,Delhi,Electronics,2026-07-20,2026-07-23,2026-07-22,44978,Delivered,-1.0,1,8512,1,2,1,False,True,True,2,High
+FKO001234,CUS00094,Mumbai,Fashion,2026-05-14,2026-05-16,2026-05-16,32050,Delivered,0.0,1,8274,1,2,0,False,True,True,2,High
+FKO000937,CUS00397,Noida,Books,2026-01-06,2026-01-10,2026-01-10,7596,Delivered,0.0,1,7805,1,5,0,False,True,True,2,High
+FKO001398,CUS00145,Indore,Grocery,2026-03-15,2026-03-20,2026-03-24,35817,Delivered,4.0,1,7420,1,0,0,True,True,False,2,High
+FKO001371,CUS00106,Jaipur,Home & Kitchen,2026-06-22,2026-06-26,2026-07-01,1768,Delivered,5.0,1,7257,1,0,0,True,True,False,2,High
+FKO001275,CUS00265,Mumbai,Beauty,2026-01-03,2026-01-05,2026-01-15,32000,Delivered,10.0,1,7129,0,3,2,True,False,True,2,High
+FKO000420,CUS00760,Hyderabad,Fashion,2026-01-29,2026-02-04,2026-02-11,18218,Delivered,7.0,1,7039,1,1,0,True,True,False,2,High
+FKO001368,CUS00394,Ahmedabad,Fashion,2026-06-26,2026-06-29,,5216,Cancelled,,1,6891,1,2,1,False,True,True,2,High
+FKO000174,CUS00399,Mumbai,Grocery,2026-06-15,2026-06-22,2026-06-22,59337,Delivered,0.0,2,6673,1,3,1,False,True,True,2,High
+FKO001330,CUS00062,Delhi,Appliances,2026-03-18,2026-03-25,2026-03-30,54020,Delivered,5.0,1,6348,0,2,2,True,False,True,2,High
+FKO001053,CUS00680,Ahmedabad,Grocery,2026-04-26,2026-05-01,2026-05-11,45793,Delivered,10.0,1,6074,1,0,0,True,True,False,2,High
+FKO001069,CUS00403,Mumbai,Electronics,2026-01-14,2026-01-17,2026-01-21,52435,Delivered,4.0,1,6020,1,0,0,True,True,False,2,High
+FKO000055,CUS00513,Delhi,Beauty,2026-08-01,2026-08-07,2026-08-10,23156,Delivered,3.0,1,5712,1,2,1,False,True,True,2,High
+FKO001209,CUS00595,Jaipur,Electronics,2026-06-19,2026-06-22,2026-06-26,32313,Delivered,4.0,1,5559,1,1,0,True,True,False,2,High
+FKO001198,CUS00610,Ahmedabad,Beauty,2026-01-02,2026-01-10,2026-01-15,30439,Delivered,5.0,1,4979,1,1,0,True,True,False,2,High
+FKO001598,CUS00327,Chennai,Home & Kitchen,2026-04-23,2026-04-27,2026-04-29,2238,Delivered,2.0,1,4960,1,3,0,False,True,True,2,High
+FKO000303,CUS00714,Kolkata,Sports,2026-06-17,2026-06-23,2026-06-30,55708,Delivered,7.0,1,4847,1,1,0,True,True,False,2,High
+FKO001194,CUS00579,Lucknow,Beauty,2026-02-01,2026-02-03,,23942,Pending,,2,4761,2,4,1,False,True,True,2,High
+FKO001042,CUS00353,Mumbai,Books,2026-01-27,2026-01-30,2026-02-03,23535,Delivered,4.0,1,4580,1,0,0,True,True,False,2,High
+FKO000606,CUS00748,Lucknow,Books,2026-01-21,2026-01-27,2026-01-31,10519,Delivered,4.0,2,4555,2,0,0,True,True,False,2,High
+FKO001140,CUS00597,Bengaluru,Sports,2026-02-24,2026-02-27,2026-03-09,55593,Delivered,10.0,1,3850,1,1,0,True,True,False,2,High
+FKO001581,CUS00722,Jaipur,Home & Kitchen,2026-03-17,2026-03-24,2026-03-29,15541,Delivered,5.0,1,3828,0,2,0,True,False,True,2,High
+FKO000769,CUS00260,Noida,Appliances,2026-04-30,2026-05-08,2026-05-13,54797,Delivered,5.0,2,3687,1,0,0,True,True,False,2,High
+FKO001113,CUS00550,Noida,Grocery,2026-05-07,2026-05-13,2026-05-17,55460,Delivered,4.0,1,3620,1,1,1,True,True,False,2,High
+FKO000532,CUS00207,Indore,Beauty,2026-06-22,2026-06-29,2026-07-09,5106,Delivered,10.0,1,3573,1,0,0,True,True,False,2,High
+FKO001518,CUS00328,Indore,Beauty,2026-03-29,2026-04-05,,15030,Pending,,1,3133,1,2,0,False,True,True,2,High
+FKO000201,CUS00657,Noida,Grocery,2026-07-29,2026-08-04,2026-08-09,941,Delivered,5.0,1,2900,1,0,0,True,True,False,2,High
+FKO001072,CUS00559,Indore,Fashion,2026-07-09,2026-07-17,2026-07-24,16967,Delivered,7.0,1,2705,1,1,0,True,True,False,2,High
+FKO001239,CUS00213,Jaipur,Books,2026-03-30,2026-04-04,2026-04-09,63113,Delivered,5.0,1,1815,1,1,0,True,True,False,2,High
+FKO000773,CUS00176,Bengaluru,Books,2026-01-12,2026-01-17,2026-01-17,38935,Delivered,0.0,1,1699,1,2,2,False,True,True,2,High
+FKO001062,CUS00341,Mumbai,Sports,2026-02-09,2026-02-11,2026-02-11,26515,Delivered,0.0,1,1184,1,2,0,False,True,True,2,High
+FKO000713,CUS00404,Jaipur,Appliances,2026-01-17,2026-01-20,,14066,Pending,,1,1120,1,3,0,False,True,True,2,High
+FKO000757,CUS00633,Lucknow,Grocery,2026-03-09,2026-03-13,2026-03-18,3710,Delivered,5.0,1,939,1,0,0,True,True,False,2,High
+FKO001590,CUS00018,Chennai,Books,2026-05-12,2026-05-14,,43228,Pending,,1,646,1,2,2,False,True,True,2,High
+FKO000756,CUS00297,Delhi,Books,2026-03-04,2026-03-09,2026-03-13,12964,Delivered,4.0,1,434,0,2,0,True,False,True,2,High
+FKO001268,CUS00574,Hyderabad,Grocery,2026-08-16,2026-08-23,2026-08-30,62043,Delivered,7.0,0,0,0,4,0,True,False,True,2,High
+FKO000290,CUS00585,Delhi,Books,2026-01-31,2026-02-02,2026-02-06,41464,Delivered,4.0,0,0,0,4,2,True,False,True,2,High
+FKO001597,CUS00012,Mumbai,Books,2026-02-03,2026-02-09,2026-02-13,16694,Delivered,4.0,0,0,0,3,1,True,False,True,2,High
+FKO000559,CUS00703,Chennai,Beauty,2026-04-23,2026-04-29,2026-05-03,2212,Delivered,4.0,0,0,0,3,1,True,False,True,2,High
+FKO000077,CUS00194,Bengaluru,Electronics,2026-05-22,2026-05-30,2026-06-04,41761,Delivered,5.0,0,0,0,3,1,True,False,True,2,High
+FKO000294,CUS00019,Bengaluru,Books,2026-03-17,2026-03-23,2026-03-30,45498,Delivered,7.0,0,0,0,2,1,True,False,True,2,High
+FKO001509,CUS00276,Kolkata,Electronics,2026-07-10,2026-07-17,2026-07-27,1503,Delivered,10.0,0,0,0,2,0,True,False,True,2,High
+FKO000485,CUS00272,Kolkata,Fashion,2026-03-14,2026-03-21,2026-03-26,30636,Delivered,5.0,0,0,0,2,1,True,False,True,2,High
+FKO000895,CUS00268,Indore,Fashion,2026-07-20,2026-07-22,2026-08-01,62444,Delivered,10.0,0,0,0,2,1,True,False,True,2,High
+FKO001517,CUS00430,Mumbai,Grocery,2026-03-03,2026-03-07,2026-03-12,63719,Delivered,5.0,0,0,0,2,0,True,False,True,2,High
+FKO000192,CUS00334,Noida,Fashion,2026-02-10,2026-02-14,2026-02-19,52426,Delivered,5.0,0,0,0,2,2,True,False,True,2,High
+FKO000963,CUS00613,Kolkata,Fashion,2026-07-07,2026-07-10,2026-07-15,7784,Delivered,5.0,0,0,0,2,0,True,False,True,2,High
+FKO000922,CUS00390,Pune,Sports,2026-02-11,2026-02-16,2026-02-20,33932,Delivered,4.0,0,0,0,2,1,True,False,True,2,High
+FKO000838,CUS00630,Delhi,Electronics,2026-03-30,2026-04-04,2026-04-08,52587,Delivered,4.0,0,0,0,2,0,True,False,True,2,High
+FKO000354,CUS00077,Jaipur,Books,2026-05-02,2026-05-05,2026-05-10,23797,Delivered,5.0,0,0,0,2,1,True,False,True,2,High
+FKO000557,CUS00670,Delhi,Beauty,2026-02-26,2026-03-04,2026-03-08,47999,Delivered,4.0,0,0,0,2,1,True,False,True,2,High
+FKO000899,CUS00728,Chennai,Fashion,2026-02-22,2026-02-28,2026-03-05,22517,Delivered,5.0,0,0,0,2,1,True,False,True,2,High
+FKO001018,CUS00240,Jaipur,Fashion,2026-08-01,2026-08-03,2026-08-08,3309,Delivered,5.0,0,0,0,2,1,True,False,True,2,High
+FKO000090,CUS00699,Mumbai,Fashion,2026-01-21,2026-01-24,2026-01-28,14162,Delivered,4.0,0,0,0,2,2,True,False,True,2,High
+FKO001548,CUS00170,Jaipur,Fashion,2026-01-19,2026-01-25,2026-01-30,38478,Delivered,5.0,0,0,0,2,1,True,False,True,2,High
+FKO001159,CUS00486,Jaipur,Home & Kitchen,2026-04-29,2026-05-04,2026-05-09,22462,Delivered,5.0,0,0,0,2,1,True,False,True,2,High
+FKO001528,CUS00371,Chennai,Beauty,2026-02-23,2026-02-28,2026-03-10,522,Delivered,10.0,0,0,0,2,1,True,False,True,2,High
+FKO001403,CUS00100,Bengaluru,Books,2026-08-09,2026-08-15,2026-08-15,8677,Delivered,0.0,5,67351,1,1,0,False,True,False,1,Medium
+FKO001250,CUS00272,Ahmedabad,Books,2026-07-09,2026-07-11,2026-07-09,63986,Delivered,-2.0,3,59402,1,0,0,False,True,False,1,Medium
+FKO001092,CUS00308,Lucknow,Books,2026-06-27,2026-07-03,2026-07-02,1653,Delivered,-1.0,4,55867,2,0,0,False,True,False,1,Medium
+FKO000849,CUS00120,Kolkata,Books,2026-03-07,2026-03-13,,17589,Pending,,4,54877,2,0,0,False,True,False,1,Medium
+FKO000388,CUS00410,Lucknow,Beauty,2026-01-22,2026-01-26,2026-01-25,6320,Delivered,-1.0,3,54269,3,0,0,False,True,False,1,Medium
+FKO001366,CUS00516,Delhi,Appliances,2026-04-03,2026-04-09,,17017,Shipped,,3,52025,1,0,0,False,True,False,1,Medium
+FKO000500,CUS00585,Noida,Home & Kitchen,2026-02-22,2026-03-02,,3442,Pending,,3,49470,3,1,0,False,True,False,1,Medium
+FKO000473,CUS00724,Kolkata,Electronics,2026-02-18,2026-02-24,2026-02-27,49819,Delivered,3.0,3,45457,3,1,0,False,True,False,1,Medium
+FKO000653,CUS00056,Kolkata,Fashion,2026-02-06,2026-02-14,2026-02-17,42404,Delivered,3.0,3,45414,2,0,0,False,True,False,1,Medium
+FKO001290,CUS00760,Mumbai,Books,2026-01-11,2026-01-14,,62458,Shipped,,3,45236,1,1,0,False,True,False,1,Medium
+FKO000288,CUS00579,Delhi,Home & Kitchen,2026-06-05,2026-06-13,,4709,Cancelled,,3,45008,1,0,0,False,True,False,1,Medium
+FKO000869,CUS00759,Pune,Grocery,2026-01-20,2026-01-23,2026-01-23,35685,Delivered,0.0,3,44120,3,1,0,False,True,False,1,Medium
+FKO000124,CUS00049,Kolkata,Appliances,2026-01-28,2026-02-03,,1680,Pending,,3,43865,2,0,0,False,True,False,1,Medium
+FKO000799,CUS00521,Kolkata,Electronics,2026-04-16,2026-04-22,,62178,Pending,,3,43311,1,1,1,False,True,False,1,Medium
+FKO000989,CUS00698,Hyderabad,Beauty,2026-03-24,2026-03-31,,46341,Shipped,,3,42261,3,0,0,False,True,False,1,Medium
+FKO000778,CUS00461,Jaipur,Home & Kitchen,2026-07-20,2026-07-25,2026-07-28,56340,Delivered,3.0,3,41473,2,0,0,False,True,False,1,Medium
+FKO001020,CUS00152,Jaipur,Books,2026-08-18,2026-08-22,2026-08-22,42538,Delivered,0.0,3,39886,3,1,0,False,True,False,1,Medium
+FKO000657,CUS00365,Ahmedabad,Home & Kitchen,2026-05-18,2026-05-26,2026-05-26,31178,Delivered,0.0,3,39789,1,0,0,False,True,False,1,Medium
+FKO000313,CUS00436,Pune,Appliances,2026-06-05,2026-06-13,2026-06-18,44278,Delivered,5.0,3,39615,0,1,0,True,False,False,1,Medium
+FKO000525,CUS00028,Lucknow,Fashion,2026-08-02,2026-08-07,2026-08-05,34822,Delivered,-2.0,3,38783,1,1,0,False,True,False,1,Medium
+FKO000635,CUS00514,Lucknow,Grocery,2026-07-31,2026-08-08,2026-08-10,5238,Delivered,2.0,3,38670,2,1,0,False,True,False,1,Medium
+FKO001382,CUS00514,Bengaluru,Books,2026-04-08,2026-04-13,2026-04-13,33612,Delivered,0.0,3,38451,1,0,0,False,True,False,1,Medium
+FKO000318,CUS00548,Mumbai,Sports,2026-06-27,2026-07-02,2026-07-02,9266,Delivered,0.0,3,38349,2,0,0,False,True,False,1,Medium
+FKO000397,CUS00169,Ahmedabad,Electronics,2026-06-15,2026-06-17,2026-06-19,34397,Delivered,2.0,2,38012,2,1,0,False,True,False,1,Medium
+FKO000160,CUS00246,Mumbai,Appliances,2026-06-30,2026-07-05,,6384,Pending,,3,37406,0,2,0,False,False,True,1,Medium
+FKO001151,CUS00696,Jaipur,Appliances,2026-06-05,2026-06-09,2026-06-12,62574,Delivered,3.0,2,37378,2,0,0,False,True,False,1,Medium
+FKO001107,CUS00051,Lucknow,Beauty,2026-03-01,2026-03-07,2026-03-09,58032,Delivered,2.0,2,36758,0,2,0,False,False,True,1,Medium
+FKO001385,CUS00100,Delhi,Electronics,2026-06-20,2026-06-28,2026-06-28,7516,Delivered,0.0,3,35695,2,1,1,False,True,False,1,Medium
+FKO001531,CUS00226,Delhi,Beauty,2026-07-27,2026-08-03,2026-08-05,13708,Delivered,2.0,2,35567,1,0,0,False,True,False,1,Medium
+FKO000345,CUS00616,Ahmedabad,Grocery,2026-05-22,2026-05-25,2026-05-25,51678,Delivered,0.0,3,35490,2,0,0,False,True,False,1,Medium
+FKO000572,CUS00433,Mumbai,Electronics,2026-01-02,2026-01-06,,26749,Pending,,3,35258,1,1,0,False,True,False,1,Medium
+FKO001116,CUS00233,Bengaluru,Grocery,2026-07-26,2026-08-01,2026-08-04,47272,Delivered,3.0,3,35180,3,1,0,False,True,False,1,Medium
+FKO000947,CUS00715,Lucknow,Grocery,2026-07-27,2026-07-30,,41842,Pending,,2,35028,1,1,1,False,True,False,1,Medium
+FKO000016,CUS00499,Ahmedabad,Appliances,2026-02-01,2026-02-04,2026-02-02,23855,Delivered,-2.0,3,35014,2,0,0,False,True,False,1,Medium
+FKO000123,CUS00413,Bengaluru,Beauty,2026-06-19,2026-06-21,2026-06-22,25896,Delivered,1.0,2,34804,1,0,0,False,True,False,1,Medium
+FKO001279,CUS00235,Bengaluru,Beauty,2026-05-22,2026-05-28,,45932,Pending,,2,34677,1,1,1,False,True,False,1,Medium
+FKO000996,CUS00180,Chennai,Books,2026-01-21,2026-01-24,,27608,Shipped,,2,34502,1,0,0,False,True,False,1,Medium
+FKO001265,CUS00501,Hyderabad,Grocery,2026-01-19,2026-01-22,2026-01-22,3957,Delivered,0.0,2,34095,1,0,0,False,True,False,1,Medium
+FKO000734,CUS00467,Chennai,Beauty,2026-05-01,2026-05-09,2026-05-09,56504,Delivered,0.0,2,34083,1,1,0,False,True,False,1,Medium
+FKO000334,CUS00186,Hyderabad,Sports,2026-04-10,2026-04-17,2026-04-14,43944,Delivered,-3.0,2,33893,1,1,0,False,True,False,1,Medium
+FKO000775,CUS00582,Bengaluru,Home & Kitchen,2026-03-28,2026-04-03,2026-04-06,18288,Delivered,3.0,2,33786,2,0,0,False,True,False,1,Medium
+FKO000196,CUS00390,Noida,Fashion,2026-07-11,2026-07-17,,23580,Pending,,2,33718,1,0,0,False,True,False,1,Medium
+FKO000894,CUS00709,Jaipur,Sports,2026-06-11,2026-06-13,2026-06-12,57413,Delivered,-1.0,2,33440,2,1,0,False,True,False,1,Medium
+FKO000325,CUS00362,Pune,Beauty,2026-05-16,2026-05-22,2026-05-24,7160,Delivered,2.0,2,33274,2,1,0,False,True,False,1,Medium
+FKO001600,CUS00557,Jaipur,Beauty,2026-07-21,2026-07-28,2026-07-25,26686,Delivered,-3.0,2,33179,1,1,0,False,True,False,1,Medium
+FKO000868,CUS00372,Kolkata,Home & Kitchen,2026-07-29,2026-08-04,2026-08-04,22772,Delivered,0.0,2,33082,1,0,0,False,True,False,1,Medium
+FKO000688,CUS00390,Bengaluru,Books,2026-07-29,2026-08-01,2026-08-01,61527,Delivered,0.0,3,32954,1,0,0,False,True,False,1,Medium
+FKO000503,CUS00174,Hyderabad,Electronics,2026-04-18,2026-04-26,2026-04-27,46537,Delivered,1.0,3,32849,1,1,1,False,True,False,1,Medium
+FKO000426,CUS00410,Ahmedabad,Grocery,2026-02-03,2026-02-05,2026-02-07,51216,Delivered,2.0,2,32801,1,1,1,False,True,False,1,Medium
+FKO000833,CUS00351,Kolkata,Home & Kitchen,2026-07-03,2026-07-06,2026-07-07,4510,Delivered,1.0,2,32774,0,2,0,False,False,True,1,Medium
+FKO000870,CUS00685,Noida,Home & Kitchen,2026-06-26,2026-07-03,2026-07-03,5901,Delivered,0.0,3,32502,3,0,0,False,True,False,1,Medium
+FKO000752,CUS00559,Bengaluru,Books,2026-08-10,2026-08-13,2026-08-13,23238,Delivered,0.0,3,32349,1,0,0,False,True,False,1,Medium
+FKO000925,CUS00377,Noida,Books,2026-02-10,2026-02-18,,27488,Cancelled,,2,32321,1,1,1,False,True,False,1,Medium
+FKO001549,CUS00354,Lucknow,Sports,2026-02-01,2026-02-07,,39847,Shipped,,2,32317,1,0,0,False,True,False,1,Medium
+FKO000995,CUS00130,Pune,Books,2026-01-29,2026-02-03,2026-02-04,18866,Delivered,1.0,3,31913,1,1,1,False,True,False,1,Medium
+FKO000206,CUS00589,Delhi,Books,2026-06-14,2026-06-19,2026-06-19,21701,Delivered,0.0,2,31872,1,1,1,False,True,False,1,Medium
+FKO001511,CUS00441,Kolkata,Beauty,2026-02-24,2026-02-28,2026-03-01,35062,Delivered,1.0,2,31797,1,1,1,False,True,False,1,Medium
+FKO000344,CUS00555,Lucknow,Fashion,2026-06-11,2026-06-13,,5237,Shipped,,4,31714,3,0,0,False,True,False,1,Medium
+FKO000504,CUS00712,Lucknow,Home & Kitchen,2026-04-30,2026-05-03,2026-05-02,39056,Delivered,-1.0,2,31591,1,1,0,False,True,False,1,Medium
+FKO001478,CUS00309,Jaipur,Electronics,2026-05-17,2026-05-22,,61672,Pending,,3,31578,1,1,0,False,True,False,1,Medium
+FKO001432,CUS00729,Ahmedabad,Grocery,2026-05-02,2026-05-07,2026-05-07,12827,Delivered,0.0,2,31573,1,0,0,False,True,False,1,Medium
+FKO000575,CUS00480,Bengaluru,Appliances,2026-08-12,2026-08-15,,55526,Cancelled,,2,30882,1,0,0,False,True,False,1,Medium
+FKO001001,CUS00737,Chennai,Grocery,2026-02-04,2026-02-10,,9702,Pending,,2,30659,1,1,0,False,True,False,1,Medium
+FKO000169,CUS00087,Jaipur,Electronics,2026-02-05,2026-02-09,2026-02-07,51444,Delivered,-2.0,2,30608,2,0,0,False,True,False,1,Medium
+FKO000053,CUS00124,Pune,Beauty,2026-03-06,2026-03-08,2026-03-10,24644,Delivered,2.0,3,30418,1,0,0,False,True,False,1,Medium
+FKO000652,CUS00429,Jaipur,Fashion,2026-03-29,2026-04-01,2026-04-03,51354,Delivered,2.0,3,30343,2,0,0,False,True,False,1,Medium
+FKO001484,CUS00066,Bengaluru,Fashion,2026-06-29,2026-07-01,2026-07-01,62093,Delivered,0.0,2,30327,1,0,0,False,True,False,1,Medium
+FKO000258,CUS00114,Hyderabad,Books,2026-01-20,2026-01-28,2026-01-30,22641,Delivered,2.0,3,30303,1,1,0,False,True,False,1,Medium
+FKO001508,CUS00236,Hyderabad,Sports,2026-08-19,2026-08-21,2026-08-21,37931,Delivered,0.0,2,30221,0,2,2,False,False,True,1,Medium
+FKO000742,CUS00195,Jaipur,Electronics,2026-05-05,2026-05-10,,2830,Shipped,,2,30073,1,0,0,False,True,False,1,Medium
+FKO000622,CUS00080,Jaipur,Sports,2026-08-15,2026-08-17,2026-08-16,35121,Delivered,-1.0,3,30047,2,1,0,False,True,False,1,Medium
+FKO001514,CUS00687,Lucknow,Books,2026-07-13,2026-07-15,,47950,Shipped,,2,29741,1,1,0,False,True,False,1,Medium
+FKO000783,CUS00311,Bengaluru,Electronics,2026-08-06,2026-08-14,2026-08-14,26882,Delivered,0.0,3,29587,2,1,0,False,True,False,1,Medium
+FKO000148,CUS00524,Pune,Appliances,2026-04-30,2026-05-02,,46370,Pending,,2,29494,1,0,0,False,True,False,1,Medium
+FKO001211,CUS00658,Chennai,Home & Kitchen,2026-07-14,2026-07-18,,52769,Cancelled,,2,29214,1,0,0,False,True,False,1,Medium
+FKO000080,CUS00281,Indore,Home & Kitchen,2026-07-06,2026-07-14,2026-07-12,58046,Delivered,-2.0,2,29179,2,1,0,False,True,False,1,Medium
+FKO001574,CUS00628,Mumbai,Appliances,2026-07-12,2026-07-19,2026-07-16,56592,Delivered,-3.0,2,29088,1,0,0,False,True,False,1,Medium
+FKO001049,CUS00421,Ahmedabad,Sports,2026-02-24,2026-03-01,2026-02-28,1150,Delivered,-1.0,3,28925,1,1,1,False,True,False,1,Medium
+FKO001328,CUS00334,Lucknow,Books,2026-05-24,2026-05-28,,36145,Cancelled,,2,28900,0,2,0,False,False,True,1,Medium
+FKO000596,CUS00476,Mumbai,Grocery,2026-03-21,2026-03-26,2026-03-26,29141,Delivered,0.0,2,28784,0,3,1,False,False,True,1,Medium
+FKO000422,CUS00118,Jaipur,Books,2026-05-23,2026-05-27,2026-05-31,59362,Delivered,4.0,2,28574,0,1,0,True,False,False,1,Medium
+FKO001274,CUS00163,Noida,Appliances,2026-01-04,2026-01-06,,30180,Shipped,,2,28484,2,0,0,False,True,False,1,Medium
+FKO000188,CUS00562,Lucknow,Electronics,2026-06-03,2026-06-10,2026-06-11,60380,Delivered,1.0,2,28324,1,1,0,False,True,False,1,Medium
+FKO000706,CUS00077,Lucknow,Books,2026-01-22,2026-01-26,2026-01-27,6137,Delivered,1.0,2,28174,1,0,0,False,True,False,1,Medium
+FKO000073,CUS00652,Indore,Grocery,2026-08-11,2026-08-14,2026-08-17,6836,Delivered,3.0,3,28067,1,1,0,False,True,False,1,Medium
+FKO000589,CUS00586,Chennai,Electronics,2026-07-11,2026-07-17,2026-07-17,21312,Delivered,0.0,2,27880,1,1,1,False,True,False,1,Medium
+FKO000507,CUS00746,Mumbai,Fashion,2026-06-27,2026-06-29,2026-06-27,60457,Delivered,-2.0,2,27713,1,1,1,False,True,False,1,Medium
+FKO000025,CUS00531,Ahmedabad,Fashion,2026-07-12,2026-07-16,2026-07-18,11675,Delivered,2.0,2,27583,1,1,0,False,True,False,1,Medium
+FKO001055,CUS00701,Bengaluru,Appliances,2026-05-29,2026-06-03,2026-06-03,50435,Delivered,0.0,2,27302,1,0,0,False,True,False,1,Medium
+FKO001143,CUS00309,Jaipur,Fashion,2026-08-19,2026-08-27,2026-08-29,43509,Delivered,2.0,2,27003,1,1,1,False,True,False,1,Medium
+FKO000902,CUS00522,Delhi,Sports,2026-07-31,2026-08-03,,17965,Cancelled,,2,26927,1,0,0,False,True,False,1,Medium
+FKO000463,CUS00358,Lucknow,Books,2026-04-08,2026-04-16,2026-04-19,33383,Delivered,3.0,2,26862,1,0,0,False,True,False,1,Medium
+FKO000929,CUS00699,Mumbai,Home & Kitchen,2026-03-10,2026-03-12,,345,Cancelled,,2,26567,1,0,0,False,True,False,1,Medium
+FKO000215,CUS00666,Pune,Books,2026-08-17,2026-08-19,2026-08-18,54647,Delivered,-1.0,2,26274,1,0,0,False,True,False,1,Medium
+FKO001460,CUS00251,Hyderabad,Electronics,2026-04-28,2026-05-01,2026-05-01,3103,Delivered,0.0,2,26261,1,1,0,False,True,False,1,Medium
+FKO001040,CUS00206,Ahmedabad,Home & Kitchen,2026-07-22,2026-07-28,,11391,Shipped,,2,26061,1,0,0,False,True,False,1,Medium
+FKO000686,CUS00444,Kolkata,Electronics,2026-02-05,2026-02-09,2026-02-07,1156,Delivered,-2.0,2,25680,1,1,1,False,True,False,1,Medium
+FKO001299,CUS00438,Pune,Beauty,2026-06-12,2026-06-17,2026-06-19,38098,Delivered,2.0,2,25225,2,0,0,False,True,False,1,Medium
+FKO000555,CUS00049,Kolkata,Home & Kitchen,2026-01-26,2026-02-01,,59018,Shipped,,3,25141,3,1,1,False,True,False,1,Medium
+FKO001348,CUS00108,Jaipur,Electronics,2026-07-03,2026-07-11,,6326,Pending,,2,24901,1,0,0,False,True,False,1,Medium
+FKO000509,CUS00649,Indore,Beauty,2026-01-20,2026-01-25,,33985,Pending,,2,24824,1,0,0,False,True,False,1,Medium
+FKO001208,CUS00619,Lucknow,Home & Kitchen,2026-07-08,2026-07-11,2026-07-09,2512,Delivered,-2.0,2,24718,1,1,1,False,True,False,1,Medium
+FKO000748,CUS00244,Jaipur,Sports,2026-05-15,2026-05-17,2026-05-17,4079,Delivered,0.0,2,24462,0,2,0,False,False,True,1,Medium
+FKO000299,CUS00337,Bengaluru,Home & Kitchen,2026-02-05,2026-02-12,2026-02-10,56278,Delivered,-2.0,2,23986,1,0,0,False,True,False,1,Medium
+FKO000949,CUS00156,Pune,Beauty,2026-03-04,2026-03-09,,13756,Shipped,,2,23970,2,1,1,False,True,False,1,Medium
+FKO001043,CUS00165,Chennai,Beauty,2026-07-09,2026-07-11,2026-07-13,51571,Delivered,2.0,2,23814,1,0,0,False,True,False,1,Medium
+FKO000834,CUS00197,Noida,Grocery,2026-02-03,2026-02-08,,43187,Pending,,2,23567,2,1,0,False,True,False,1,Medium
+FKO000233,CUS00450,Chennai,Grocery,2026-06-15,2026-06-19,,44252,Pending,,2,23517,1,0,0,False,True,False,1,Medium
+FKO001032,CUS00442,Delhi,Appliances,2026-03-28,2026-04-03,2026-04-01,46437,Delivered,-2.0,2,23455,1,1,0,False,True,False,1,Medium
+FKO000928,CUS00064,Lucknow,Beauty,2026-06-14,2026-06-18,2026-06-18,35234,Delivered,0.0,3,23265,0,2,1,False,False,True,1,Medium
+FKO001099,CUS00001,Indore,Beauty,2026-07-28,2026-08-01,,59176,Pending,,2,23258,2,0,0,False,True,False,1,Medium
+FKO000047,CUS00053,Pune,Electronics,2026-04-22,2026-04-25,2026-04-28,51571,Delivered,3.0,3,23218,2,0,0,False,True,False,1,Medium
+FKO000986,CUS00582,Kolkata,Appliances,2026-05-18,2026-05-20,2026-05-22,42529,Delivered,2.0,2,22826,1,1,0,False,True,False,1,Medium
+FKO000141,CUS00369,Pune,Home & Kitchen,2026-08-01,2026-08-05,2026-08-08,24257,Delivered,3.0,2,22767,2,0,0,False,True,False,1,Medium
+FKO001327,CUS00087,Chennai,Sports,2026-01-28,2026-02-03,2026-02-04,23654,Delivered,1.0,2,22645,0,2,1,False,False,True,1,Medium
+FKO000060,CUS00602,Indore,Beauty,2026-04-04,2026-04-11,2026-04-09,6396,Delivered,-2.0,2,22576,2,0,0,False,True,False,1,Medium
+FKO001199,CUS00701,Ahmedabad,Books,2026-07-01,2026-07-05,2026-07-05,42133,Delivered,0.0,2,22490,1,0,0,False,True,False,1,Medium
+FKO000767,CUS00368,Delhi,Fashion,2026-07-05,2026-07-07,,2736,Cancelled,,2,22395,2,1,0,False,True,False,1,Medium
+FKO000225,CUS00634,Delhi,Fashion,2026-06-11,2026-06-17,,6699,Pending,,2,22387,2,0,0,False,True,False,1,Medium
+FKO000183,CUS00687,Kolkata,Home & Kitchen,2026-04-18,2026-04-23,2026-05-03,29216,Delivered,10.0,2,21995,0,1,0,True,False,False,1,Medium
+FKO001052,CUS00292,Noida,Appliances,2026-08-04,2026-08-06,2026-08-04,1622,Delivered,-2.0,2,21985,1,1,0,False,True,False,1,Medium
+FKO000965,CUS00465,Indore,Beauty,2026-02-10,2026-02-13,2026-02-14,34105,Delivered,1.0,1,21855,1,1,0,False,True,False,1,Medium
+FKO000883,CUS00234,Pune,Beauty,2026-07-31,2026-08-02,2026-07-31,29692,Delivered,-2.0,1,21789,1,1,1,False,True,False,1,Medium
+FKO001329,CUS00083,Noida,Grocery,2026-01-24,2026-01-31,2026-01-31,9806,Delivered,0.0,1,21765,0,3,1,False,False,True,1,Medium
+FKO000358,CUS00711,Ahmedabad,Beauty,2026-04-27,2026-05-01,2026-05-08,24882,Delivered,7.0,2,21759,0,0,0,True,False,False,1,Medium
+FKO000873,CUS00434,Jaipur,Electronics,2026-07-17,2026-07-21,2026-07-20,37187,Delivered,-1.0,1,21755,0,2,1,False,False,True,1,Medium
+FKO000465,CUS00113,Mumbai,Grocery,2026-07-10,2026-07-17,,46969,Shipped,,1,21751,1,1,0,False,True,False,1,Medium
+FKO001097,CUS00375,Jaipur,Books,2026-02-23,2026-02-25,2026-02-24,39676,Delivered,-1.0,1,21702,1,0,0,False,True,False,1,Medium
+FKO000415,CUS00574,Delhi,Home & Kitchen,2026-06-20,2026-06-23,,4027,Cancelled,,1,21686,0,2,1,False,False,True,1,Medium
+FKO000439,CUS00234,Pune,Sports,2026-03-05,2026-03-08,,40443,Cancelled,,2,21617,1,0,0,False,True,False,1,Medium
+FKO000973,CUS00563,Pune,Sports,2026-06-26,2026-06-30,2026-06-30,25321,Delivered,0.0,2,21613,1,0,0,False,True,False,1,Medium
+FKO000337,CUS00071,Lucknow,Grocery,2026-05-04,2026-05-07,2026-05-09,36747,Delivered,2.0,1,21604,1,0,0,False,True,False,1,Medium
+FKO000694,CUS00049,Kolkata,Home & Kitchen,2026-07-08,2026-07-11,2026-07-15,24735,Delivered,4.0,1,21595,0,1,0,True,False,False,1,Medium
+FKO000262,CUS00346,Indore,Home & Kitchen,2026-04-15,2026-04-21,2026-04-20,12460,Delivered,-1.0,3,21581,1,1,1,False,True,False,1,Medium
+FKO001210,CUS00025,Jaipur,Electronics,2026-07-01,2026-07-06,2026-07-10,25740,Delivered,4.0,1,21510,0,0,0,True,False,False,1,Medium
+FKO001312,CUS00561,Bengaluru,Fashion,2026-05-08,2026-05-13,,13361,Pending,,2,21374,1,1,0,False,True,False,1,Medium
+FKO001341,CUS00268,Pune,Books,2026-03-05,2026-03-09,2026-03-07,35879,Delivered,-2.0,1,21355,0,2,0,False,False,True,1,Medium
+FKO000459,CUS00700,Bengaluru,Books,2026-06-27,2026-07-03,2026-07-05,56559,Delivered,2.0,1,21341,1,1,0,False,True,False,1,Medium
+FKO000655,CUS00484,Bengaluru,Appliances,2026-06-10,2026-06-18,,43337,Pending,,2,21240,1,1,0,False,True,False,1,Medium
+FKO001525,CUS00646,Ahmedabad,Beauty,2026-06-30,2026-07-03,2026-07-04,56045,Delivered,1.0,1,21225,0,3,1,False,False,True,1,Medium
+FKO000610,CUS00649,Noida,Electronics,2026-04-30,2026-05-02,2026-05-02,9087,Delivered,0.0,2,21207,1,0,0,False,True,False,1,Medium
+FKO001461,CUS00094,Chennai,Beauty,2026-04-26,2026-04-30,2026-05-04,36926,Delivered,4.0,1,21189,0,1,1,True,False,False,1,Medium
+FKO000198,CUS00178,Noida,Electronics,2026-07-29,2026-07-31,,57867,Cancelled,,1,21090,0,2,1,False,False,True,1,Medium
+FKO000278,CUS00108,Mumbai,Appliances,2026-02-11,2026-02-16,,34101,Shipped,,2,21062,1,1,0,False,True,False,1,Medium
+FKO000683,CUS00001,Pune,Beauty,2026-08-14,2026-08-20,2026-08-20,4342,Delivered,0.0,1,21015,1,0,0,False,True,False,1,Medium
+FKO000385,CUS00079,Delhi,Grocery,2026-04-27,2026-04-30,2026-05-01,19598,Delivered,1.0,1,20967,1,1,0,False,True,False,1,Medium
+FKO000702,CUS00237,Bengaluru,Grocery,2026-05-26,2026-05-30,,36082,Cancelled,,1,20946,0,2,0,False,False,True,1,Medium
+FKO001272,CUS00239,Delhi,Grocery,2026-01-10,2026-01-13,2026-01-23,2735,Delivered,10.0,1,20819,0,1,0,True,False,False,1,Medium
+FKO000761,CUS00703,Pune,Beauty,2026-03-26,2026-03-30,,51139,Shipped,,1,20818,1,0,0,False,True,False,1,Medium
+FKO000364,CUS00079,Pune,Sports,2026-01-21,2026-01-27,2026-01-30,35472,Delivered,3.0,2,20765,1,1,0,False,True,False,1,Medium
+FKO000475,CUS00529,Pune,Grocery,2026-04-28,2026-05-03,2026-04-30,41631,Delivered,-3.0,1,20740,1,1,1,False,True,False,1,Medium
+FKO001405,CUS00631,Kolkata,Sports,2026-03-02,2026-03-06,2026-03-06,24524,Delivered,0.0,1,20716,0,3,1,False,False,True,1,Medium
+FKO000461,CUS00727,Noida,Books,2026-05-25,2026-05-30,2026-05-30,3072,Delivered,0.0,1,20651,1,0,0,False,True,False,1,Medium
+FKO000323,CUS00462,Lucknow,Fashion,2026-01-20,2026-01-28,2026-01-28,25008,Delivered,0.0,1,20628,1,0,0,False,True,False,1,Medium
+FKO001588,CUS00416,Lucknow,Beauty,2026-02-06,2026-02-10,,43441,Shipped,,1,20597,1,1,0,False,True,False,1,Medium
+FKO001415,CUS00238,Pune,Grocery,2026-07-31,2026-08-05,2026-08-07,48357,Delivered,2.0,2,20570,0,3,1,False,False,True,1,Medium
+FKO000117,CUS00101,Mumbai,Electronics,2026-04-05,2026-04-12,,24976,Cancelled,,1,20539,1,0,0,False,True,False,1,Medium
+FKO000707,CUS00090,Delhi,Sports,2026-03-02,2026-03-08,,2812,Pending,,1,20512,1,1,0,False,True,False,1,Medium
+FKO000810,CUS00640,Mumbai,Fashion,2026-06-16,2026-06-21,,3358,Shipped,,1,20494,1,0,0,False,True,False,1,Medium
+FKO000425,CUS00514,Pune,Electronics,2026-06-16,2026-06-21,,14312,Pending,,3,20478,1,0,0,False,True,False,1,Medium
+FKO000659,CUS00076,Pune,Sports,2026-06-20,2026-06-27,2026-06-27,54678,Delivered,0.0,1,20419,1,0,0,False,True,False,1,Medium
+FKO000962,CUS00011,Noida,Beauty,2026-06-11,2026-06-14,2026-06-17,63719,Delivered,3.0,1,20369,1,0,0,False,True,False,1,Medium
+FKO000948,CUS00055,Bengaluru,Fashion,2026-03-29,2026-04-03,,18367,Shipped,,1,20365,1,1,0,False,True,False,1,Medium
+FKO000608,CUS00420,Ahmedabad,Beauty,2026-04-16,2026-04-20,,2910,Pending,,1,20310,0,2,1,False,False,True,1,Medium
+FKO001516,CUS00675,Delhi,Grocery,2026-06-15,2026-06-21,2026-06-21,28836,Delivered,0.0,1,20287,1,0,0,False,True,False,1,Medium
+FKO001284,CUS00362,Lucknow,Sports,2026-06-13,2026-06-16,2026-06-17,31298,Delivered,1.0,2,20277,0,2,0,False,False,True,1,Medium
+FKO000219,CUS00347,Lucknow,Beauty,2026-07-05,2026-07-12,,18150,Pending,,1,20150,1,0,0,False,True,False,1,Medium
+FKO000370,CUS00469,Lucknow,Electronics,2026-01-26,2026-02-02,,10220,Shipped,,2,19921,1,1,0,False,True,False,1,Medium
+FKO000516,CUS00598,Chennai,Beauty,2026-04-06,2026-04-08,,21856,Shipped,,1,19908,0,3,1,False,False,True,1,Medium
+FKO000824,CUS00383,Jaipur,Grocery,2026-03-06,2026-03-09,2026-03-08,39422,Delivered,-1.0,1,19825,1,1,1,False,True,False,1,Medium
+FKO001304,CUS00092,Noida,Home & Kitchen,2026-04-07,2026-04-09,2026-04-09,40116,Delivered,0.0,1,19656,1,0,0,False,True,False,1,Medium
+FKO000906,CUS00437,Indore,Beauty,2026-02-13,2026-02-16,,21759,Shipped,,2,19625,2,1,0,False,True,False,1,Medium
+FKO000191,CUS00393,Noida,Home & Kitchen,2026-07-21,2026-07-26,2026-07-27,13664,Delivered,1.0,1,19620,0,2,0,False,False,True,1,Medium
+FKO000133,CUS00167,Delhi,Books,2026-05-10,2026-05-17,2026-05-19,25120,Delivered,2.0,1,19520,1,0,0,False,True,False,1,Medium
+FKO001155,CUS00081,Ahmedabad,Grocery,2026-05-19,2026-05-23,,52145,Cancelled,,1,19474,1,0,0,False,True,False,1,Medium
+FKO000012,CUS00387,Hyderabad,Grocery,2026-05-16,2026-05-23,,6975,Shipped,,1,19464,1,0,0,False,True,False,1,Medium
+FKO001591,CUS00334,Indore,Grocery,2026-04-11,2026-04-15,,13855,Pending,,1,19461,1,0,0,False,True,False,1,Medium
+FKO000134,CUS00093,Bengaluru,Fashion,2026-02-03,2026-02-06,2026-02-06,20184,Delivered,0.0,1,19448,1,0,0,False,True,False,1,Medium
+FKO000244,CUS00246,Bengaluru,Home & Kitchen,2026-02-10,2026-02-16,2026-02-19,38789,Delivered,3.0,2,19343,1,0,0,False,True,False,1,Medium
+FKO001177,CUS00186,Kolkata,Beauty,2026-07-25,2026-07-31,2026-07-31,17498,Delivered,0.0,2,19317,1,1,0,False,True,False,1,Medium
+FKO000647,CUS00742,Delhi,Beauty,2026-05-01,2026-05-09,2026-05-09,35636,Delivered,0.0,1,19144,1,0,0,False,True,False,1,Medium
+FKO001080,CUS00253,Chennai,Electronics,2026-04-19,2026-04-22,2026-04-27,51319,Delivered,5.0,1,19127,0,0,0,True,False,False,1,Medium
+FKO000827,CUS00175,Ahmedabad,Beauty,2026-07-05,2026-07-12,,55049,Cancelled,,1,19115,1,1,0,False,True,False,1,Medium
+FKO001447,CUS00265,Noida,Sports,2026-07-29,2026-08-06,2026-08-08,21614,Delivered,2.0,1,19078,1,0,0,False,True,False,1,Medium
+FKO000711,CUS00707,Hyderabad,Grocery,2026-06-22,2026-06-30,,10648,Cancelled,,1,19055,0,2,1,False,False,True,1,Medium
+FKO000946,CUS00070,Hyderabad,Appliances,2026-06-19,2026-06-22,,38267,Pending,,1,18995,1,0,0,False,True,False,1,Medium
+FKO001039,CUS00069,Indore,Grocery,2026-06-20,2026-06-23,2026-06-23,22918,Delivered,0.0,2,18952,1,0,0,False,True,False,1,Medium
+FKO000488,CUS00248,Mumbai,Beauty,2026-05-03,2026-05-08,2026-05-11,7251,Delivered,3.0,1,18898,1,0,0,False,True,False,1,Medium
+FKO000627,CUS00181,Pune,Books,2026-04-30,2026-05-02,2026-04-30,42344,Delivered,-2.0,1,18893,1,1,1,False,True,False,1,Medium
+FKO001562,CUS00063,Ahmedabad,Appliances,2026-08-09,2026-08-11,2026-08-12,30130,Delivered,1.0,1,18831,1,0,0,False,True,False,1,Medium
+FKO001442,CUS00647,Kolkata,Books,2026-02-16,2026-02-18,,4801,Pending,,1,18799,0,2,0,False,False,True,1,Medium
+FKO001431,CUS00170,Noida,Books,2026-06-11,2026-06-18,2026-06-17,21939,Delivered,-1.0,1,18691,0,2,1,False,False,True,1,Medium
+FKO000892,CUS00049,Kolkata,Fashion,2026-03-13,2026-03-17,2026-03-18,4878,Delivered,1.0,1,18670,0,2,0,False,False,True,1,Medium
+FKO000642,CUS00676,Jaipur,Fashion,2026-05-12,2026-05-17,,44496,Shipped,,1,18650,1,1,0,False,True,False,1,Medium
+FKO001152,CUS00678,Jaipur,Sports,2026-01-06,2026-01-13,2026-01-10,15304,Delivered,-3.0,1,18647,1,0,0,False,True,False,1,Medium
+FKO001397,CUS00455,Jaipur,Sports,2026-01-24,2026-01-30,2026-02-03,4556,Delivered,4.0,1,18593,0,1,0,True,False,False,1,Medium
+FKO001064,CUS00569,Delhi,Appliances,2026-07-10,2026-07-13,2026-07-15,36550,Delivered,2.0,1,18487,1,1,0,False,True,False,1,Medium
+FKO000862,CUS00613,Bengaluru,Grocery,2026-02-13,2026-02-18,2026-02-21,50122,Delivered,3.0,2,18477,1,1,1,False,True,False,1,Medium
+FKO000691,CUS00128,Noida,Beauty,2026-03-27,2026-04-01,,40222,Cancelled,,2,18364,1,0,0,False,True,False,1,Medium
+FKO000609,CUS00482,Indore,Electronics,2026-01-12,2026-01-19,,7728,Shipped,,1,18293,1,1,1,False,True,False,1,Medium
+FKO000065,CUS00408,Chennai,Grocery,2026-04-04,2026-04-11,2026-04-13,44109,Delivered,2.0,2,18230,2,0,0,False,True,False,1,Medium
+FKO001071,CUS00167,Chennai,Home & Kitchen,2026-03-30,2026-04-01,2026-04-02,55970,Delivered,1.0,2,18224,1,1,1,False,True,False,1,Medium
+FKO001356,CUS00278,Jaipur,Beauty,2026-05-09,2026-05-14,2026-05-16,33867,Delivered,2.0,1,18126,1,1,0,False,True,False,1,Medium
+FKO000135,CUS00402,Pune,Home & Kitchen,2026-07-14,2026-07-18,,47456,Shipped,,2,18090,1,0,0,False,True,False,1,Medium
+FKO000308,CUS00518,Mumbai,Electronics,2026-06-29,2026-07-03,2026-07-05,18656,Delivered,2.0,3,18071,1,1,0,False,True,False,1,Medium
+FKO001153,CUS00151,Lucknow,Electronics,2026-08-11,2026-08-19,2026-08-19,32049,Delivered,0.0,1,17721,1,1,0,False,True,False,1,Medium
+FKO000040,CUS00543,Noida,Grocery,2026-06-05,2026-06-08,2026-06-12,3112,Delivered,4.0,2,17678,0,1,0,True,False,False,1,Medium
+FKO000407,CUS00659,Lucknow,Beauty,2026-04-13,2026-04-20,2026-04-20,50161,Delivered,0.0,2,17628,1,0,0,False,True,False,1,Medium
+FKO000379,CUS00100,Kolkata,Grocery,2026-03-18,2026-03-20,2026-03-17,7069,Delivered,-3.0,1,17517,0,3,1,False,False,True,1,Medium
+FKO001334,CUS00086,Noida,Appliances,2026-04-24,2026-05-02,2026-05-02,63479,Delivered,0.0,1,17494,1,1,0,False,True,False,1,Medium
+FKO001195,CUS00474,Ahmedabad,Books,2026-08-09,2026-08-11,,593,Shipped,,1,17421,1,1,1,False,True,False,1,Medium
+FKO000848,CUS00317,Mumbai,Home & Kitchen,2026-08-10,2026-08-15,2026-08-12,11488,Delivered,-3.0,1,17392,0,2,2,False,False,True,1,Medium
+FKO001214,CUS00153,Pune,Fashion,2026-07-03,2026-07-11,,26603,Shipped,,1,17356,1,1,1,False,True,False,1,Medium
+FKO000863,CUS00600,Noida,Electronics,2026-01-13,2026-01-17,,46534,Pending,,1,17355,0,2,0,False,False,True,1,Medium
+FKO000239,CUS00091,Ahmedabad,Grocery,2026-07-10,2026-07-15,2026-07-25,21162,Delivered,10.0,1,17351,0,0,0,True,False,False,1,Medium
+FKO001573,CUS00633,Delhi,Books,2026-05-12,2026-05-17,2026-05-21,56745,Delivered,4.0,2,17335,0,0,0,True,False,False,1,Medium
+FKO000654,CUS00737,Kolkata,Electronics,2026-01-06,2026-01-10,,30735,Pending,,1,17306,1,0,0,False,True,False,1,Medium
+FKO000763,CUS00373,Noida,Books,2026-06-28,2026-07-06,2026-07-05,26185,Delivered,-1.0,1,17094,1,0,0,False,True,False,1,Medium
+FKO000265,CUS00255,Pune,Appliances,2026-06-13,2026-06-18,2026-06-18,43168,Delivered,0.0,1,17080,0,2,1,False,False,True,1,Medium
+FKO001110,CUS00615,Indore,Electronics,2026-07-29,2026-08-03,2026-08-05,21947,Delivered,2.0,1,17001,1,0,0,False,True,False,1,Medium
+FKO001262,CUS00652,Delhi,Home & Kitchen,2026-08-12,2026-08-19,2026-08-19,7680,Delivered,0.0,1,16967,1,0,0,False,True,False,1,Medium
+FKO001446,CUS00506,Hyderabad,Books,2026-04-30,2026-05-04,2026-05-06,45755,Delivered,2.0,1,16912,1,1,0,False,True,False,1,Medium
+FKO000211,CUS00584,Bengaluru,Electronics,2026-06-16,2026-06-24,2026-06-23,8935,Delivered,-1.0,1,16883,1,1,0,False,True,False,1,Medium
+FKO001340,CUS00402,Bengaluru,Beauty,2026-03-12,2026-03-17,2026-03-16,29519,Delivered,-1.0,2,16878,0,2,1,False,False,True,1,Medium
+FKO000760,CUS00164,Kolkata,Beauty,2026-04-12,2026-04-15,2026-04-16,49831,Delivered,1.0,1,16705,0,2,1,False,False,True,1,Medium
+FKO000483,CUS00502,Pune,Sports,2026-03-03,2026-03-06,,39892,Pending,,1,16666,1,1,0,False,True,False,1,Medium
+FKO001287,CUS00532,Kolkata,Appliances,2026-04-11,2026-04-16,2026-04-17,61079,Delivered,1.0,2,16655,0,2,1,False,False,True,1,Medium
+FKO000127,CUS00130,Noida,Books,2026-04-13,2026-04-21,,16475,Pending,,1,16537,0,2,0,False,False,True,1,Medium
+FKO000015,CUS00308,Kolkata,Beauty,2026-08-12,2026-08-16,2026-08-16,21032,Delivered,0.0,1,16474,1,0,0,False,True,False,1,Medium
+FKO001323,CUS00417,Delhi,Appliances,2026-07-23,2026-07-27,,61321,Cancelled,,1,16420,0,2,0,False,False,True,1,Medium
+FKO000128,CUS00270,Chennai,Sports,2026-05-25,2026-05-30,2026-06-04,32946,Delivered,5.0,1,16371,0,1,0,True,False,False,1,Medium
+FKO001465,CUS00740,Bengaluru,Beauty,2026-05-05,2026-05-12,,735,Pending,,1,16352,0,5,1,False,False,True,1,Medium
+FKO000689,CUS00582,Hyderabad,Electronics,2026-05-02,2026-05-06,2026-05-07,26476,Delivered,1.0,2,16272,1,0,0,False,True,False,1,Medium
+FKO001439,CUS00449,Kolkata,Grocery,2026-04-21,2026-04-26,2026-05-03,8281,Delivered,7.0,2,16262,0,0,0,True,False,False,1,Medium
+FKO000950,CUS00439,Ahmedabad,Grocery,2026-07-12,2026-07-18,2026-07-17,23601,Delivered,-1.0,1,16243,0,3,1,False,False,True,1,Medium
+FKO000884,CUS00120,Lucknow,Beauty,2026-08-13,2026-08-15,2026-08-18,4284,Delivered,3.0,1,16226,1,0,0,False,True,False,1,Medium
+FKO000393,CUS00067,Jaipur,Beauty,2026-02-06,2026-02-12,,51516,Shipped,,2,16166,0,2,1,False,False,True,1,Medium
+FKO001555,CUS00111,Lucknow,Grocery,2026-03-09,2026-03-14,2026-03-24,60008,Delivered,10.0,1,16110,0,1,0,True,False,False,1,Medium
+FKO000594,CUS00233,Lucknow,Electronics,2026-06-08,2026-06-12,2026-06-09,46711,Delivered,-3.0,1,16049,1,1,0,False,True,False,1,Medium
+FKO000314,CUS00121,Mumbai,Sports,2026-02-08,2026-02-11,2026-02-12,43306,Delivered,1.0,1,16031,1,1,1,False,True,False,1,Medium
+FKO001477,CUS00007,Hyderabad,Appliances,2026-07-18,2026-07-20,,19175,Shipped,,2,16027,1,1,1,False,True,False,1,Medium
+FKO000932,CUS00680,Jaipur,Home & Kitchen,2026-05-11,2026-05-15,2026-05-16,4202,Delivered,1.0,1,15947,1,1,1,False,True,False,1,Medium
+FKO000070,CUS00153,Noida,Appliances,2026-06-10,2026-06-15,2026-06-16,59679,Delivered,1.0,1,15884,1,0,0,False,True,False,1,Medium
+FKO000254,CUS00344,Ahmedabad,Home & Kitchen,2026-04-10,2026-04-16,2026-04-16,63094,Delivered,0.0,2,15698,1,1,1,False,True,False,1,Medium
+FKO000085,CUS00471,Jaipur,Appliances,2026-03-12,2026-03-18,,63984,Shipped,,1,15556,1,1,0,False,True,False,1,Medium
+FKO000005,CUS00542,Lucknow,Grocery,2026-02-21,2026-02-26,2026-02-27,37855,Delivered,1.0,2,15427,1,0,0,False,True,False,1,Medium
+FKO000956,CUS00741,Delhi,Beauty,2026-08-14,2026-08-22,,27276,Shipped,,1,15357,1,0,0,False,True,False,1,Medium
+FKO000453,CUS00087,Lucknow,Home & Kitchen,2026-02-22,2026-02-26,,34258,Pending,,1,15347,1,0,0,False,True,False,1,Medium
+FKO001252,CUS00018,Kolkata,Appliances,2026-07-29,2026-07-31,,9786,Shipped,,1,15255,0,2,1,False,False,True,1,Medium
+FKO000744,CUS00491,Kolkata,Fashion,2026-01-09,2026-01-13,2026-01-13,20704,Delivered,0.0,1,14920,1,0,0,False,True,False,1,Medium
+FKO000229,CUS00599,Jaipur,Fashion,2026-01-24,2026-01-30,2026-02-01,54822,Delivered,2.0,1,14907,0,2,1,False,False,True,1,Medium
+FKO001536,CUS00700,Lucknow,Books,2026-03-06,2026-03-08,2026-03-08,34734,Delivered,0.0,1,14664,0,2,0,False,False,True,1,Medium
+FKO000430,CUS00393,Jaipur,Sports,2026-04-28,2026-05-04,2026-05-07,25577,Delivered,3.0,1,14656,1,1,1,False,True,False,1,Medium
+FKO001596,CUS00525,Indore,Home & Kitchen,2026-07-02,2026-07-10,,46888,Shipped,,1,14648,0,3,0,False,False,True,1,Medium
+FKO000118,CUS00120,Bengaluru,Sports,2026-06-05,2026-06-12,2026-06-12,16539,Delivered,0.0,2,14608,1,0,0,False,True,False,1,Medium
+FKO001594,CUS00556,Delhi,Grocery,2026-08-17,2026-08-21,,56902,Pending,,1,14590,1,1,0,False,True,False,1,Medium
+FKO000878,CUS00099,Ahmedabad,Beauty,2026-02-18,2026-02-26,2026-02-26,56338,Delivered,0.0,1,14565,1,1,0,False,True,False,1,Medium
+FKO000300,CUS00026,Hyderabad,Home & Kitchen,2026-01-30,2026-02-04,,4304,Shipped,,1,14526,1,0,0,False,True,False,1,Medium
+FKO000910,CUS00673,Delhi,Beauty,2026-01-18,2026-01-24,,18942,Shipped,,1,14456,0,2,1,False,False,True,1,Medium
+FKO001277,CUS00589,Ahmedabad,Sports,2026-01-18,2026-01-26,2026-01-26,46494,Delivered,0.0,1,14424,1,1,0,False,True,False,1,Medium
+FKO000472,CUS00324,Chennai,Books,2026-04-30,2026-05-06,2026-05-03,53546,Delivered,-3.0,2,14301,2,0,0,False,True,False,1,Medium
+FKO000960,CUS00020,Bengaluru,Home & Kitchen,2026-03-22,2026-03-28,,13686,Shipped,,1,14297,1,1,0,False,True,False,1,Medium
+FKO001534,CUS00315,Kolkata,Home & Kitchen,2026-05-18,2026-05-23,2026-05-24,15079,Delivered,1.0,2,14256,0,2,1,False,False,True,1,Medium
+FKO001412,CUS00661,Chennai,Books,2026-06-22,2026-06-24,2026-06-26,61104,Delivered,2.0,1,14218,1,1,0,False,True,False,1,Medium
+FKO000449,CUS00005,Chennai,Home & Kitchen,2026-08-04,2026-08-10,2026-08-11,41725,Delivered,1.0,1,14187,1,0,0,False,True,False,1,Medium
+FKO000285,CUS00098,Delhi,Grocery,2026-07-29,2026-07-31,,21683,Shipped,,2,14050,1,1,0,False,True,False,1,Medium
+FKO000980,CUS00559,Kolkata,Sports,2026-04-28,2026-05-02,2026-05-02,23566,Delivered,0.0,1,14047,1,0,0,False,True,False,1,Medium
+FKO000539,CUS00135,Ahmedabad,Sports,2026-02-03,2026-02-11,,2285,Cancelled,,1,14043,1,0,0,False,True,False,1,Medium
+FKO000246,CUS00328,Bengaluru,Fashion,2026-04-02,2026-04-09,2026-04-12,32580,Delivered,3.0,1,13847,1,0,0,False,True,False,1,Medium
+FKO001044,CUS00343,Pune,Beauty,2026-02-02,2026-02-09,,49673,Pending,,1,13825,1,0,0,False,True,False,1,Medium
+FKO000217,CUS00370,Hyderabad,Appliances,2026-08-10,2026-08-16,,35044,Shipped,,1,13776,0,2,0,False,False,True,1,Medium
+FKO000661,CUS00080,Indore,Electronics,2026-06-22,2026-06-28,2026-06-27,26292,Delivered,-1.0,1,13620,1,1,0,False,True,False,1,Medium
+FKO001019,CUS00665,Bengaluru,Electronics,2026-04-12,2026-04-15,,35338,Pending,,2,13576,1,0,0,False,True,False,1,Medium
+FKO000410,CUS00609,Pune,Grocery,2026-01-29,2026-02-05,,48227,Pending,,1,13547,0,2,1,False,False,True,1,Medium
+FKO000331,CUS00607,Delhi,Home & Kitchen,2026-08-15,2026-08-17,,7963,Cancelled,,2,13541,1,1,0,False,True,False,1,Medium
+FKO000195,CUS00217,Delhi,Fashion,2026-07-24,2026-07-31,,21097,Shipped,,2,13481,0,2,1,False,False,True,1,Medium
+FKO001458,CUS00747,Noida,Appliances,2026-01-13,2026-01-20,2026-01-21,47705,Delivered,1.0,1,13447,1,0,0,False,True,False,1,Medium
+FKO001264,CUS00742,Noida,Books,2026-03-18,2026-03-22,2026-03-23,35441,Delivered,1.0,1,13397,1,0,0,False,True,False,1,Medium
+FKO001503,CUS00286,Lucknow,Grocery,2026-02-25,2026-03-01,,3516,Shipped,,1,13333,1,0,0,False,True,False,1,Medium
+FKO000447,CUS00031,Indore,Books,2026-04-28,2026-05-05,2026-05-03,12305,Delivered,-2.0,1,13298,0,2,0,False,False,True,1,Medium
+FKO001184,CUS00139,Indore,Grocery,2026-07-23,2026-07-30,2026-07-31,23768,Delivered,1.0,1,13258,0,2,1,False,False,True,1,Medium
+FKO000271,CUS00524,Delhi,Home & Kitchen,2026-04-25,2026-05-03,2026-05-02,19844,Delivered,-1.0,1,13178,1,1,0,False,True,False,1,Medium
+FKO001513,CUS00447,Indore,Home & Kitchen,2026-01-30,2026-02-06,2026-02-06,52644,Delivered,0.0,1,13118,1,0,0,False,True,False,1,Medium
+FKO000585,CUS00589,Kolkata,Electronics,2026-07-17,2026-07-21,,52091,Cancelled,,2,13099,1,1,0,False,True,False,1,Medium
+FKO001253,CUS00149,Noida,Grocery,2026-03-28,2026-03-30,2026-03-31,46937,Delivered,1.0,1,13086,1,0,0,False,True,False,1,Medium
+FKO000781,CUS00153,Delhi,Grocery,2026-04-25,2026-04-28,2026-05-03,55461,Delivered,5.0,1,13044,0,0,0,True,False,False,1,Medium
+FKO001546,CUS00745,Noida,Appliances,2026-02-23,2026-02-26,,52599,Pending,,1,12946,1,1,0,False,True,False,1,Medium
+FKO000580,CUS00297,Mumbai,Appliances,2026-08-09,2026-08-14,,31139,Cancelled,,1,12945,1,1,0,False,True,False,1,Medium
+FKO000670,CUS00723,Hyderabad,Books,2026-05-23,2026-05-25,2026-06-01,3431,Delivered,7.0,2,12721,0,0,0,True,False,False,1,Medium
+FKO000720,CUS00756,Kolkata,Grocery,2026-01-29,2026-02-06,2026-02-06,8747,Delivered,0.0,1,12697,1,1,0,False,True,False,1,Medium
+FKO000238,CUS00433,Ahmedabad,Grocery,2026-03-07,2026-03-10,2026-03-11,59364,Delivered,1.0,1,12616,1,0,0,False,True,False,1,Medium
+FKO001376,CUS00359,Bengaluru,Grocery,2026-07-14,2026-07-22,2026-07-23,15242,Delivered,1.0,2,12527,2,0,0,False,True,False,1,Medium
+FKO000695,CUS00044,Bengaluru,Appliances,2026-05-23,2026-05-26,2026-05-26,51886,Delivered,0.0,1,12472,1,0,0,False,True,False,1,Medium
+FKO000097,CUS00014,Bengaluru,Grocery,2026-07-01,2026-07-04,2026-07-11,42138,Delivered,7.0,1,12259,0,1,0,True,False,False,1,Medium
+FKO001520,CUS00711,Jaipur,Electronics,2026-05-03,2026-05-11,2026-05-14,25677,Delivered,3.0,1,12251,1,1,0,False,True,False,1,Medium
+FKO000433,CUS00517,Noida,Home & Kitchen,2026-07-01,2026-07-07,2026-07-10,47749,Delivered,3.0,2,12153,0,3,1,False,False,True,1,Medium
+FKO001592,CUS00438,Pune,Home & Kitchen,2026-02-01,2026-02-04,,14321,Pending,,1,12100,1,1,0,False,True,False,1,Medium
+FKO001564,CUS00542,Hyderabad,Appliances,2026-03-17,2026-03-25,,13767,Shipped,,1,12046,1,0,0,False,True,False,1,Medium
+FKO000584,CUS00216,Mumbai,Home & Kitchen,2026-04-25,2026-05-03,,22092,Pending,,1,11997,1,1,1,False,True,False,1,Medium
+FKO001317,CUS00507,Indore,Appliances,2026-05-28,2026-06-02,2026-06-02,42468,Delivered,0.0,1,11989,1,0,0,False,True,False,1,Medium
+FKO000644,CUS00621,Pune,Beauty,2026-01-23,2026-01-26,,40160,Cancelled,,1,11983,0,2,1,False,False,True,1,Medium
+FKO001171,CUS00667,Noida,Books,2026-04-23,2026-05-01,2026-05-02,21671,Delivered,1.0,1,11956,1,1,0,False,True,False,1,Medium
+FKO000144,CUS00655,Ahmedabad,Appliances,2026-04-27,2026-05-05,,11074,Cancelled,,1,11759,0,2,0,False,False,True,1,Medium
+FKO001568,CUS00336,Noida,Grocery,2026-08-04,2026-08-07,2026-08-12,9722,Delivered,5.0,1,11713,0,1,1,True,False,False,1,Medium
+FKO000807,CUS00218,Ahmedabad,Beauty,2026-04-01,2026-04-08,2026-04-13,14706,Delivered,5.0,1,11654,0,0,0,True,False,False,1,Medium
+FKO001529,CUS00249,Pune,Beauty,2026-05-26,2026-06-01,2026-06-04,8443,Delivered,3.0,1,11647,1,0,0,False,True,False,1,Medium
+FKO001552,CUS00422,Noida,Grocery,2026-02-18,2026-02-21,2026-02-25,28278,Delivered,4.0,1,11575,0,0,0,True,False,False,1,Medium
+FKO001429,CUS00100,Bengaluru,Books,2026-08-17,2026-08-24,2026-08-25,43093,Delivered,1.0,1,11561,1,0,0,False,True,False,1,Medium
+FKO000051,CUS00580,Noida,Sports,2026-01-28,2026-02-02,2026-02-03,56571,Delivered,1.0,1,11480,0,2,1,False,False,True,1,Medium
+FKO000470,CUS00571,Lucknow,Home & Kitchen,2026-06-15,2026-06-20,,57285,Shipped,,2,11312,1,0,0,False,True,False,1,Medium
+FKO001489,CUS00450,Bengaluru,Books,2026-04-19,2026-04-24,2026-04-24,24863,Delivered,0.0,1,11275,1,0,0,False,True,False,1,Medium
+FKO000588,CUS00295,Chennai,Beauty,2026-04-02,2026-04-05,,32655,Shipped,,1,11271,1,0,0,False,True,False,1,Medium
+FKO000816,CUS00543,Ahmedabad,Electronics,2026-07-05,2026-07-10,2026-07-11,48323,Delivered,1.0,1,11250,1,0,0,False,True,False,1,Medium
+FKO000544,CUS00591,Delhi,Electronics,2026-01-20,2026-01-27,2026-02-01,42189,Delivered,5.0,1,11019,0,1,0,True,False,False,1,Medium
+FKO001313,CUS00318,Noida,Electronics,2026-08-16,2026-08-20,2026-08-24,13799,Delivered,4.0,1,11019,0,0,0,True,False,False,1,Medium
+FKO000568,CUS00289,Mumbai,Grocery,2026-03-18,2026-03-20,,52372,Pending,,1,10999,1,0,0,False,True,False,1,Medium
+FKO000959,CUS00025,Kolkata,Electronics,2026-07-27,2026-08-04,,61896,Cancelled,,3,10996,2,0,0,False,True,False,1,Medium
+FKO000754,CUS00243,Pune,Electronics,2026-03-11,2026-03-14,2026-03-17,22794,Delivered,3.0,2,10770,1,1,0,False,True,False,1,Medium
+FKO000501,CUS00028,Lucknow,Appliances,2026-06-22,2026-06-24,2026-06-24,9267,Delivered,0.0,1,10651,0,2,1,False,False,True,1,Medium
+FKO001595,CUS00027,Bengaluru,Books,2026-05-18,2026-05-24,2026-05-28,33721,Delivered,4.0,1,10638,0,0,0,True,False,False,1,Medium
+FKO000236,CUS00179,Delhi,Grocery,2026-01-02,2026-01-10,,24586,Cancelled,,1,10518,1,1,0,False,True,False,1,Medium
+FKO001349,CUS00247,Kolkata,Electronics,2026-04-27,2026-05-04,2026-05-14,40809,Delivered,10.0,1,10514,0,0,0,True,False,False,1,Medium
+FKO001115,CUS00110,Lucknow,Home & Kitchen,2026-04-15,2026-04-17,2026-04-19,7064,Delivered,2.0,3,10393,1,0,0,False,True,False,1,Medium
+FKO000977,CUS00730,Hyderabad,Appliances,2026-06-22,2026-06-27,,13928,Pending,,3,10391,1,0,0,False,True,False,1,Medium
+FKO000241,CUS00662,Pune,Fashion,2026-02-04,2026-02-12,2026-02-13,45329,Delivered,1.0,3,10362,2,1,0,False,True,False,1,Medium
+FKO001285,CUS00363,Jaipur,Fashion,2026-08-12,2026-08-17,2026-08-18,24639,Delivered,1.0,1,10150,1,0,0,False,True,False,1,Medium
+FKO000064,CUS00388,Bengaluru,Beauty,2026-07-10,2026-07-18,2026-07-18,58417,Delivered,0.0,1,10115,1,0,0,False,True,False,1,Medium
+FKO001473,CUS00508,Mumbai,Appliances,2026-01-26,2026-01-31,2026-02-01,28923,Delivered,1.0,1,10020,1,1,0,False,True,False,1,Medium
+FKO000227,CUS00286,Hyderabad,Sports,2026-04-05,2026-04-07,2026-04-07,31903,Delivered,0.0,1,9919,0,3,1,False,False,True,1,Medium
+FKO000808,CUS00754,Ahmedabad,Grocery,2026-05-24,2026-05-27,2026-06-03,52417,Delivered,7.0,1,9898,0,0,0,True,False,False,1,Medium
+FKO001218,CUS00558,Lucknow,Electronics,2026-07-18,2026-07-23,2026-07-22,25192,Delivered,-1.0,1,9863,0,3,2,False,False,True,1,Medium
+FKO000602,CUS00447,Kolkata,Sports,2026-02-22,2026-02-28,,40801,Shipped,,2,9826,1,1,1,False,True,False,1,Medium
+FKO000469,CUS00026,Noida,Electronics,2026-06-11,2026-06-13,2026-06-13,24375,Delivered,0.0,1,9793,1,1,0,False,True,False,1,Medium
+FKO000360,CUS00753,Indore,Beauty,2026-07-17,2026-07-21,2026-07-21,4861,Delivered,0.0,1,9674,0,2,1,False,False,True,1,Medium
+FKO001537,CUS00088,Mumbai,Grocery,2026-06-04,2026-06-08,,22730,Pending,,2,9542,1,0,0,False,True,False,1,Medium
+FKO001413,CUS00295,Chennai,Electronics,2026-04-15,2026-04-23,2026-04-22,5344,Delivered,-1.0,1,9523,1,0,0,False,True,False,1,Medium
+FKO001506,CUS00156,Mumbai,Electronics,2026-06-24,2026-06-30,2026-07-04,45378,Delivered,4.0,1,9481,0,1,0,True,False,False,1,Medium
+FKO000901,CUS00722,Chennai,Electronics,2026-07-04,2026-07-12,2026-07-16,5147,Delivered,4.0,1,9477,0,0,0,True,False,False,1,Medium
+FKO001530,CUS00205,Hyderabad,Appliances,2026-07-12,2026-07-19,2026-07-20,8624,Delivered,1.0,1,9432,1,1,1,False,True,False,1,Medium
+FKO000411,CUS00156,Pune,Sports,2026-03-15,2026-03-21,2026-03-24,26258,Delivered,3.0,1,9415,1,1,0,False,True,False,1,Medium
+FKO000538,CUS00180,Mumbai,Sports,2026-05-02,2026-05-05,2026-05-06,34588,Delivered,1.0,3,9206,2,0,0,False,True,False,1,Medium
+FKO000801,CUS00397,Delhi,Home & Kitchen,2026-04-23,2026-04-29,2026-04-26,36817,Delivered,-3.0,1,9160,1,1,0,False,True,False,1,Medium
+FKO000712,CUS00241,Noida,Electronics,2026-01-28,2026-02-02,2026-02-05,3863,Delivered,3.0,1,9144,0,2,0,False,False,True,1,Medium
+FKO000618,CUS00089,Hyderabad,Fashion,2026-05-21,2026-05-27,2026-05-30,6947,Delivered,3.0,2,9102,1,1,1,False,True,False,1,Medium
+FKO001291,CUS00562,Hyderabad,Grocery,2026-01-06,2026-01-10,2026-01-13,54323,Delivered,3.0,1,9097,1,0,0,False,True,False,1,Medium
+FKO000028,CUS00752,Pune,Beauty,2026-07-04,2026-07-09,2026-07-11,19742,Delivered,2.0,1,9093,1,1,0,False,True,False,1,Medium
+FKO000234,CUS00701,Bengaluru,Beauty,2026-05-06,2026-05-08,2026-05-18,6772,Delivered,10.0,1,9052,0,0,0,True,False,False,1,Medium
+FKO000874,CUS00738,Noida,Books,2026-04-13,2026-04-18,,18633,Cancelled,,2,9037,1,0,0,False,True,False,1,Medium
+FKO001393,CUS00119,Hyderabad,Home & Kitchen,2026-03-09,2026-03-11,2026-03-12,20438,Delivered,1.0,1,9012,0,2,2,False,False,True,1,Medium
+FKO001004,CUS00394,Pune,Grocery,2026-05-15,2026-05-18,,29352,Shipped,,1,8882,1,0,0,False,True,False,1,Medium
+FKO000891,CUS00228,Kolkata,Sports,2026-06-04,2026-06-12,2026-06-19,5406,Delivered,7.0,1,8801,0,1,1,True,False,False,1,Medium
+FKO000842,CUS00543,Lucknow,Books,2026-02-16,2026-02-24,,20827,Cancelled,,1,8672,0,4,2,False,False,True,1,Medium
+FKO000662,CUS00740,Lucknow,Grocery,2026-02-17,2026-02-22,,48098,Pending,,1,8620,1,0,0,False,True,False,1,Medium
+FKO000380,CUS00236,Bengaluru,Appliances,2026-05-17,2026-05-19,2026-05-19,9207,Delivered,0.0,1,8584,1,0,0,False,True,False,1,Medium
+FKO000747,CUS00460,Bengaluru,Grocery,2026-06-26,2026-06-30,,38603,Delivered,,1,8554,0,3,2,False,False,True,1,Medium
+FKO000137,CUS00632,Indore,Appliances,2026-04-25,2026-04-29,2026-04-29,58445,Delivered,0.0,1,8501,1,1,0,False,True,False,1,Medium
+FKO000026,CUS00007,Noida,Books,2026-04-06,2026-04-10,2026-04-12,41435,Delivered,2.0,1,8491,1,1,1,False,True,False,1,Medium
+FKO000377,CUS00325,Noida,Books,2026-05-10,2026-05-12,,9796,Pending,,2,8448,0,3,1,False,False,True,1,Medium
+FKO001414,CUS00295,Kolkata,Electronics,2026-07-12,2026-07-18,2026-07-25,33867,Delivered,7.0,1,8428,0,1,1,True,False,False,1,Medium
+FKO000598,CUS00049,Lucknow,Grocery,2026-03-27,2026-03-31,2026-04-01,2003,Delivered,1.0,1,8416,1,1,1,False,True,False,1,Medium
+FKO000703,CUS00044,Indore,Beauty,2026-04-15,2026-04-18,2026-04-21,10508,Delivered,3.0,2,8299,1,0,0,False,True,False,1,Medium
+FKO001438,CUS00194,Chennai,Beauty,2026-04-09,2026-04-16,2026-04-18,58186,Delivered,2.0,1,8295,1,0,0,False,True,False,1,Medium
+FKO001448,CUS00336,Lucknow,Appliances,2026-06-17,2026-06-23,,55109,Shipped,,1,8252,1,0,0,False,True,False,1,Medium
+FKO000101,CUS00545,Delhi,Sports,2026-04-01,2026-04-06,2026-04-07,54808,Delivered,1.0,1,8167,1,0,0,False,True,False,1,Medium
+FKO000153,CUS00179,Pune,Grocery,2026-04-22,2026-04-25,,38958,Shipped,,1,8131,0,2,0,False,False,True,1,Medium
+FKO001354,CUS00507,Jaipur,Sports,2026-04-05,2026-04-12,,27251,Pending,,2,7892,2,1,0,False,True,False,1,Medium
+FKO000202,CUS00381,Bengaluru,Home & Kitchen,2026-07-08,2026-07-14,2026-07-14,42574,Delivered,0.0,1,7722,1,0,0,False,True,False,1,Medium
+FKO000481,CUS00132,Bengaluru,Appliances,2026-02-26,2026-03-02,2026-02-28,43374,Delivered,-2.0,1,7565,1,0,0,False,True,False,1,Medium
+FKO001227,CUS00536,Jaipur,Sports,2026-08-01,2026-08-08,2026-08-10,7605,Delivered,2.0,1,7487,1,1,0,False,True,False,1,Medium
+FKO001135,CUS00156,Pune,Appliances,2026-08-18,2026-08-21,,7738,Pending,,1,7340,1,0,0,False,True,False,1,Medium
+FKO000822,CUS00710,Chennai,Beauty,2026-07-09,2026-07-15,,6332,Shipped,,1,7311,1,1,1,False,True,False,1,Medium
+FKO000779,CUS00301,Hyderabad,Electronics,2026-06-18,2026-06-24,2026-06-26,21201,Delivered,2.0,1,7304,1,1,0,False,True,False,1,Medium
+FKO001543,CUS00168,Jaipur,Appliances,2026-07-23,2026-07-25,2026-07-30,7113,Delivered,5.0,1,7160,0,0,0,True,False,False,1,Medium
+FKO001434,CUS00532,Bengaluru,Electronics,2026-06-27,2026-07-01,2026-07-02,52865,Delivered,1.0,1,7137,0,2,0,False,False,True,1,Medium
+FKO001338,CUS00538,Pune,Fashion,2026-06-09,2026-06-14,,19918,Pending,,1,7124,1,1,1,False,True,False,1,Medium
+FKO000920,CUS00172,Lucknow,Appliances,2026-01-28,2026-01-31,2026-02-03,12449,Delivered,3.0,1,7117,1,1,0,False,True,False,1,Medium
+FKO000624,CUS00498,Jaipur,Fashion,2026-07-14,2026-07-21,2026-07-28,60118,Delivered,7.0,1,7046,0,1,1,True,False,False,1,Medium
+FKO000924,CUS00360,Mumbai,Home & Kitchen,2026-06-15,2026-06-20,2026-06-22,28377,Delivered,2.0,1,7033,1,1,0,False,True,False,1,Medium
+FKO001490,CUS00651,Mumbai,Fashion,2026-04-01,2026-04-08,2026-04-11,54183,Delivered,3.0,1,6937,0,3,0,False,False,True,1,Medium
+FKO001452,CUS00404,Chennai,Grocery,2026-02-18,2026-02-21,2026-03-03,40458,Delivered,10.0,1,6783,0,0,0,True,False,False,1,Medium
+FKO001119,CUS00297,Noida,Fashion,2026-07-01,2026-07-04,,3074,Pending,,1,6754,1,0,0,False,True,False,1,Medium
+FKO000079,CUS00446,Ahmedabad,Books,2026-01-09,2026-01-15,,39909,Shipped,,1,6554,1,0,0,False,True,False,1,Medium
+FKO000583,CUS00025,Bengaluru,Sports,2026-04-15,2026-04-19,2026-04-26,47180,Delivered,7.0,1,6393,0,0,0,True,False,False,1,Medium
+FKO000283,CUS00265,Noida,Electronics,2026-02-03,2026-02-07,2026-02-08,13833,Delivered,1.0,1,6383,1,0,0,False,True,False,1,Medium
+FKO001087,CUS00508,Delhi,Appliances,2026-03-01,2026-03-07,,9262,Pending,,2,6302,1,1,0,False,True,False,1,Medium
+FKO000468,CUS00505,Hyderabad,Beauty,2026-05-01,2026-05-09,,48591,Cancelled,,1,6221,1,0,0,False,True,False,1,Medium
+FKO000637,CUS00361,Jaipur,Grocery,2026-06-04,2026-06-07,2026-06-08,6278,Delivered,1.0,1,6207,1,1,1,False,True,False,1,Medium
+FKO000054,CUS00604,Chennai,Books,2026-02-15,2026-02-21,2026-02-22,29264,Delivered,1.0,2,6162,0,4,2,False,False,True,1,Medium
+FKO001310,CUS00184,Ahmedabad,Home & Kitchen,2026-02-23,2026-03-02,,62421,Shipped,,1,6064,1,0,0,False,True,False,1,Medium
+FKO001219,CUS00266,Delhi,Books,2026-06-15,2026-06-22,2026-06-23,34332,Delivered,1.0,1,5975,1,1,0,False,True,False,1,Medium
+FKO000730,CUS00164,Lucknow,Electronics,2026-08-05,2026-08-12,2026-08-10,678,Delivered,-2.0,1,5844,0,2,2,False,False,True,1,Medium
+FKO001051,CUS00514,Lucknow,Fashion,2026-08-11,2026-08-15,2026-08-15,11318,Delivered,0.0,1,5808,1,1,1,False,True,False,1,Medium
+FKO000638,CUS00618,Lucknow,Sports,2026-08-17,2026-08-21,2026-08-22,1711,Delivered,1.0,2,5788,2,1,0,False,True,False,1,Medium
+FKO000146,CUS00111,Noida,Beauty,2026-03-26,2026-04-02,,14005,Cancelled,,2,5724,1,1,1,False,True,False,1,Medium
+FKO001544,CUS00567,Delhi,Sports,2026-02-07,2026-02-10,2026-02-11,21371,Delivered,1.0,1,5693,1,1,1,False,True,False,1,Medium
+FKO001445,CUS00284,Lucknow,Home & Kitchen,2026-08-17,2026-08-22,2026-08-23,35831,Delivered,1.0,1,5661,1,1,0,False,True,False,1,Medium
+FKO001101,CUS00694,Hyderabad,Sports,2026-08-02,2026-08-07,2026-08-07,48219,Delivered,0.0,1,5637,0,2,2,False,False,True,1,Medium
+FKO001578,CUS00259,Pune,Sports,2026-01-28,2026-01-31,,21457,Shipped,,1,5624,1,0,0,False,True,False,1,Medium
+FKO000456,CUS00215,Ahmedabad,Beauty,2026-05-09,2026-05-16,2026-05-16,29073,Delivered,0.0,1,5594,1,1,0,False,True,False,1,Medium
+FKO001472,CUS00271,Chennai,Electronics,2026-06-11,2026-06-19,2026-06-22,43392,Delivered,3.0,1,5505,1,0,0,False,True,False,1,Medium
+FKO000860,CUS00339,Mumbai,Books,2026-01-24,2026-02-01,2026-02-03,39429,Delivered,2.0,1,5372,1,0,0,False,True,False,1,Medium
+FKO001131,CUS00587,Noida,Fashion,2026-05-05,2026-05-12,,24837,Cancelled,,1,5206,0,2,2,False,False,True,1,Medium
+FKO000776,CUS00128,Jaipur,Beauty,2026-01-20,2026-01-28,2026-02-04,56889,Delivered,7.0,1,5185,0,0,0,True,False,False,1,Medium
+FKO000336,CUS00642,Chennai,Fashion,2026-05-30,2026-06-04,2026-06-04,12895,Delivered,0.0,2,5178,1,1,0,False,True,False,1,Medium
+FKO000619,CUS00740,Bengaluru,Beauty,2026-05-24,2026-05-29,,43602,Pending,,2,5161,1,0,0,False,True,False,1,Medium
+FKO000066,CUS00758,Mumbai,Appliances,2026-05-16,2026-05-24,2026-05-27,12958,Delivered,3.0,1,5084,1,1,1,False,True,False,1,Medium
+FKO001482,CUS00699,Kolkata,Electronics,2026-03-03,2026-03-08,2026-03-07,3465,Delivered,-1.0,1,5050,1,0,0,False,True,False,1,Medium
+FKO000428,CUS00712,Chennai,Grocery,2026-04-06,2026-04-08,2026-04-12,46043,Delivered,4.0,1,4952,0,0,0,True,False,False,1,Medium
+FKO000185,CUS00274,Pune,Appliances,2026-01-24,2026-01-26,2026-01-27,37483,Delivered,1.0,1,4917,1,0,0,False,True,False,1,Medium
+FKO000548,CUS00026,Pune,Books,2026-02-22,2026-02-24,,39549,Pending,,2,4828,1,0,0,False,True,False,1,Medium
+FKO000936,CUS00183,Chennai,Sports,2026-01-24,2026-01-28,2026-01-29,33798,Delivered,1.0,1,4774,1,0,0,False,True,False,1,Medium
+FKO000997,CUS00509,Bengaluru,Grocery,2026-05-29,2026-06-01,,24350,Pending,,1,4642,1,1,0,False,True,False,1,Medium
+FKO001025,CUS00420,Ahmedabad,Grocery,2026-08-07,2026-08-15,2026-08-15,1432,Delivered,0.0,1,4516,1,0,0,False,True,False,1,Medium
+FKO000716,CUS00005,Ahmedabad,Books,2026-08-15,2026-08-22,2026-08-24,61751,Delivered,2.0,1,4492,1,0,0,False,True,False,1,Medium
+FKO000462,CUS00290,Pune,Electronics,2026-07-13,2026-07-17,2026-07-27,48823,Delivered,10.0,1,4453,0,1,0,True,False,False,1,Medium
+FKO000701,CUS00195,Kolkata,Appliances,2026-07-23,2026-07-29,,33128,Pending,,1,4443,1,0,0,False,True,False,1,Medium
+FKO000340,CUS00063,Indore,Fashion,2026-05-28,2026-05-30,2026-06-04,20434,Delivered,5.0,1,4367,0,0,0,True,False,False,1,Medium
+FKO001188,CUS00717,Ahmedabad,Appliances,2026-07-19,2026-07-24,,32473,Shipped,,1,4245,1,0,0,False,True,False,1,Medium
+FKO001475,CUS00639,Noida,Beauty,2026-04-10,2026-04-17,2026-04-17,55607,Delivered,0.0,1,4233,1,1,0,False,True,False,1,Medium
+FKO000846,CUS00129,Delhi,Home & Kitchen,2026-06-11,2026-06-19,2026-06-20,7625,Delivered,1.0,1,4147,0,3,1,False,False,True,1,Medium
+FKO000927,CUS00243,Ahmedabad,Sports,2026-07-09,2026-07-14,2026-07-18,11596,Delivered,4.0,1,4051,0,0,0,True,False,False,1,Medium
+FKO001391,CUS00397,Chennai,Electronics,2026-02-10,2026-02-17,2026-02-22,36085,Delivered,5.0,1,4017,0,0,0,True,False,False,1,Medium
+FKO001260,CUS00269,Chennai,Beauty,2026-07-02,2026-07-10,,30896,Pending,,1,3998,1,0,0,False,True,False,1,Medium
+FKO000981,CUS00502,Hyderabad,Grocery,2026-05-29,2026-05-31,,14431,Pending,,1,3928,1,0,0,False,True,False,1,Medium
+FKO000315,CUS00049,Mumbai,Sports,2026-05-09,2026-05-12,2026-05-16,28019,Delivered,4.0,1,3918,0,0,0,True,False,False,1,Medium
+FKO000043,CUS00131,Pune,Books,2026-05-30,2026-06-03,2026-06-04,53743,Delivered,1.0,1,3906,1,0,0,False,True,False,1,Medium
+FKO000408,CUS00687,Hyderabad,Fashion,2026-06-27,2026-06-29,2026-07-06,43929,Delivered,7.0,1,3883,0,0,0,True,False,False,1,Medium
+FKO001571,CUS00516,Ahmedabad,Books,2026-08-15,2026-08-19,,54936,Shipped,,1,3804,1,1,0,False,True,False,1,Medium
+FKO000330,CUS00653,Indore,Sports,2026-07-08,2026-07-11,2026-07-08,2016,Delivered,-3.0,1,3757,1,0,0,False,True,False,1,Medium
+FKO000698,CUS00160,Lucknow,Grocery,2026-08-11,2026-08-15,,46151,Cancelled,,1,3665,1,1,0,False,True,False,1,Medium
+FKO000200,CUS00393,Bengaluru,Home & Kitchen,2026-06-06,2026-06-12,2026-06-14,40980,Delivered,2.0,1,3623,1,0,0,False,True,False,1,Medium
+FKO001149,CUS00193,Hyderabad,Grocery,2026-04-22,2026-04-28,2026-04-27,61550,Delivered,-1.0,1,3613,1,1,0,False,True,False,1,Medium
+FKO001033,CUS00551,Hyderabad,Books,2026-02-14,2026-02-22,2026-02-22,59749,Delivered,0.0,2,3540,1,0,0,False,True,False,1,Medium
+FKO000074,CUS00073,Indore,Fashion,2026-01-27,2026-02-04,2026-02-09,39327,Delivered,5.0,1,3532,0,1,0,True,False,False,1,Medium
+FKO000023,CUS00630,Noida,Grocery,2026-01-20,2026-01-25,,56013,Shipped,,1,3391,1,1,1,False,True,False,1,Medium
+FKO000476,CUS00025,Chennai,Sports,2026-02-18,2026-02-25,,57494,Shipped,,1,3367,0,4,1,False,False,True,1,Medium
+FKO001217,CUS00026,Delhi,Appliances,2026-03-06,2026-03-11,,16639,Pending,,1,3353,1,1,0,False,True,False,1,Medium
+FKO001333,CUS00709,Indore,Appliances,2026-07-09,2026-07-15,2026-07-20,56551,Delivered,5.0,1,3261,0,1,1,True,False,False,1,Medium
+FKO000826,CUS00256,Mumbai,Appliances,2026-05-27,2026-05-29,2026-06-01,62534,Delivered,3.0,1,3244,0,2,2,False,False,True,1,Medium
+FKO001541,CUS00582,Delhi,Home & Kitchen,2026-08-18,2026-08-23,,49523,Shipped,,1,3065,1,0,0,False,True,False,1,Medium
+FKO000467,CUS00569,Lucknow,Beauty,2026-08-15,2026-08-20,2026-08-22,22321,Delivered,2.0,1,3037,0,2,1,False,False,True,1,Medium
+FKO001383,CUS00634,Noida,Grocery,2026-03-18,2026-03-22,2026-03-29,38956,Delivered,7.0,1,3023,0,0,0,True,False,False,1,Medium
+FKO000349,CUS00459,Hyderabad,Beauty,2026-02-24,2026-03-04,2026-03-07,33318,Delivered,3.0,1,2995,0,2,0,False,False,True,1,Medium
+FKO000218,CUS00218,Mumbai,Books,2026-06-24,2026-06-28,,47483,Cancelled,,1,2990,1,1,0,False,True,False,1,Medium
+FKO001000,CUS00637,Lucknow,Electronics,2026-01-20,2026-01-27,2026-01-30,13415,Delivered,3.0,2,2943,2,1,1,False,True,False,1,Medium
+FKO001163,CUS00346,Indore,Fashion,2026-03-04,2026-03-10,,46190,Shipped,,1,2686,1,1,0,False,True,False,1,Medium
+FKO001202,CUS00304,Lucknow,Fashion,2026-01-11,2026-01-13,2026-01-14,27436,Delivered,1.0,1,2668,1,0,0,False,True,False,1,Medium
+FKO000223,CUS00669,Bengaluru,Books,2026-02-14,2026-02-22,2026-02-22,49962,Delivered,0.0,1,2656,0,2,0,False,False,True,1,Medium
+FKO001370,CUS00046,Pune,Books,2026-01-02,2026-01-04,2026-01-07,31707,Delivered,3.0,1,2574,0,2,0,False,False,True,1,Medium
+FKO000391,CUS00274,Pune,Home & Kitchen,2026-08-17,2026-08-22,,33308,Shipped,,1,2504,1,1,0,False,True,False,1,Medium
+FKO001586,CUS00307,Bengaluru,Beauty,2026-02-08,2026-02-11,,20943,Shipped,,1,2395,0,2,1,False,False,True,1,Medium
+FKO001470,CUS00059,Kolkata,Sports,2026-03-29,2026-04-02,,15412,Shipped,,1,2043,1,0,0,False,True,False,1,Medium
+FKO000649,CUS00538,Delhi,Sports,2026-04-15,2026-04-17,,46378,Shipped,,1,1983,1,1,0,False,True,False,1,Medium
+FKO001377,CUS00425,Ahmedabad,Home & Kitchen,2026-06-23,2026-06-29,2026-06-30,40370,Delivered,1.0,1,1633,0,2,0,False,False,True,1,Medium
+FKO000011,CUS00085,Bengaluru,Electronics,2026-06-24,2026-07-02,2026-07-02,35752,Delivered,0.0,1,1350,1,0,0,False,True,False,1,Medium
+FKO000113,CUS00244,Noida,Books,2026-04-05,2026-04-13,,61436,Cancelled,,1,1307,1,0,0,False,True,False,1,Medium
+FKO001352,CUS00043,Lucknow,Fashion,2026-02-23,2026-03-03,2026-03-02,32388,Delivered,-1.0,1,1224,1,1,1,False,True,False,1,Medium
+FKO000416,CUS00069,Delhi,Electronics,2026-07-24,2026-07-26,,14042,Shipped,,1,1216,1,1,0,False,True,False,1,Medium
+FKO000106,CUS00372,Jaipur,Home & Kitchen,2026-03-15,2026-03-23,2026-03-21,2395,Delivered,-2.0,1,1035,1,1,0,False,True,False,1,Medium
+FKO001449,CUS00614,Hyderabad,Books,2026-04-02,2026-04-04,,5472,Pending,,1,1006,1,1,1,False,True,False,1,Medium
+FKO001416,CUS00384,Pune,Home & Kitchen,2026-05-04,2026-05-06,2026-05-06,63121,Delivered,0.0,1,999,1,0,0,False,True,False,1,Medium
+FKO000014,CUS00242,Kolkata,Grocery,2026-01-10,2026-01-12,,51348,Cancelled,,1,978,0,3,1,False,False,True,1,Medium
+FKO001108,CUS00015,Jaipur,Home & Kitchen,2026-03-20,2026-03-22,,38640,Shipped,,1,913,0,2,1,False,False,True,1,Medium
+FKO001038,CUS00518,Chennai,Fashion,2026-04-04,2026-04-06,2026-04-06,5642,Delivered,0.0,1,781,1,1,0,False,True,False,1,Medium
+FKO000933,CUS00107,Noida,Sports,2026-02-09,2026-02-14,2026-02-17,14718,Delivered,3.0,1,761,1,1,1,False,True,False,1,Medium
+FKO000139,CUS00543,Kolkata,Fashion,2026-08-07,2026-08-12,2026-08-12,62569,Delivered,0.0,1,685,0,2,1,False,False,True,1,Medium
+FKO000296,CUS00517,Jaipur,Grocery,2026-06-22,2026-06-26,2026-06-26,52296,Delivered,0.0,1,669,1,0,0,False,True,False,1,Medium
+FKO000511,CUS00481,Pune,Electronics,2026-08-16,2026-08-24,2026-08-25,30489,Delivered,1.0,1,666,1,0,0,False,True,False,1,Medium
+FKO000918,CUS00327,Ahmedabad,Fashion,2026-02-05,2026-02-13,,23328,Pending,,1,532,0,2,2,False,False,True,1,Medium
+FKO001035,CUS00562,Delhi,Appliances,2026-08-13,2026-08-18,,22019,Pending,,1,387,1,0,0,False,True,False,1,Medium
+FKO001045,CUS00496,Mumbai,Home & Kitchen,2026-01-12,2026-01-17,2026-01-22,35086,Delivered,5.0,1,209,0,0,0,True,False,False,1,Medium
+FKO000762,CUS00678,Bengaluru,Books,2026-06-16,2026-06-23,2026-06-21,31388,Delivered,-2.0,0,0,0,5,2,False,False,True,1,Medium
+FKO000857,CUS00537,Mumbai,Grocery,2026-05-19,2026-05-23,,9408,Shipped,,0,0,0,5,3,False,False,True,1,Medium
+FKO000836,CUS00235,Noida,Grocery,2026-05-15,2026-05-17,2026-05-17,45170,Delivered,0.0,0,0,0,4,3,False,False,True,1,Medium
+FKO001173,CUS00674,Noida,Electronics,2026-08-17,2026-08-25,,10590,Shipped,,0,0,0,4,1,False,False,True,1,Medium
+FKO001023,CUS00144,Delhi,Books,2026-04-20,2026-04-22,2026-04-21,47918,Delivered,-1.0,0,0,0,4,0,False,False,True,1,Medium
+FKO001132,CUS00061,Delhi,Fashion,2026-03-14,2026-03-19,2026-03-21,40240,Delivered,2.0,0,0,0,4,0,False,False,True,1,Medium
+FKO000804,CUS00379,Ahmedabad,Fashion,2026-07-20,2026-07-23,2026-07-22,63499,Delivered,-1.0,0,0,0,4,3,False,False,True,1,Medium
+FKO000866,CUS00135,Delhi,Sports,2026-01-15,2026-01-21,2026-01-21,62770,Delivered,0.0,0,0,0,4,1,False,False,True,1,Medium
+FKO001022,CUS00573,Kolkata,Beauty,2026-05-20,2026-05-27,2026-05-30,34097,Delivered,3.0,0,0,0,4,2,False,False,True,1,Medium
+FKO000372,CUS00012,Pune,Grocery,2026-01-24,2026-01-29,,10713,Pending,,0,0,0,4,2,False,False,True,1,Medium
+FKO000298,CUS00033,Chennai,Sports,2026-03-27,2026-03-31,,31828,Shipped,,0,0,0,4,2,False,False,True,1,Medium
+FKO001466,CUS00626,Bengaluru,Sports,2026-07-05,2026-07-12,2026-07-12,33039,Delivered,0.0,0,0,0,3,1,False,False,True,1,Medium
+FKO000498,CUS00710,Kolkata,Grocery,2026-07-14,2026-07-20,,37787,Cancelled,,0,0,0,3,1,False,False,True,1,Medium
+FKO001106,CUS00518,Chennai,Electronics,2026-05-20,2026-05-27,2026-05-28,21990,Delivered,1.0,0,0,0,3,0,False,False,True,1,Medium
+FKO001593,CUS00404,Noida,Fashion,2026-05-22,2026-05-26,2026-05-23,56904,Delivered,-3.0,0,0,0,3,2,False,False,True,1,Medium
+FKO000780,CUS00465,Pune,Fashion,2026-08-01,2026-08-07,2026-08-07,32756,Delivered,0.0,0,0,0,3,0,False,False,True,1,Medium
+FKO000100,CUS00515,Delhi,Sports,2026-07-09,2026-07-14,,31183,Cancelled,,0,0,0,3,1,False,False,True,1,Medium
+FKO000092,CUS00129,Lucknow,Electronics,2026-07-08,2026-07-16,,25057,Shipped,,0,0,0,3,3,False,False,True,1,Medium
+FKO001156,CUS00452,Noida,Sports,2026-03-02,2026-03-06,2026-03-03,56540,Delivered,-3.0,0,0,0,3,2,False,False,True,1,Medium
+FKO000163,CUS00482,Hyderabad,Electronics,2026-08-04,2026-08-11,2026-08-14,34957,Delivered,3.0,0,0,0,3,1,False,False,True,1,Medium
+FKO000119,CUS00143,Pune,Grocery,2026-02-24,2026-03-04,2026-03-05,13498,Delivered,1.0,0,0,0,3,1,False,False,True,1,Medium
+FKO000321,CUS00246,Jaipur,Electronics,2026-07-08,2026-07-16,2026-07-17,32811,Delivered,1.0,0,0,0,3,1,False,False,True,1,Medium
+FKO000845,CUS00748,Pune,Books,2026-03-28,2026-04-04,,37075,Shipped,,0,0,0,3,1,False,False,True,1,Medium
+FKO000095,CUS00390,Jaipur,Beauty,2026-05-07,2026-05-10,2026-05-10,47338,Delivered,0.0,0,0,0,3,0,False,False,True,1,Medium
+FKO000631,CUS00116,Ahmedabad,Home & Kitchen,2026-07-12,2026-07-15,2026-07-16,1900,Delivered,1.0,0,0,0,3,1,False,False,True,1,Medium
+FKO000499,CUS00085,Kolkata,Home & Kitchen,2026-04-09,2026-04-17,,49077,Shipped,,0,0,0,3,0,False,False,True,1,Medium
+FKO000480,CUS00321,Noida,Sports,2026-08-18,2026-08-21,2026-08-23,27635,Delivered,2.0,0,0,0,3,2,False,False,True,1,Medium
+FKO000147,CUS00543,Hyderabad,Fashion,2026-04-27,2026-04-30,2026-05-01,62016,Delivered,1.0,0,0,0,3,1,False,False,True,1,Medium
+FKO001527,CUS00187,Indore,Appliances,2026-04-25,2026-05-02,,30044,Shipped,,0,0,0,3,0,False,False,True,1,Medium
+FKO001297,CUS00474,Noida,Fashion,2026-01-26,2026-01-28,2026-01-28,35619,Delivered,0.0,0,0,0,3,1,False,False,True,1,Medium
+FKO000033,CUS00583,Ahmedabad,Beauty,2026-02-02,2026-02-10,2026-02-13,7128,Delivered,3.0,0,0,0,3,0,False,False,True,1,Medium
+FKO001440,CUS00732,Lucknow,Electronics,2026-06-02,2026-06-05,2026-06-08,11169,Delivered,3.0,0,0,0,3,0,False,False,True,1,Medium
+FKO000478,CUS00282,Kolkata,Grocery,2026-07-21,2026-07-25,2026-07-28,38861,Delivered,3.0,0,0,0,3,2,False,False,True,1,Medium
+FKO000438,CUS00218,Delhi,Fashion,2026-07-03,2026-07-05,,50620,Pending,,0,0,0,3,1,False,False,True,1,Medium
+FKO000667,CUS00517,Bengaluru,Electronics,2026-05-04,2026-05-11,2026-05-13,56641,Delivered,2.0,0,0,0,3,2,False,False,True,1,Medium
+FKO000935,CUS00350,Lucknow,Appliances,2026-04-03,2026-04-10,,49967,Pending,,0,0,0,3,2,False,False,True,1,Medium
+FKO000542,CUS00507,Bengaluru,Books,2026-07-25,2026-07-30,2026-07-30,5946,Delivered,0.0,0,0,0,3,0,False,False,True,1,Medium
+FKO000039,CUS00639,Bengaluru,Books,2026-01-03,2026-01-07,,40071,Pending,,0,0,0,3,0,False,False,True,1,Medium
+FKO000994,CUS00231,Jaipur,Beauty,2026-03-30,2026-04-05,,23931,Shipped,,0,0,0,3,3,False,False,True,1,Medium
+FKO000531,CUS00668,Jaipur,Grocery,2026-04-03,2026-04-06,2026-04-03,57903,Delivered,-3.0,0,0,0,3,2,False,False,True,1,Medium
+FKO000348,CUS00268,Pune,Beauty,2026-01-16,2026-01-20,2026-01-18,2102,Delivered,-2.0,0,0,0,3,1,False,False,True,1,Medium
+FKO001083,CUS00333,Pune,Home & Kitchen,2026-04-22,2026-04-26,,19844,Shipped,,0,0,0,3,2,False,False,True,1,Medium
+FKO001241,CUS00649,Noida,Electronics,2026-05-21,2026-05-23,2026-05-22,1540,Delivered,-1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000006,CUS00671,Chennai,Books,2026-08-08,2026-08-14,,30563,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO000921,CUS00239,Chennai,Fashion,2026-05-11,2026-05-14,,7248,Pending,,0,0,0,2,1,False,False,True,1,Medium
+FKO000791,CUS00438,Jaipur,Sports,2026-02-17,2026-02-21,2026-02-21,9947,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000570,CUS00600,Delhi,Fashion,2026-03-02,2026-03-10,2026-03-10,9976,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001408,CUS00279,Jaipur,Sports,2026-02-19,2026-02-26,2026-02-24,4906,Delivered,-2.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000985,CUS00250,Bengaluru,Grocery,2026-05-24,2026-05-31,2026-05-30,37820,Delivered,-1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001459,CUS00677,Bengaluru,Sports,2026-03-07,2026-03-11,2026-03-14,60461,Delivered,3.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001469,CUS00471,Hyderabad,Electronics,2026-02-03,2026-02-10,2026-02-10,24225,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000955,CUS00739,Ahmedabad,Beauty,2026-07-01,2026-07-08,2026-07-09,30377,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000529,CUS00748,Pune,Books,2026-02-05,2026-02-11,2026-02-11,55933,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001436,CUS00719,Ahmedabad,Appliances,2026-03-16,2026-03-21,2026-03-21,33228,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000724,CUS00479,Pune,Fashion,2026-07-21,2026-07-23,,17459,Shipped,,0,0,0,2,0,False,False,True,1,Medium
+FKO000953,CUS00304,Ahmedabad,Home & Kitchen,2026-02-10,2026-02-14,2026-02-13,41856,Delivered,-1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001259,CUS00460,Noida,Grocery,2026-01-01,2026-01-07,2026-01-10,15951,Delivered,3.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001563,CUS00515,Noida,Electronics,2026-03-12,2026-03-15,2026-03-16,58126,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001367,CUS00063,Pune,Electronics,2026-06-04,2026-06-11,,21842,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO000136,CUS00350,Pune,Fashion,2026-01-22,2026-01-24,2026-01-27,17870,Delivered,3.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001056,CUS00694,Mumbai,Sports,2026-08-12,2026-08-20,2026-08-21,5555,Delivered,1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000022,CUS00472,Jaipur,Appliances,2026-04-27,2026-04-30,2026-05-01,7073,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000913,CUS00687,Bengaluru,Books,2026-01-28,2026-02-05,,28269,Delivered,,0,0,0,2,0,False,False,True,1,Medium
+FKO000600,CUS00597,Chennai,Home & Kitchen,2026-03-09,2026-03-13,2026-03-14,2534,Delivered,1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000941,CUS00001,Jaipur,Grocery,2026-05-30,2026-06-05,,62055,Cancelled,,0,0,0,2,1,False,False,True,1,Medium
+FKO000796,CUS00111,Hyderabad,Fashion,2026-04-11,2026-04-18,2026-04-20,22660,Delivered,2.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001363,CUS00642,Chennai,Appliances,2026-06-26,2026-06-30,2026-07-02,43644,Delivered,2.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001067,CUS00469,Bengaluru,Fashion,2026-04-23,2026-04-30,,39498,Shipped,,0,0,0,2,0,False,False,True,1,Medium
+FKO000611,CUS00400,Hyderabad,Beauty,2026-07-13,2026-07-15,2026-07-17,46782,Delivered,2.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001002,CUS00123,Lucknow,Electronics,2026-04-03,2026-04-07,2026-04-10,53702,Delivered,3.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000451,CUS00514,Mumbai,Electronics,2026-07-28,2026-07-31,2026-07-31,40322,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000208,CUS00004,Lucknow,Beauty,2026-01-22,2026-01-24,2026-01-24,14035,Delivered,0.0,0,0,0,2,2,False,False,True,1,Medium
+FKO001165,CUS00098,Noida,Beauty,2026-01-12,2026-01-17,2026-01-17,39104,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000048,CUS00554,Bengaluru,Electronics,2026-05-14,2026-05-18,2026-05-20,36427,Delivered,2.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000050,CUS00592,Noida,Books,2026-07-12,2026-07-20,,3870,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO000896,CUS00167,Bengaluru,Electronics,2026-05-04,2026-05-10,2026-05-10,55119,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001401,CUS00751,Bengaluru,Home & Kitchen,2026-02-20,2026-02-27,,61765,Cancelled,,0,0,0,2,0,False,False,True,1,Medium
+FKO001126,CUS00335,Lucknow,Appliances,2026-07-19,2026-07-24,2026-07-23,40852,Delivered,-1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000486,CUS00695,Chennai,Beauty,2026-06-29,2026-07-06,,55458,Shipped,,0,0,0,2,0,False,False,True,1,Medium
+FKO000398,CUS00201,Bengaluru,Books,2026-08-11,2026-08-13,,5585,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO000938,CUS00061,Bengaluru,Fashion,2026-07-12,2026-07-17,2026-07-17,5301,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000523,CUS00166,Kolkata,Books,2026-01-02,2026-01-08,2026-01-08,60084,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000231,CUS00315,Chennai,Grocery,2026-01-06,2026-01-12,,56047,Shipped,,0,0,0,2,0,False,False,True,1,Medium
+FKO000634,CUS00412,Delhi,Grocery,2026-01-18,2026-01-24,,7734,Shipped,,0,0,0,2,0,False,False,True,1,Medium
+FKO001005,CUS00685,Delhi,Fashion,2026-01-28,2026-02-02,,15244,Shipped,,0,0,0,2,2,False,False,True,1,Medium
+FKO000044,CUS00642,Indore,Electronics,2026-06-12,2026-06-14,2026-06-15,19572,Delivered,1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000063,CUS00477,Kolkata,Home & Kitchen,2026-02-19,2026-02-23,2026-02-22,61164,Delivered,-1.0,0,0,0,2,2,False,False,True,1,Medium
+FKO001464,CUS00037,Ahmedabad,Grocery,2026-01-13,2026-01-16,2026-01-16,35488,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000865,CUS00055,Ahmedabad,Books,2026-02-27,2026-03-04,2026-03-06,51915,Delivered,2.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000458,CUS00297,Delhi,Books,2026-06-21,2026-06-23,,26300,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO001157,CUS00167,Hyderabad,Grocery,2026-04-16,2026-04-19,2026-04-21,46569,Delivered,2.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001468,CUS00180,Jaipur,Sports,2026-06-26,2026-06-30,2026-07-03,39738,Delivered,3.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001567,CUS00291,Bengaluru,Electronics,2026-08-03,2026-08-11,2026-08-11,7554,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001309,CUS00047,Pune,Fashion,2026-08-19,2026-08-23,,7975,Cancelled,,0,0,0,2,1,False,False,True,1,Medium
+FKO001547,CUS00741,Mumbai,Books,2026-03-07,2026-03-13,2026-03-13,25961,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001167,CUS00319,Mumbai,Home & Kitchen,2026-02-28,2026-03-07,,57866,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO001560,CUS00501,Bengaluru,Beauty,2026-04-15,2026-04-19,2026-04-19,31770,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000629,CUS00597,Pune,Electronics,2026-02-05,2026-02-07,2026-02-06,11941,Delivered,-1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001480,CUS00107,Ahmedabad,Appliances,2026-08-08,2026-08-12,,47138,Shipped,,0,0,0,2,0,False,False,True,1,Medium
+FKO001086,CUS00648,Bengaluru,Sports,2026-06-29,2026-07-05,2026-07-08,58402,Delivered,3.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000171,CUS00600,Noida,Books,2026-05-03,2026-05-06,,52109,Cancelled,,0,0,0,2,1,False,False,True,1,Medium
+FKO001148,CUS00295,Indore,Grocery,2026-03-26,2026-04-03,2026-04-03,16765,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000383,CUS00648,Bengaluru,Appliances,2026-02-08,2026-02-14,2026-02-15,63401,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000898,CUS00164,Indore,Books,2026-04-14,2026-04-20,2026-04-22,29924,Delivered,2.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001419,CUS00043,Delhi,Home & Kitchen,2026-05-31,2026-06-02,2026-06-03,34294,Delivered,1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001351,CUS00418,Chennai,Sports,2026-04-27,2026-04-30,2026-04-30,13055,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000971,CUS00347,Mumbai,Beauty,2026-06-19,2026-06-27,,5955,Pending,,0,0,0,2,1,False,False,True,1,Medium
+FKO000209,CUS00487,Delhi,Fashion,2026-05-17,2026-05-25,2026-05-25,54261,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000517,CUS00056,Chennai,Electronics,2026-03-07,2026-03-09,,26234,Shipped,,0,0,0,2,0,False,False,True,1,Medium
+FKO000297,CUS00024,Chennai,Home & Kitchen,2026-05-28,2026-06-01,,49150,Pending,,0,0,0,2,1,False,False,True,1,Medium
+FKO000828,CUS00149,Mumbai,Fashion,2026-02-21,2026-02-24,2026-02-26,2562,Delivered,2.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001358,CUS00556,Jaipur,Sports,2026-01-29,2026-02-04,2026-02-01,426,Delivered,-3.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000982,CUS00451,Pune,Electronics,2026-02-03,2026-02-05,2026-02-04,41150,Delivered,-1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000626,CUS00350,Indore,Beauty,2026-03-29,2026-04-05,,30679,Shipped,,0,0,0,2,0,False,False,True,1,Medium
+FKO000441,CUS00138,Pune,Electronics,2026-05-16,2026-05-19,2026-05-18,60388,Delivered,-1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000292,CUS00449,Chennai,Electronics,2026-03-08,2026-03-10,2026-03-12,56227,Delivered,2.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001213,CUS00159,Hyderabad,Electronics,2026-01-21,2026-01-29,,52015,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO000175,CUS00705,Ahmedabad,Fashion,2026-01-16,2026-01-24,2026-01-25,19296,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001498,CUS00319,Lucknow,Appliances,2026-08-19,2026-08-25,,57880,Cancelled,,0,0,0,2,1,False,False,True,1,Medium
+FKO000679,CUS00339,Jaipur,Beauty,2026-01-14,2026-01-20,2026-01-21,8465,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001565,CUS00014,Bengaluru,Home & Kitchen,2026-07-08,2026-07-10,2026-07-13,5237,Delivered,3.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000521,CUS00167,Jaipur,Grocery,2026-04-05,2026-04-10,,29314,Pending,,0,0,0,2,0,False,False,True,1,Medium
+FKO000514,CUS00541,Delhi,Home & Kitchen,2026-07-12,2026-07-18,,47441,Shipped,,0,0,0,2,2,False,False,True,1,Medium
+FKO000436,CUS00305,Indore,Beauty,2026-05-31,2026-06-08,2026-06-09,4962,Delivered,1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000897,CUS00593,Bengaluru,Grocery,2026-02-20,2026-02-23,2026-02-24,23318,Delivered,1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000220,CUS00497,Mumbai,Appliances,2026-07-10,2026-07-18,2026-07-21,33306,Delivered,3.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000252,CUS00125,Noida,Sports,2026-03-30,2026-04-05,2026-04-06,5304,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000768,CUS00547,Ahmedabad,Electronics,2026-06-07,2026-06-10,2026-06-08,38376,Delivered,-2.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000494,CUS00345,Kolkata,Appliances,2026-04-16,2026-04-20,2026-04-20,48075,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000440,CUS00197,Hyderabad,Books,2026-06-04,2026-06-08,2026-06-08,27247,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001012,CUS00455,Lucknow,Electronics,2026-05-30,2026-06-01,2026-06-04,47204,Delivered,3.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001138,CUS00395,Delhi,Books,2026-06-20,2026-06-27,2026-06-27,30132,Delivered,0.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000242,CUS00672,Kolkata,Fashion,2026-01-27,2026-02-03,,61590,Pending,,0,0,0,2,0,False,False,True,1,Medium
+FKO000794,CUS00510,Kolkata,Beauty,2026-04-29,2026-05-05,2026-05-08,16649,Delivered,3.0,0,0,0,2,1,False,False,True,1,Medium
+FKO001561,CUS00185,Kolkata,Books,2026-05-07,2026-05-12,2026-05-13,30238,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000551,CUS00420,Chennai,Fashion,2026-03-12,2026-03-14,2026-03-16,60336,Delivered,2.0,0,0,0,2,0,False,False,True,1,Medium
+FKO001179,CUS00127,Mumbai,Grocery,2026-04-30,2026-05-03,,53977,Pending,,0,0,0,2,0,False,False,True,1,Medium
+FKO000199,CUS00587,Ahmedabad,Electronics,2026-07-06,2026-07-11,2026-07-10,4301,Delivered,-1.0,0,0,0,2,2,False,False,True,1,Medium
+FKO000731,CUS00367,Ahmedabad,Fashion,2026-07-16,2026-07-20,2026-07-20,22791,Delivered,0.0,0,0,0,2,2,False,False,True,1,Medium
+FKO000341,CUS00659,Chennai,Sports,2026-08-05,2026-08-13,2026-08-12,26771,Delivered,-1.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000444,CUS00104,Delhi,Sports,2026-08-11,2026-08-17,2026-08-17,12353,Delivered,0.0,0,0,0,2,1,False,False,True,1,Medium
+FKO000595,CUS00201,Chennai,Electronics,2026-06-12,2026-06-17,,46642,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO001203,CUS00380,Noida,Appliances,2026-04-14,2026-04-18,2026-04-17,9707,Delivered,-1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000355,CUS00498,Pune,Home & Kitchen,2026-02-19,2026-02-23,2026-02-26,33266,Delivered,3.0,0,0,0,2,2,False,False,True,1,Medium
+FKO000405,CUS00476,Delhi,Fashion,2026-07-14,2026-07-21,2026-07-22,57718,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000187,CUS00659,Jaipur,Beauty,2026-07-13,2026-07-16,,29042,Shipped,,0,0,0,2,1,False,False,True,1,Medium
+FKO000905,CUS00705,Bengaluru,Beauty,2026-05-06,2026-05-12,2026-05-13,48720,Delivered,1.0,0,0,0,2,0,False,False,True,1,Medium
+FKO000847,CUS00550,Pune,Beauty,2026-06-24,2026-06-27,2026-07-02,49848,Delivered,5.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000269,CUS00500,Chennai,Sports,2026-01-31,2026-02-04,2026-02-11,2403,Delivered,7.0,0,0,0,1,1,True,False,False,1,Medium
+FKO001181,CUS00460,Bengaluru,Appliances,2026-08-03,2026-08-07,2026-08-14,48790,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000831,CUS00141,Indore,Beauty,2026-03-17,2026-03-24,2026-03-28,29384,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO001011,CUS00375,Ahmedabad,Grocery,2026-05-06,2026-05-09,2026-05-16,20074,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO001125,CUS00562,Kolkata,Books,2026-01-28,2026-02-03,2026-02-07,50434,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000798,CUS00157,Kolkata,Books,2026-05-01,2026-05-06,2026-05-10,35622,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000324,CUS00529,Noida,Fashion,2026-06-28,2026-07-04,2026-07-08,55115,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO001197,CUS00655,Delhi,Electronics,2026-06-30,2026-07-02,2026-07-06,53989,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000795,CUS00322,Jaipur,Appliances,2026-06-24,2026-06-28,2026-07-03,12413,Delivered,5.0,0,0,0,1,1,True,False,False,1,Medium
+FKO000178,CUS00116,Chennai,Books,2026-07-20,2026-07-24,2026-07-28,32721,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000062,CUS00682,Pune,Beauty,2026-07-13,2026-07-19,2026-07-29,7126,Delivered,10.0,0,0,0,1,1,True,False,False,1,Medium
+FKO001353,CUS00536,Pune,Electronics,2026-07-11,2026-07-13,2026-07-20,60786,Delivered,7.0,0,0,0,1,1,True,False,False,1,Medium
+FKO001247,CUS00369,Hyderabad,Books,2026-06-17,2026-06-25,2026-07-02,17010,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO001301,CUS00034,Ahmedabad,Beauty,2026-03-07,2026-03-10,2026-03-14,44321,Delivered,4.0,0,0,0,1,1,True,False,False,1,Medium
+FKO000877,CUS00266,Ahmedabad,Sports,2026-01-09,2026-01-11,2026-01-15,45854,Delivered,4.0,0,0,0,1,1,True,False,False,1,Medium
+FKO000817,CUS00133,Jaipur,Electronics,2026-07-11,2026-07-16,2026-07-23,22372,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO001076,CUS00012,Indore,Fashion,2026-08-03,2026-08-08,2026-08-12,25546,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000729,CUS00101,Hyderabad,Electronics,2026-07-25,2026-07-31,2026-08-04,16904,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000700,CUS00760,Ahmedabad,Sports,2026-07-15,2026-07-17,2026-07-22,39975,Delivered,5.0,0,0,0,1,0,True,False,False,1,Medium
+FKO001302,CUS00491,Chennai,Sports,2026-04-25,2026-04-30,2026-05-04,33867,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000132,CUS00680,Delhi,Beauty,2026-06-25,2026-07-01,2026-07-11,54564,Delivered,10.0,0,0,0,1,1,True,False,False,1,Medium
+FKO001373,CUS00430,Ahmedabad,Books,2026-03-13,2026-03-17,2026-03-21,61323,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000131,CUS00303,Lucknow,Grocery,2026-01-01,2026-01-07,2026-01-11,7972,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000805,CUS00680,Pune,Books,2026-01-09,2026-01-15,2026-01-22,54440,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000988,CUS00640,Hyderabad,Electronics,2026-06-01,2026-06-07,2026-06-11,15516,Delivered,4.0,0,0,0,1,1,True,False,False,1,Medium
+FKO001294,CUS00501,Pune,Books,2026-07-15,2026-07-21,2026-07-28,51466,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000546,CUS00057,Mumbai,Appliances,2026-05-26,2026-06-01,2026-06-08,48113,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000281,CUS00275,Noida,Home & Kitchen,2026-07-26,2026-08-01,2026-08-08,3578,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000533,CUS00491,Bengaluru,Appliances,2026-03-31,2026-04-03,2026-04-10,13929,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000084,CUS00425,Ahmedabad,Sports,2026-07-24,2026-07-31,2026-08-04,34616,Delivered,4.0,0,0,0,1,0,True,False,False,1,Medium
+FKO000381,CUS00394,Indore,Sports,2026-07-03,2026-07-07,2026-07-14,43529,Delivered,7.0,0,0,0,1,0,True,False,False,1,Medium
+FKO001390,CUS00439,Pune,Electronics,2026-08-08,2026-08-12,2026-08-19,22457,Delivered,7.0,0,0,0,1,1,True,False,False,1,Medium
+FKO001280,CUS00316,Lucknow,Beauty,2026-01-10,2026-01-16,2026-01-21,46069,Delivered,5.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000614,CUS00560,Indore,Beauty,2026-06-08,2026-06-16,2026-06-26,19348,Delivered,10.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000495,CUS00665,Kolkata,Home & Kitchen,2026-01-30,2026-02-06,2026-02-10,30860,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000304,CUS00533,Noida,Beauty,2026-01-23,2026-01-29,2026-02-05,48795,Delivered,7.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001463,CUS00291,Chennai,Books,2026-07-04,2026-07-09,2026-07-19,23770,Delivered,10.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000109,CUS00570,Pune,Electronics,2026-04-24,2026-04-27,2026-05-01,27790,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000489,CUS00466,Kolkata,Books,2026-02-10,2026-02-13,2026-02-18,6512,Delivered,5.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000140,CUS00172,Pune,Sports,2026-02-09,2026-02-11,2026-02-15,21621,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001142,CUS00014,Ahmedabad,Appliances,2026-06-30,2026-07-06,2026-07-10,42120,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001572,CUS00075,Kolkata,Books,2026-07-21,2026-07-23,2026-07-30,38911,Delivered,7.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001388,CUS00659,Noida,Electronics,2026-03-07,2026-03-11,2026-03-15,7533,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000574,CUS00405,Mumbai,Grocery,2026-05-18,2026-05-21,2026-05-25,58220,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001013,CUS00534,Kolkata,Electronics,2026-02-15,2026-02-17,2026-02-22,57556,Delivered,5.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001127,CUS00366,Pune,Grocery,2026-06-30,2026-07-02,2026-07-06,32937,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001096,CUS00241,Jaipur,Electronics,2026-05-18,2026-05-26,2026-06-02,754,Delivered,7.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000179,CUS00509,Lucknow,Sports,2026-03-09,2026-03-11,2026-03-18,58259,Delivered,7.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000943,CUS00503,Noida,Appliances,2026-02-22,2026-03-01,2026-03-11,21083,Delivered,10.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000322,CUS00147,Bengaluru,Electronics,2026-03-12,2026-03-14,2026-03-21,16736,Delivered,7.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001160,CUS00267,Indore,Beauty,2026-03-28,2026-03-30,2026-04-04,44540,Delivered,5.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000189,CUS00392,Bengaluru,Beauty,2026-06-27,2026-06-30,2026-07-07,29101,Delivered,7.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000515,CUS00256,Indore,Sports,2026-04-02,2026-04-08,2026-04-12,43708,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001335,CUS00542,Kolkata,Books,2026-03-30,2026-04-01,2026-04-06,58808,Delivered,5.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000389,CUS00266,Pune,Fashion,2026-08-08,2026-08-12,2026-08-17,62524,Delivered,5.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001031,CUS00662,Jaipur,Appliances,2026-01-13,2026-01-16,2026-01-23,1415,Delivered,7.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000582,CUS00562,Pune,Fashion,2026-05-15,2026-05-23,2026-05-27,61961,Delivered,4.0,0,0,0,0,0,True,False,False,1,Medium
+FKO001433,CUS00729,Jaipur,Beauty,2026-07-20,2026-07-24,2026-07-29,10223,Delivered,5.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000443,CUS00245,Chennai,Home & Kitchen,2026-04-28,2026-05-01,2026-05-08,38305,Delivered,7.0,0,0,0,0,0,True,False,False,1,Medium
+FKO000457,CUS00680,Bengaluru,Home & Kitchen,2026-05-10,2026-05-15,2026-05-14,43606,Delivered,-1.0,4,55257,0,1,1,False,False,False,0,Low
+FKO000601,CUS00097,Bengaluru,Home & Kitchen,2026-06-15,2026-06-17,2026-06-17,3404,Delivered,0.0,3,44270,0,0,0,False,False,False,0,Low
+FKO000800,CUS00696,Bengaluru,Beauty,2026-05-30,2026-06-01,2026-06-01,8504,Delivered,0.0,3,43577,0,1,0,False,False,False,0,Low
+FKO001050,CUS00601,Pune,Home & Kitchen,2026-06-16,2026-06-19,,58472,Cancelled,,3,42035,0,0,0,False,False,False,0,Low
+FKO000814,CUS00305,Hyderabad,Home & Kitchen,2026-01-25,2026-01-27,2026-01-28,27206,Delivered,1.0,3,38745,0,1,0,False,False,False,0,Low
+FKO000674,CUS00629,Bengaluru,Beauty,2026-06-11,2026-06-19,,7040,Cancelled,,2,36834,0,1,1,False,False,False,0,Low
+FKO000056,CUS00098,Hyderabad,Electronics,2026-08-07,2026-08-12,,60274,Shipped,,2,34889,0,1,0,False,False,False,0,Low
+FKO001296,CUS00663,Kolkata,Appliances,2026-04-19,2026-04-25,2026-04-24,26379,Delivered,-1.0,2,33985,0,0,0,False,False,False,0,Low
+FKO000536,CUS00651,Indore,Grocery,2026-07-21,2026-07-26,,56522,Shipped,,3,32920,0,1,1,False,False,False,0,Low
+FKO000809,CUS00457,Pune,Sports,2026-03-11,2026-03-17,,23492,Shipped,,2,32479,0,1,1,False,False,False,0,Low
+FKO000435,CUS00159,Delhi,Grocery,2026-07-29,2026-08-04,2026-08-02,13489,Delivered,-2.0,2,30731,0,1,1,False,False,False,0,Low
+FKO000565,CUS00736,Bengaluru,Appliances,2026-06-25,2026-06-29,2026-06-29,16532,Delivered,0.0,2,30120,0,0,0,False,False,False,0,Low
+FKO001059,CUS00379,Bengaluru,Sports,2026-08-15,2026-08-23,2026-08-23,55333,Delivered,0.0,2,29234,0,0,0,False,False,False,0,Low
+FKO000837,CUS00326,Bengaluru,Fashion,2026-02-22,2026-02-26,2026-02-25,61972,Delivered,-1.0,2,28126,0,1,0,False,False,False,0,Low
+FKO000454,CUS00599,Delhi,Sports,2026-07-08,2026-07-16,2026-07-17,47590,Delivered,1.0,2,28007,0,1,1,False,False,False,0,Low
+FKO001204,CUS00026,Lucknow,Beauty,2026-07-10,2026-07-15,,14077,Cancelled,,2,27089,0,0,0,False,False,False,0,Low
+FKO001406,CUS00633,Chennai,Home & Kitchen,2026-06-22,2026-06-29,,62170,Pending,,2,26812,0,1,0,False,False,False,0,Low
+FKO001162,CUS00720,Delhi,Beauty,2026-01-22,2026-01-28,,30954,Delivered,,2,26307,0,0,0,False,False,False,0,Low
+FKO001154,CUS00042,Mumbai,Beauty,2026-01-16,2026-01-22,2026-01-25,51092,Delivered,3.0,2,26288,0,0,0,False,False,False,0,Low
+FKO001225,CUS00691,Bengaluru,Home & Kitchen,2026-03-30,2026-04-06,2026-04-05,23008,Delivered,-1.0,2,26244,0,0,0,False,False,False,0,Low
+FKO001515,CUS00098,Chennai,Electronics,2026-02-05,2026-02-11,,63299,Shipped,,2,25548,0,1,0,False,False,False,0,Low
+FKO000984,CUS00696,Noida,Grocery,2026-01-03,2026-01-07,2026-01-07,7201,Delivered,0.0,2,24760,0,1,0,False,False,False,0,Low
+FKO001189,CUS00155,Mumbai,Sports,2026-02-10,2026-02-13,,13167,Shipped,,2,23774,0,1,0,False,False,False,0,Low
+FKO000909,CUS00602,Delhi,Home & Kitchen,2026-02-08,2026-02-12,2026-02-12,19188,Delivered,0.0,2,23262,0,1,1,False,False,False,0,Low
+FKO000031,CUS00159,Chennai,Fashion,2026-03-16,2026-03-24,2026-03-25,7106,Delivered,1.0,2,22326,0,0,0,False,False,False,0,Low
+FKO001532,CUS00512,Jaipur,Electronics,2026-06-29,2026-07-04,2026-07-01,55804,Delivered,-3.0,2,22193,0,0,0,False,False,False,0,Low
+FKO001507,CUS00249,Noida,Sports,2026-01-20,2026-01-28,,52977,Shipped,,1,21955,0,0,0,False,False,False,0,Low
+FKO001041,CUS00102,Indore,Books,2026-05-28,2026-05-30,,36546,Shipped,,1,21925,0,1,0,False,False,False,0,Low
+FKO000338,CUS00116,Jaipur,Electronics,2026-07-16,2026-07-22,2026-07-22,53411,Delivered,0.0,1,21711,0,0,0,False,False,False,0,Low
+FKO001502,CUS00625,Indore,Home & Kitchen,2026-07-08,2026-07-16,,52182,Shipped,,1,21636,0,0,0,False,False,False,0,Low
+FKO000764,CUS00422,Kolkata,Appliances,2026-05-21,2026-05-29,2026-05-31,3222,Delivered,2.0,2,21568,0,1,0,False,False,False,0,Low
+FKO000395,CUS00359,Delhi,Fashion,2026-03-05,2026-03-12,2026-03-10,52986,Delivered,-2.0,1,21566,0,1,0,False,False,False,0,Low
+FKO000696,CUS00176,Pune,Books,2026-01-01,2026-01-08,2026-01-06,27499,Delivered,-2.0,1,21499,0,1,0,False,False,False,0,Low
+FKO000668,CUS00252,Noida,Appliances,2026-03-28,2026-04-05,2026-04-07,62001,Delivered,2.0,2,21413,0,0,0,False,False,False,0,Low
+FKO000519,CUS00390,Hyderabad,Home & Kitchen,2026-01-01,2026-01-05,2026-01-03,56258,Delivered,-2.0,1,21228,0,0,0,False,False,False,0,Low
+FKO001068,CUS00512,Noida,Appliances,2026-06-24,2026-06-30,,45822,Cancelled,,2,21013,0,1,0,False,False,False,0,Low
+FKO000002,CUS00086,Hyderabad,Fashion,2026-06-16,2026-06-22,2026-06-23,56820,Delivered,1.0,1,20570,0,0,0,False,False,False,0,Low
+FKO000552,CUS00162,Ahmedabad,Books,2026-04-19,2026-04-22,2026-04-20,43718,Delivered,-2.0,2,20545,0,1,1,False,False,False,0,Low
+FKO001500,CUS00398,Jaipur,Appliances,2026-02-22,2026-03-02,2026-03-04,56185,Delivered,2.0,1,20534,0,1,0,False,False,False,0,Low
+FKO001409,CUS00516,Jaipur,Grocery,2026-08-05,2026-08-12,2026-08-13,58106,Delivered,1.0,2,20476,0,0,0,False,False,False,0,Low
+FKO000413,CUS00532,Delhi,Home & Kitchen,2026-05-04,2026-05-08,2026-05-09,47585,Delivered,1.0,1,20391,0,1,0,False,False,False,0,Low
+FKO001082,CUS00677,Noida,Grocery,2026-01-29,2026-01-31,,609,Pending,,2,19939,0,0,0,False,False,False,0,Low
+FKO001316,CUS00500,Mumbai,Home & Kitchen,2026-03-25,2026-04-01,2026-04-02,32327,Delivered,1.0,2,19935,0,0,0,False,False,False,0,Low
+FKO000560,CUS00618,Indore,Fashion,2026-02-08,2026-02-10,2026-02-11,7686,Delivered,1.0,1,19873,0,0,0,False,False,False,0,Low
+FKO000599,CUS00413,Jaipur,Grocery,2026-04-30,2026-05-07,,62863,Cancelled,,1,19666,0,0,0,False,False,False,0,Low
+FKO001024,CUS00686,Hyderabad,Books,2026-05-18,2026-05-23,2026-05-22,10598,Delivered,-1.0,1,19643,0,1,0,False,False,False,0,Low
+FKO000158,CUS00288,Hyderabad,Beauty,2026-07-26,2026-07-28,,42409,Cancelled,,1,19609,0,1,0,False,False,False,0,Low
+FKO001094,CUS00451,Indore,Books,2026-01-10,2026-01-17,2026-01-17,46993,Delivered,0.0,1,19330,0,1,1,False,False,False,0,Low
+FKO001075,CUS00192,Jaipur,Electronics,2026-04-23,2026-04-26,2026-04-26,59731,Delivered,0.0,1,19213,0,1,0,False,False,False,0,Low
+FKO000214,CUS00096,Kolkata,Fashion,2026-03-12,2026-03-17,,55359,Pending,,1,19136,0,1,0,False,False,False,0,Low
+FKO000182,CUS00635,Indore,Sports,2026-07-04,2026-07-12,2026-07-13,39949,Delivered,1.0,1,19003,0,1,1,False,False,False,0,Low
+FKO000993,CUS00741,Kolkata,Appliances,2026-02-27,2026-03-01,2026-02-28,42973,Delivered,-1.0,1,18935,0,0,0,False,False,False,0,Low
+FKO000387,CUS00092,Jaipur,Grocery,2026-08-11,2026-08-16,2026-08-19,9566,Delivered,3.0,1,18842,0,1,0,False,False,False,0,Low
+FKO000545,CUS00249,Lucknow,Electronics,2026-05-07,2026-05-15,2026-05-16,8134,Delivered,1.0,3,18724,0,0,0,False,False,False,0,Low
+FKO001357,CUS00463,Indore,Electronics,2026-05-09,2026-05-12,2026-05-15,38184,Delivered,3.0,1,18713,0,1,0,False,False,False,0,Low
+FKO001128,CUS00165,Bengaluru,Fashion,2026-04-12,2026-04-18,,33231,Pending,,1,18434,0,1,0,False,False,False,0,Low
+FKO000326,CUS00516,Pune,Electronics,2026-05-27,2026-06-04,,44351,Cancelled,,1,18295,0,0,0,False,False,False,0,Low
+FKO001576,CUS00377,Hyderabad,Grocery,2026-04-03,2026-04-09,,39721,Shipped,,1,18101,0,1,0,False,False,False,0,Low
+FKO000856,CUS00508,Ahmedabad,Electronics,2026-06-24,2026-07-01,2026-07-03,48364,Delivered,2.0,1,18041,0,1,0,False,False,False,0,Low
+FKO001400,CUS00550,Bengaluru,Books,2026-03-15,2026-03-22,2026-03-24,38135,Delivered,2.0,1,18024,0,0,0,False,False,False,0,Low
+FKO000692,CUS00634,Noida,Beauty,2026-07-09,2026-07-15,2026-07-15,51998,Delivered,0.0,1,17758,0,1,0,False,False,False,0,Low
+FKO000289,CUS00621,Hyderabad,Sports,2026-04-14,2026-04-16,2026-04-18,32241,Delivered,2.0,2,17610,0,1,0,False,False,False,0,Low
+FKO000357,CUS00424,Indore,Fashion,2026-07-25,2026-08-02,,40349,Pending,,2,17516,0,0,0,False,False,False,0,Low
+FKO001091,CUS00016,Lucknow,Appliances,2026-07-28,2026-07-30,,21757,Shipped,,2,17508,0,1,1,False,False,False,0,Low
+FKO000940,CUS00189,Hyderabad,Appliances,2026-03-22,2026-03-26,,32711,Cancelled,,1,17441,0,1,0,False,False,False,0,Low
+FKO001292,CUS00631,Jaipur,Electronics,2026-03-14,2026-03-17,2026-03-17,57328,Delivered,0.0,1,17409,0,1,0,False,False,False,0,Low
+FKO000524,CUS00698,Ahmedabad,Books,2026-05-07,2026-05-11,,476,Pending,,1,17239,0,1,0,False,False,False,0,Low
+FKO001411,CUS00070,Pune,Grocery,2026-02-24,2026-02-27,,20562,Delivered,,1,17211,0,1,0,False,False,False,0,Low
+FKO000728,CUS00018,Delhi,Grocery,2026-04-17,2026-04-21,2026-04-22,8422,Delivered,1.0,1,17071,0,1,1,False,False,False,0,Low
+FKO001491,CUS00617,Hyderabad,Grocery,2026-02-28,2026-03-02,2026-03-04,52608,Delivered,2.0,1,17020,0,0,0,False,False,False,0,Low
+FKO000942,CUS00733,Lucknow,Fashion,2026-03-15,2026-03-23,,36345,Cancelled,,1,16945,0,0,0,False,False,False,0,Low
+FKO001550,CUS00420,Jaipur,Grocery,2026-01-13,2026-01-17,,44355,Shipped,,1,16904,0,0,0,False,False,False,0,Low
+FKO000093,CUS00493,Bengaluru,Fashion,2026-08-10,2026-08-18,2026-08-19,22623,Delivered,1.0,2,16833,0,0,0,False,False,False,0,Low
+FKO001111,CUS00183,Pune,Grocery,2026-07-28,2026-08-01,2026-08-01,16164,Delivered,0.0,1,16801,0,1,0,False,False,False,0,Low
+FKO000427,CUS00292,Hyderabad,Books,2026-06-03,2026-06-07,2026-06-08,22671,Delivered,1.0,1,16800,0,1,0,False,False,False,0,Low
+FKO001266,CUS00389,Ahmedabad,Grocery,2026-02-18,2026-02-20,,52770,Shipped,,1,16716,0,0,0,False,False,False,0,Low
+FKO000142,CUS00625,Indore,Electronics,2026-06-30,2026-07-04,2026-07-06,50665,Delivered,2.0,1,16700,0,1,0,False,False,False,0,Low
+FKO000159,CUS00226,Delhi,Electronics,2026-05-27,2026-05-30,,34651,Cancelled,,1,16565,0,1,0,False,False,False,0,Low
+FKO000400,CUS00233,Pune,Sports,2026-06-29,2026-07-04,2026-07-06,533,Delivered,2.0,1,16388,0,1,0,False,False,False,0,Low
+FKO000875,CUS00502,Chennai,Fashion,2026-05-15,2026-05-21,2026-05-19,982,Delivered,-2.0,2,16174,0,0,0,False,False,False,0,Low
+FKO000437,CUS00021,Ahmedabad,Grocery,2026-05-22,2026-05-25,2026-05-25,42518,Delivered,0.0,1,16061,0,1,0,False,False,False,0,Low
+FKO000888,CUS00018,Chennai,Fashion,2026-07-15,2026-07-22,2026-07-23,29945,Delivered,1.0,1,16053,0,0,0,False,False,False,0,Low
+FKO000268,CUS00677,Delhi,Fashion,2026-01-17,2026-01-21,2026-01-23,60497,Delivered,2.0,1,15931,0,1,0,False,False,False,0,Low
+FKO000419,CUS00204,Kolkata,Grocery,2026-01-23,2026-01-27,2026-01-25,623,Delivered,-2.0,1,15867,0,0,0,False,False,False,0,Low
+FKO001228,CUS00332,Mumbai,Grocery,2026-03-22,2026-03-25,2026-03-25,15896,Delivered,0.0,1,15648,0,0,0,False,False,False,0,Low
+FKO000394,CUS00459,Jaipur,Electronics,2026-04-26,2026-05-03,,4896,Shipped,,1,15619,0,1,1,False,False,False,0,Low
+FKO000086,CUS00539,Delhi,Home & Kitchen,2026-05-06,2026-05-10,2026-05-09,24702,Delivered,-1.0,1,15535,0,0,0,False,False,False,0,Low
+FKO000181,CUS00266,Bengaluru,Appliances,2026-02-17,2026-02-19,2026-02-19,15183,Delivered,0.0,1,15518,0,0,0,False,False,False,0,Low
+FKO001426,CUS00604,Pune,Electronics,2026-04-30,2026-05-03,,50354,Cancelled,,2,15374,0,0,0,False,False,False,0,Low
+FKO000687,CUS00097,Kolkata,Fashion,2026-02-26,2026-03-06,2026-03-07,18680,Delivered,1.0,1,15320,0,1,1,False,False,False,0,Low
+FKO000721,CUS00101,Pune,Beauty,2026-06-11,2026-06-13,,17023,Shipped,,1,15024,0,1,1,False,False,False,0,Low
+FKO000399,CUS00661,Lucknow,Grocery,2026-03-30,2026-04-02,,53732,Pending,,3,14992,0,0,0,False,False,False,0,Low
+FKO000333,CUS00079,Bengaluru,Grocery,2026-06-15,2026-06-22,,38856,Shipped,,1,14954,0,0,0,False,False,False,0,Low
+FKO000966,CUS00154,Kolkata,Grocery,2026-04-22,2026-04-30,2026-05-01,63773,Delivered,1.0,1,14859,0,1,0,False,False,False,0,Low
+FKO000004,CUS00309,Jaipur,Electronics,2026-05-18,2026-05-23,,25821,Pending,,1,14785,0,1,0,False,False,False,0,Low
+FKO001380,CUS00367,Ahmedabad,Beauty,2026-04-16,2026-04-24,2026-04-25,54201,Delivered,1.0,2,14721,0,1,0,False,False,False,0,Low
+FKO000934,CUS00274,Mumbai,Electronics,2026-05-22,2026-05-24,2026-05-24,40713,Delivered,0.0,2,14619,0,0,0,False,False,False,0,Low
+FKO000992,CUS00570,Kolkata,Home & Kitchen,2026-01-06,2026-01-11,2026-01-09,22336,Delivered,-2.0,1,14475,0,0,0,False,False,False,0,Low
+FKO001512,CUS00134,Hyderabad,Appliances,2026-04-08,2026-04-13,2026-04-15,39141,Delivered,2.0,1,14321,0,1,0,False,False,False,0,Low
+FKO001169,CUS00643,Indore,Electronics,2026-06-02,2026-06-08,,35788,Shipped,,1,14029,0,1,1,False,False,False,0,Low
+FKO000772,CUS00139,Hyderabad,Beauty,2026-01-30,2026-02-07,,60113,Shipped,,1,14008,0,1,1,False,False,False,0,Low
+FKO000970,CUS00143,Lucknow,Books,2026-05-09,2026-05-14,2026-05-12,50543,Delivered,-2.0,1,13989,0,0,0,False,False,False,0,Low
+FKO001026,CUS00038,Bengaluru,Fashion,2026-01-06,2026-01-11,2026-01-11,44635,Delivered,0.0,1,13956,0,0,0,False,False,False,0,Low
+FKO001305,CUS00063,Chennai,Fashion,2026-07-04,2026-07-12,,44240,Cancelled,,1,13943,0,1,0,False,False,False,0,Low
+FKO001254,CUS00300,Lucknow,Home & Kitchen,2026-05-21,2026-05-25,2026-05-25,55181,Delivered,0.0,1,13943,0,0,0,False,False,False,0,Low
+FKO000549,CUS00024,Mumbai,Home & Kitchen,2026-01-17,2026-01-22,2026-01-22,26419,Delivered,0.0,3,13934,0,0,0,False,False,False,0,Low
+FKO000671,CUS00100,Lucknow,Home & Kitchen,2026-07-06,2026-07-09,2026-07-07,61991,Delivered,-2.0,2,13817,0,0,0,False,False,False,0,Low
+FKO000743,CUS00411,Kolkata,Home & Kitchen,2026-04-03,2026-04-11,2026-04-11,50966,Delivered,0.0,1,13811,0,0,0,False,False,False,0,Low
+FKO000903,CUS00176,Ahmedabad,Books,2026-01-07,2026-01-09,,45795,Cancelled,,1,13363,0,1,0,False,False,False,0,Low
+FKO001289,CUS00284,Indore,Home & Kitchen,2026-05-19,2026-05-21,2026-05-24,22347,Delivered,3.0,1,13337,0,1,1,False,False,False,0,Low
+FKO000312,CUS00674,Chennai,Beauty,2026-01-31,2026-02-02,2026-01-30,9120,Delivered,-3.0,1,13245,0,0,0,False,False,False,0,Low
+FKO000367,CUS00182,Chennai,Electronics,2026-02-03,2026-02-10,2026-02-10,16387,Delivered,0.0,1,13049,0,0,0,False,False,False,0,Low
+FKO000975,CUS00681,Mumbai,Home & Kitchen,2026-06-11,2026-06-13,2026-06-10,23290,Delivered,-3.0,1,13047,0,0,0,False,False,False,0,Low
+FKO000277,CUS00243,Delhi,Appliances,2026-05-08,2026-05-13,,34502,Shipped,,1,12795,0,0,0,False,False,False,0,Low
+FKO000255,CUS00416,Mumbai,Appliances,2026-06-02,2026-06-10,,30916,Shipped,,1,12756,0,1,1,False,False,False,0,Low
+FKO000230,CUS00750,Noida,Grocery,2026-04-28,2026-04-30,,41924,Cancelled,,1,12564,0,0,0,False,False,False,0,Low
+FKO001538,CUS00043,Bengaluru,Fashion,2026-07-30,2026-08-07,,44187,Pending,,1,12548,0,1,0,False,False,False,0,Low
+FKO000418,CUS00489,Bengaluru,Grocery,2026-06-15,2026-06-19,2026-06-16,59780,Delivered,-3.0,1,12273,0,0,0,False,False,False,0,Low
+FKO001295,CUS00553,Jaipur,Sports,2026-05-22,2026-05-26,2026-05-26,16792,Delivered,0.0,1,12243,0,0,0,False,False,False,0,Low
+FKO001176,CUS00298,Noida,Sports,2026-05-12,2026-05-17,2026-05-19,3283,Delivered,2.0,1,12124,0,1,0,False,False,False,0,Low
+FKO000207,CUS00428,Indore,Electronics,2026-06-03,2026-06-08,,8019,Cancelled,,1,12056,0,1,0,False,False,False,0,Low
+FKO001220,CUS00285,Indore,Appliances,2026-08-18,2026-08-21,2026-08-22,27829,Delivered,1.0,1,12039,0,1,1,False,False,False,0,Low
+FKO000621,CUS00558,Ahmedabad,Appliances,2026-02-10,2026-02-12,2026-02-14,4625,Delivered,2.0,2,11961,0,1,0,False,False,False,0,Low
+FKO000513,CUS00732,Lucknow,Books,2026-02-12,2026-02-20,2026-02-21,40194,Delivered,1.0,1,11828,0,1,0,False,False,False,0,Low
+FKO001246,CUS00518,Bengaluru,Appliances,2026-06-14,2026-06-21,2026-06-23,45450,Delivered,2.0,1,11717,0,0,0,False,False,False,0,Low
+FKO000316,CUS00173,Ahmedabad,Appliances,2026-06-20,2026-06-25,2026-06-22,48496,Delivered,-3.0,1,11600,0,0,0,False,False,False,0,Low
+FKO001258,CUS00477,Jaipur,Books,2026-05-06,2026-05-14,2026-05-15,28609,Delivered,1.0,1,11463,0,1,0,False,False,False,0,Low
+FKO000096,CUS00002,Indore,Home & Kitchen,2026-06-17,2026-06-21,,40240,Shipped,,1,11416,0,1,0,False,False,False,0,Low
+FKO000172,CUS00429,Delhi,Electronics,2026-06-09,2026-06-13,,22148,Shipped,,1,11313,0,1,0,False,False,False,0,Low
+FKO000021,CUS00710,Kolkata,Electronics,2026-04-08,2026-04-13,2026-04-15,1842,Delivered,2.0,1,11220,0,0,0,False,False,False,0,Low
+FKO000643,CUS00544,Pune,Books,2026-08-18,2026-08-22,2026-08-24,23427,Delivered,2.0,1,11158,0,0,0,False,False,False,0,Low
+FKO001122,CUS00124,Chennai,Beauty,2026-05-17,2026-05-23,2026-05-23,4886,Delivered,0.0,1,10934,0,1,0,False,False,False,0,Low
+FKO000335,CUS00380,Noida,Appliances,2026-02-25,2026-03-01,,22072,Shipped,,1,10666,0,0,0,False,False,False,0,Low
+FKO000603,CUS00329,Jaipur,Appliances,2026-06-14,2026-06-21,2026-06-22,11292,Delivered,1.0,1,10375,0,1,0,False,False,False,0,Low
+FKO001245,CUS00754,Ahmedabad,Appliances,2026-06-08,2026-06-14,,20275,Delivered,,1,10108,0,1,0,False,False,False,0,Low
+FKO000505,CUS00630,Ahmedabad,Home & Kitchen,2026-07-23,2026-07-28,2026-07-28,13648,Delivered,0.0,1,9958,0,0,0,False,False,False,0,Low
+FKO000774,CUS00445,Lucknow,Books,2026-05-19,2026-05-27,2026-05-27,20492,Delivered,0.0,1,9897,0,1,0,False,False,False,0,Low
+FKO000770,CUS00688,Bengaluru,Electronics,2026-08-04,2026-08-10,2026-08-11,39263,Delivered,1.0,1,9827,0,1,0,False,False,False,0,Low
+FKO000871,CUS00666,Kolkata,Home & Kitchen,2026-01-11,2026-01-16,2026-01-18,54109,Delivered,2.0,1,9614,0,1,0,False,False,False,0,Low
+FKO000554,CUS00524,Chennai,Home & Kitchen,2026-05-01,2026-05-06,2026-05-07,13976,Delivered,1.0,1,9601,0,1,1,False,False,False,0,Low
+FKO000154,CUS00597,Delhi,Electronics,2026-03-15,2026-03-18,2026-03-18,38253,Delivered,0.0,1,9573,0,0,0,False,False,False,0,Low
+FKO000840,CUS00382,Ahmedabad,Home & Kitchen,2026-02-22,2026-02-28,2026-03-02,45595,Delivered,2.0,1,9510,0,1,1,False,False,False,0,Low
+FKO000880,CUS00301,Indore,Home & Kitchen,2026-04-21,2026-04-27,2026-04-25,44738,Delivered,-2.0,1,9495,0,0,0,False,False,False,0,Low
+FKO000477,CUS00038,Hyderabad,Grocery,2026-02-02,2026-02-08,2026-02-09,39059,Delivered,1.0,1,9313,0,0,0,False,False,False,0,Low
+FKO000003,CUS00473,Pune,Books,2026-07-22,2026-07-29,,17142,Pending,,1,9213,0,1,0,False,False,False,0,Low
+FKO000854,CUS00646,Noida,Grocery,2026-07-06,2026-07-08,2026-07-05,32708,Delivered,-3.0,1,9079,0,0,0,False,False,False,0,Low
+FKO001583,CUS00428,Indore,Sports,2026-02-07,2026-02-11,2026-02-12,9230,Delivered,1.0,1,9029,0,1,0,False,False,False,0,Low
+FKO001027,CUS00650,Pune,Beauty,2026-01-05,2026-01-08,2026-01-08,10171,Delivered,0.0,1,8933,0,0,0,False,False,False,0,Low
+FKO001510,CUS00254,Lucknow,Books,2026-05-29,2026-06-05,2026-06-08,21899,Delivered,3.0,1,8775,0,0,0,False,False,False,0,Low
+FKO000907,CUS00212,Hyderabad,Sports,2026-05-23,2026-05-30,,28395,Shipped,,1,8761,0,0,0,False,False,False,0,Low
+FKO000248,CUS00477,Kolkata,Home & Kitchen,2026-04-06,2026-04-10,2026-04-11,40723,Delivered,1.0,1,8603,0,1,0,False,False,False,0,Low
+FKO000736,CUS00727,Delhi,Sports,2026-04-25,2026-04-29,2026-05-02,26342,Delivered,3.0,1,8423,0,0,0,False,False,False,0,Low
+FKO000812,CUS00429,Bengaluru,Sports,2026-01-22,2026-01-27,,58812,Pending,,1,8350,0,0,0,False,False,False,0,Low
+FKO000508,CUS00645,Ahmedabad,Home & Kitchen,2026-03-13,2026-03-16,2026-03-19,51302,Delivered,3.0,1,8131,0,0,0,False,False,False,0,Low
+FKO000013,CUS00636,Ahmedabad,Sports,2026-01-22,2026-01-24,2026-01-26,53362,Delivered,2.0,2,8077,0,0,0,False,False,False,0,Low
+FKO000373,CUS00712,Chennai,Electronics,2026-01-20,2026-01-28,,26753,Cancelled,,1,7923,0,1,0,False,False,False,0,Low
+FKO001164,CUS00544,Hyderabad,Home & Kitchen,2026-05-15,2026-05-20,2026-05-21,42853,Delivered,1.0,1,7783,0,0,0,False,False,False,0,Low
+FKO000722,CUS00323,Bengaluru,Grocery,2026-04-17,2026-04-22,2026-04-22,17959,Delivered,0.0,1,7597,0,0,0,False,False,False,0,Low
+FKO000506,CUS00025,Chennai,Grocery,2026-01-26,2026-01-31,2026-01-31,22932,Delivered,0.0,1,7471,0,1,1,False,False,False,0,Low
+FKO000625,CUS00321,Indore,Appliances,2026-07-11,2026-07-18,2026-07-18,60586,Delivered,0.0,1,7050,0,0,0,False,False,False,0,Low
+FKO000684,CUS00500,Bengaluru,Fashion,2026-01-18,2026-01-25,2026-01-28,12521,Delivered,3.0,1,6966,0,1,0,False,False,False,0,Low
+FKO000908,CUS00437,Lucknow,Sports,2026-07-21,2026-07-28,2026-07-30,41888,Delivered,2.0,1,6875,0,1,0,False,False,False,0,Low
+FKO000008,CUS00443,Kolkata,Fashion,2026-04-10,2026-04-17,,6386,Cancelled,,1,6818,0,1,0,False,False,False,0,Low
+FKO001303,CUS00035,Lucknow,Home & Kitchen,2026-02-12,2026-02-17,2026-02-18,22215,Delivered,1.0,1,6583,0,1,0,False,False,False,0,Low
+FKO000404,CUS00199,Delhi,Books,2026-04-05,2026-04-10,,53036,Cancelled,,1,6583,0,0,0,False,False,False,0,Low
+FKO000390,CUS00318,Noida,Sports,2026-01-12,2026-01-16,2026-01-17,45342,Delivered,1.0,1,6424,0,0,0,False,False,False,0,Low
+FKO000855,CUS00138,Hyderabad,Books,2026-01-29,2026-02-01,,39456,Pending,,1,6266,0,1,0,False,False,False,0,Low
+FKO000726,CUS00289,Kolkata,Home & Kitchen,2026-02-16,2026-02-18,,56530,Shipped,,1,5946,0,0,0,False,False,False,0,Low
+FKO000078,CUS00457,Pune,Books,2026-02-27,2026-03-02,2026-03-02,55054,Delivered,0.0,1,5934,0,0,0,False,False,False,0,Low
+FKO001271,CUS00143,Hyderabad,Books,2026-01-09,2026-01-13,2026-01-13,15764,Delivered,0.0,1,5893,0,0,0,False,False,False,0,Low
+FKO000974,CUS00498,Jaipur,Home & Kitchen,2026-07-31,2026-08-07,2026-08-07,60345,Delivered,0.0,1,5873,0,1,0,False,False,False,0,Low
+FKO001407,CUS00230,Pune,Books,2026-08-04,2026-08-11,,33824,Shipped,,1,5826,0,0,0,False,False,False,0,Low
+FKO001487,CUS00697,Mumbai,Beauty,2026-07-31,2026-08-05,2026-08-05,2391,Delivered,0.0,1,5748,0,0,0,False,False,False,0,Low
+FKO001374,CUS00115,Delhi,Sports,2026-03-01,2026-03-07,2026-03-08,10202,Delivered,1.0,1,5356,0,1,0,False,False,False,0,Low
+FKO000375,CUS00337,Ahmedabad,Books,2026-05-13,2026-05-18,2026-05-21,51786,Delivered,3.0,1,5342,0,1,1,False,False,False,0,Low
+FKO001346,CUS00321,Indore,Grocery,2026-03-20,2026-03-26,2026-03-27,32274,Delivered,1.0,1,5304,0,1,1,False,False,False,0,Low
+FKO000098,CUS00225,Pune,Electronics,2026-06-23,2026-06-27,,34429,Pending,,2,5151,0,0,0,False,False,False,0,Low
+FKO000030,CUS00256,Delhi,Books,2026-06-10,2026-06-18,,14534,Shipped,,1,5059,0,0,0,False,False,False,0,Low
+FKO001170,CUS00390,Noida,Electronics,2026-01-10,2026-01-15,,4954,Pending,,1,5013,0,0,0,False,False,False,0,Low
+FKO000510,CUS00132,Pune,Grocery,2026-04-24,2026-04-29,2026-05-02,48911,Delivered,3.0,1,5006,0,1,0,False,False,False,0,Low
+FKO000890,CUS00038,Bengaluru,Electronics,2026-07-25,2026-08-02,2026-08-05,40000,Delivered,3.0,1,4978,0,1,0,False,False,False,0,Low
+FKO000115,CUS00713,Kolkata,Electronics,2026-05-14,2026-05-16,,22361,Shipped,,1,4875,0,1,0,False,False,False,0,Low
+FKO000166,CUS00347,Mumbai,Sports,2026-06-09,2026-06-17,,34720,Delivered,,1,4795,0,0,0,False,False,False,0,Low
+FKO000673,CUS00434,Delhi,Grocery,2026-03-13,2026-03-18,,7231,Pending,,1,4534,0,1,0,False,False,False,0,Low
+FKO001422,CUS00383,Lucknow,Sports,2026-07-27,2026-07-30,,44289,Shipped,,1,4317,0,0,0,False,False,False,0,Low
+FKO001079,CUS00147,Pune,Fashion,2026-05-11,2026-05-17,,26781,Pending,,1,4173,0,1,0,False,False,False,0,Low
+FKO000915,CUS00433,Noida,Beauty,2026-06-05,2026-06-09,2026-06-09,15762,Delivered,0.0,1,4095,0,0,0,False,False,False,0,Low
+FKO001387,CUS00501,Kolkata,Beauty,2026-04-27,2026-05-04,2026-05-05,7290,Delivered,1.0,1,3769,0,1,1,False,False,False,0,Low
+FKO000126,CUS00100,Hyderabad,Home & Kitchen,2026-02-14,2026-02-21,,32761,Pending,,1,3758,0,0,0,False,False,False,0,Low
+FKO001130,CUS00631,Hyderabad,Sports,2026-06-23,2026-07-01,,15478,Pending,,1,3603,0,1,0,False,False,False,0,Low
+FKO001003,CUS00547,Pune,Electronics,2026-01-05,2026-01-07,2026-01-05,24105,Delivered,-2.0,1,3562,0,0,0,False,False,False,0,Low
+FKO001061,CUS00418,Lucknow,Electronics,2026-07-02,2026-07-05,,48196,Pending,,1,3345,0,1,0,False,False,False,0,Low
+FKO001425,CUS00375,Hyderabad,Fashion,2026-03-15,2026-03-23,,60407,Pending,,1,3093,0,0,0,False,False,False,0,Low
+FKO000455,CUS00085,Mumbai,Home & Kitchen,2026-06-18,2026-06-23,,48323,Cancelled,,1,3019,0,0,0,False,False,False,0,Low
+FKO000709,CUS00362,Bengaluru,Sports,2026-01-30,2026-02-01,2026-02-01,18051,Delivered,0.0,1,2914,0,1,1,False,False,False,0,Low
+FKO000858,CUS00271,Mumbai,Appliances,2026-03-22,2026-03-26,,52174,Shipped,,1,2879,0,0,0,False,False,False,0,Low
+FKO000923,CUS00148,Noida,Home & Kitchen,2026-01-22,2026-01-26,2026-01-25,55747,Delivered,-1.0,1,2762,0,0,0,False,False,False,0,Low
+FKO000639,CUS00052,Indore,Appliances,2026-01-16,2026-01-19,2026-01-20,35236,Delivered,1.0,1,2671,0,1,1,False,False,False,0,Low
+FKO001483,CUS00502,Lucknow,Appliances,2026-04-02,2026-04-07,2026-04-06,11871,Delivered,-1.0,1,2579,0,0,0,False,False,False,0,Low
+FKO001540,CUS00270,Chennai,Beauty,2026-05-25,2026-06-01,2026-06-02,34798,Delivered,1.0,1,2557,0,1,0,False,False,False,0,Low
+FKO000228,CUS00758,Lucknow,Appliances,2026-03-17,2026-03-22,2026-03-22,33665,Delivered,0.0,1,2552,0,0,0,False,False,False,0,Low
+FKO001443,CUS00378,Indore,Books,2026-08-17,2026-08-23,,17944,Pending,,1,2418,0,0,0,False,False,False,0,Low
+FKO001070,CUS00073,Kolkata,Appliances,2026-04-29,2026-05-03,,54967,Shipped,,1,2249,0,0,0,False,False,False,0,Low
+FKO000474,CUS00332,Bengaluru,Home & Kitchen,2026-07-09,2026-07-16,,29304,Shipped,,1,2047,0,0,0,False,False,False,0,Low
+FKO000628,CUS00163,Noida,Appliances,2026-08-06,2026-08-10,2026-08-10,9588,Delivered,0.0,1,2042,0,1,0,False,False,False,0,Low
+FKO000885,CUS00141,Jaipur,Home & Kitchen,2026-01-14,2026-01-17,,39375,Shipped,,1,1949,0,1,0,False,False,False,0,Low
+FKO001063,CUS00275,Indore,Fashion,2026-06-30,2026-07-05,2026-07-06,16690,Delivered,1.0,1,1913,0,0,0,False,False,False,0,Low
+FKO000170,CUS00027,Chennai,Fashion,2026-06-11,2026-06-18,2026-06-19,22716,Delivered,1.0,1,1865,0,0,0,False,False,False,0,Low
+FKO000620,CUS00428,Bengaluru,Fashion,2026-05-11,2026-05-16,2026-05-17,19137,Delivered,1.0,1,1845,0,0,0,False,False,False,0,Low
+FKO001423,CUS00500,Kolkata,Sports,2026-06-13,2026-06-21,2026-06-21,62174,Delivered,0.0,1,1726,0,1,0,False,False,False,0,Low
+FKO001098,CUS00293,Delhi,Appliances,2026-01-07,2026-01-15,2026-01-18,47534,Delivered,3.0,1,1586,0,0,0,False,False,False,0,Low
+FKO000305,CUS00360,Bengaluru,Fashion,2026-02-05,2026-02-12,2026-02-12,27271,Delivered,0.0,1,1578,0,1,0,False,False,False,0,Low
+FKO000746,CUS00656,Jaipur,Fashion,2026-07-28,2026-08-02,,59343,Pending,,1,1545,0,0,0,False,False,False,0,Low
+FKO001014,CUS00323,Noida,Books,2026-02-17,2026-02-19,2026-02-20,4760,Delivered,1.0,1,1502,0,0,0,False,False,False,0,Low
+FKO000664,CUS00657,Delhi,Sports,2026-01-13,2026-01-20,,31887,Delivered,,1,1408,0,1,1,False,False,False,0,Low
+FKO000329,CUS00709,Noida,Books,2026-03-28,2026-04-03,2026-04-04,49066,Delivered,1.0,1,1389,0,1,0,False,False,False,0,Low
+FKO001344,CUS00013,Delhi,Appliances,2026-03-24,2026-03-30,2026-03-31,60427,Delivered,1.0,1,1329,0,0,0,False,False,False,0,Low
+FKO000129,CUS00708,Chennai,Beauty,2026-02-16,2026-02-19,2026-02-21,29180,Delivered,2.0,1,1325,0,1,1,False,False,False,0,Low
+FKO001141,CUS00167,Lucknow,Grocery,2026-05-28,2026-06-05,2026-06-04,58329,Delivered,-1.0,1,1312,0,0,0,False,False,False,0,Low
+FKO000362,CUS00042,Kolkata,Appliances,2026-05-29,2026-05-31,2026-05-31,13347,Delivered,0.0,1,1289,0,0,0,False,False,False,0,Low
+FKO001457,CUS00421,Pune,Fashion,2026-06-11,2026-06-14,2026-06-14,3428,Delivered,0.0,1,1222,0,0,0,False,False,False,0,Low
+FKO001185,CUS00348,Hyderabad,Fashion,2026-05-09,2026-05-15,2026-05-15,59534,Delivered,0.0,1,1210,0,0,0,False,False,False,0,Low
+FKO000766,CUS00506,Noida,Grocery,2026-07-04,2026-07-06,2026-07-09,26966,Delivered,3.0,1,1187,0,1,0,False,False,False,0,Low
+FKO000739,CUS00532,Pune,Electronics,2026-01-12,2026-01-17,,47195,Cancelled,,1,630,0,1,0,False,False,False,0,Low
+FKO000042,CUS00116,Bengaluru,Home & Kitchen,2026-03-21,2026-03-24,,34221,Shipped,,1,522,0,1,1,False,False,False,0,Low
+FKO000990,CUS00144,Pune,Fashion,2026-02-25,2026-03-05,2026-03-06,42455,Delivered,1.0,1,412,0,1,0,False,False,False,0,Low
+FKO000867,CUS00599,Mumbai,Electronics,2026-06-21,2026-06-24,2026-06-25,34174,Delivered,1.0,1,313,0,1,1,False,False,False,0,Low
+FKO001535,CUS00478,Noida,Home & Kitchen,2026-07-26,2026-08-03,2026-08-03,53772,Delivered,0.0,1,258,0,0,0,False,False,False,0,Low
+FKO000607,CUS00094,Ahmedabad,Sports,2026-05-21,2026-05-26,,50034,Pending,,1,180,0,0,0,False,False,False,0,Low
+FKO000636,CUS00689,Hyderabad,Grocery,2026-04-19,2026-04-25,2026-04-24,47326,Delivered,-1.0,0,0,0,1,1,False,False,False,0,Low
+FKO001006,CUS00599,Pune,Fashion,2026-03-15,2026-03-18,2026-03-16,32511,Delivered,-2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000537,CUS00490,Indore,Grocery,2026-02-28,2026-03-07,2026-03-09,25328,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000409,CUS00754,Ahmedabad,Fashion,2026-05-31,2026-06-07,,12901,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO001158,CUS00232,Hyderabad,Fashion,2026-05-08,2026-05-10,,62007,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000825,CUS00060,Noida,Electronics,2026-04-01,2026-04-08,,25215,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO001201,CUS00594,Delhi,Books,2026-05-09,2026-05-16,,13295,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO001481,CUS00478,Indore,Appliances,2026-02-27,2026-03-03,2026-03-03,62062,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000378,CUS00606,Mumbai,Books,2026-04-10,2026-04-16,2026-04-18,39008,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000957,CUS00364,Indore,Home & Kitchen,2026-03-15,2026-03-21,2026-03-23,39245,Delivered,2.0,0,0,0,1,1,False,False,False,0,Low
+FKO000749,CUS00423,Pune,Home & Kitchen,2026-04-23,2026-04-29,2026-04-29,38549,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000186,CUS00227,Hyderabad,Sports,2026-06-06,2026-06-12,2026-06-13,3910,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001145,CUS00701,Jaipur,Grocery,2026-03-24,2026-03-28,2026-03-29,63433,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001074,CUS00042,Delhi,Electronics,2026-04-01,2026-04-05,2026-04-06,43128,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000253,CUS00098,Delhi,Fashion,2026-01-17,2026-01-23,2026-01-24,49342,Delivered,1.0,0,0,0,1,1,False,False,False,0,Low
+FKO001085,CUS00592,Jaipur,Fashion,2026-03-05,2026-03-11,,45368,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO000876,CUS00479,Pune,Electronics,2026-01-02,2026-01-08,,29267,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO000964,CUS00376,Chennai,Fashion,2026-05-22,2026-05-26,2026-05-26,36560,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001558,CUS00623,Delhi,Books,2026-08-08,2026-08-15,2026-08-14,2565,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001073,CUS00751,Pune,Appliances,2026-04-15,2026-04-19,2026-04-22,5120,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO001187,CUS00661,Bengaluru,Sports,2026-04-02,2026-04-08,,50350,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO001495,CUS00677,Jaipur,Fashion,2026-03-04,2026-03-10,2026-03-07,49963,Delivered,-3.0,0,0,0,1,0,False,False,False,0,Low
+FKO001569,CUS00587,Noida,Home & Kitchen,2026-04-07,2026-04-15,2026-04-15,9871,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000528,CUS00133,Bengaluru,Books,2026-03-02,2026-03-06,2026-03-06,23618,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000522,CUS00014,Bengaluru,Appliances,2026-04-15,2026-04-21,2026-04-20,19768,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000853,CUS00342,Jaipur,Fashion,2026-04-23,2026-04-29,,51134,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO001095,CUS00308,Delhi,Home & Kitchen,2026-06-17,2026-06-21,,3687,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO001451,CUS00292,Kolkata,Electronics,2026-06-05,2026-06-10,,30944,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000261,CUS00351,Noida,Appliances,2026-06-28,2026-07-03,2026-06-30,37864,Delivered,-3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000143,CUS00242,Indore,Home & Kitchen,2026-03-04,2026-03-08,2026-03-09,24123,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001186,CUS00521,Indore,Grocery,2026-07-30,2026-08-06,2026-08-09,45759,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO000633,CUS00584,Mumbai,Grocery,2026-02-10,2026-02-14,2026-02-14,25195,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000464,CUS00501,Jaipur,Sports,2026-07-05,2026-07-07,,55855,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000049,CUS00757,Chennai,Grocery,2026-06-05,2026-06-11,2026-06-09,24503,Delivered,-2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000697,CUS00715,Ahmedabad,Appliances,2026-03-03,2026-03-07,2026-03-07,35177,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000466,CUS00173,Jaipur,Books,2026-01-27,2026-02-03,2026-02-02,50862,Delivered,-1.0,0,0,0,1,1,False,False,False,0,Low
+FKO001037,CUS00281,Hyderabad,Fashion,2026-03-16,2026-03-21,2026-03-22,15698,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000978,CUS00345,Delhi,Home & Kitchen,2026-02-08,2026-02-10,2026-02-10,20776,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001486,CUS00176,Pune,Books,2026-03-23,2026-03-25,,31122,Pending,,0,0,0,1,0,False,False,False,0,Low
+FKO000788,CUS00729,Noida,Fashion,2026-08-17,2026-08-19,2026-08-20,28579,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000492,CUS00295,Hyderabad,Beauty,2026-05-03,2026-05-07,2026-05-08,4371,Delivered,1.0,0,0,0,1,1,False,False,False,0,Low
+FKO000493,CUS00501,Indore,Electronics,2026-04-08,2026-04-16,2026-04-18,62543,Delivered,2.0,0,0,0,1,1,False,False,False,0,Low
+FKO000882,CUS00179,Ahmedabad,Appliances,2026-02-18,2026-02-22,2026-02-22,40541,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000745,CUS00735,Pune,Appliances,2026-02-22,2026-03-02,2026-02-28,28508,Delivered,-2.0,0,0,0,1,0,False,False,False,0,Low
+FKO001315,CUS00672,Mumbai,Beauty,2026-07-12,2026-07-15,2026-07-18,44322,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000616,CUS00452,Mumbai,Appliances,2026-02-12,2026-02-20,2026-02-22,51762,Delivered,2.0,0,0,0,1,1,False,False,False,0,Low
+FKO001337,CUS00189,Bengaluru,Appliances,2026-06-03,2026-06-05,2026-06-06,9528,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000266,CUS00077,Ahmedabad,Electronics,2026-02-02,2026-02-08,2026-02-09,11107,Delivered,1.0,0,0,0,1,1,False,False,False,0,Low
+FKO001066,CUS00522,Hyderabad,Electronics,2026-03-21,2026-03-29,2026-04-01,8476,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO001355,CUS00588,Indore,Home & Kitchen,2026-03-18,2026-03-24,,38264,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO000790,CUS00175,Mumbai,Fashion,2026-06-14,2026-06-16,2026-06-17,52147,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000365,CUS00271,Jaipur,Beauty,2026-02-01,2026-02-09,,26030,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO001435,CUS00615,Ahmedabad,Sports,2026-06-29,2026-07-03,2026-07-06,29153,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO000001,CUS00684,Mumbai,Books,2026-02-21,2026-03-01,,30464,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO000613,CUS00418,Pune,Beauty,2026-07-05,2026-07-08,,31537,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000983,CUS00215,Lucknow,Fashion,2026-04-14,2026-04-20,2026-04-20,55977,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000184,CUS00367,Kolkata,Home & Kitchen,2026-06-05,2026-06-11,2026-06-11,28238,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001444,CUS00520,Jaipur,Books,2026-06-10,2026-06-15,2026-06-14,8918,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001236,CUS00137,Pune,Sports,2026-06-22,2026-06-24,,59792,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000203,CUS00268,Pune,Sports,2026-04-25,2026-04-28,2026-04-28,625,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001036,CUS00032,Jaipur,Fashion,2026-04-23,2026-04-29,2026-04-29,17258,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000412,CUS00444,Indore,Grocery,2026-05-11,2026-05-14,,17020,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000087,CUS00542,Hyderabad,Grocery,2026-04-14,2026-04-20,,38750,Pending,,0,0,0,1,0,False,False,False,0,Low
+FKO001545,CUS00430,Lucknow,Books,2026-08-14,2026-08-17,2026-08-17,19978,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001180,CUS00673,Pune,Appliances,2026-04-03,2026-04-05,2026-04-03,29492,Delivered,-2.0,0,0,0,1,0,False,False,False,0,Low
+FKO001298,CUS00434,Mumbai,Beauty,2026-05-05,2026-05-08,2026-05-10,41971,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000037,CUS00601,Jaipur,Electronics,2026-02-02,2026-02-10,,16642,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO001270,CUS00287,Mumbai,Home & Kitchen,2026-02-19,2026-02-23,,50530,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO001364,CUS00018,Pune,Books,2026-01-25,2026-01-29,2026-02-01,42462,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000369,CUS00157,Lucknow,Fashion,2026-02-07,2026-02-12,2026-02-12,46781,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000019,CUS00627,Lucknow,Grocery,2026-07-26,2026-07-31,2026-07-31,40310,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001221,CUS00005,Indore,Fashion,2026-05-19,2026-05-27,,25765,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO000421,CUS00729,Pune,Appliances,2026-07-31,2026-08-04,2026-08-03,36206,Delivered,-1.0,0,0,0,1,1,False,False,False,0,Low
+FKO000872,CUS00053,Pune,Books,2026-01-30,2026-02-01,2026-02-04,59816,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000811,CUS00508,Lucknow,Sports,2026-02-13,2026-02-15,,52419,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000029,CUS00028,Jaipur,Fashion,2026-01-01,2026-01-04,2026-01-01,5379,Delivered,-3.0,0,0,0,1,0,False,False,False,0,Low
+FKO001399,CUS00193,Hyderabad,Beauty,2026-04-10,2026-04-15,2026-04-15,12925,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000107,CUS00086,Jaipur,Books,2026-06-13,2026-06-19,2026-06-19,12340,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000675,CUS00673,Mumbai,Fashion,2026-02-17,2026-02-24,2026-02-27,12209,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000961,CUS00184,Mumbai,Sports,2026-01-30,2026-02-03,2026-02-04,39775,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000448,CUS00748,Hyderabad,Books,2026-05-14,2026-05-17,2026-05-17,55782,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000820,CUS00254,Delhi,Grocery,2026-08-13,2026-08-17,2026-08-20,25924,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000414,CUS00462,Indore,Electronics,2026-04-29,2026-05-06,2026-05-04,43497,Delivered,-2.0,0,0,0,1,1,False,False,False,0,Low
+FKO001575,CUS00041,Jaipur,Sports,2026-06-08,2026-06-16,2026-06-16,13411,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001599,CUS00450,Bengaluru,Fashion,2026-07-05,2026-07-13,,59082,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000577,CUS00683,Mumbai,Appliances,2026-04-20,2026-04-27,,16622,Pending,,0,0,0,1,0,False,False,False,0,Low
+FKO001519,CUS00038,Pune,Electronics,2026-05-26,2026-05-31,2026-05-31,22168,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001251,CUS00090,Chennai,Beauty,2026-03-11,2026-03-13,2026-03-14,10019,Delivered,1.0,0,0,0,1,1,False,False,False,0,Low
+FKO001103,CUS00249,Chennai,Sports,2026-04-11,2026-04-17,2026-04-14,62326,Delivered,-3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000434,CUS00537,Ahmedabad,Grocery,2026-06-21,2026-06-26,2026-06-27,34109,Delivered,1.0,0,0,0,1,1,False,False,False,0,Low
+FKO000190,CUS00514,Bengaluru,Home & Kitchen,2026-06-12,2026-06-14,2026-06-14,16509,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001120,CUS00610,Jaipur,Books,2026-01-22,2026-01-25,2026-01-28,63954,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO001223,CUS00730,Hyderabad,Beauty,2026-06-14,2026-06-18,,48041,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO000417,CUS00261,Kolkata,Sports,2026-02-16,2026-02-20,,11250,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000969,CUS00125,Jaipur,Appliances,2026-08-14,2026-08-17,2026-08-19,18299,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO001585,CUS00662,Ahmedabad,Beauty,2026-02-26,2026-03-01,,1119,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO001007,CUS00297,Noida,Grocery,2026-08-12,2026-08-17,,14008,Pending,,0,0,0,1,0,False,False,False,0,Low
+FKO000612,CUS00558,Indore,Sports,2026-03-23,2026-03-26,2026-03-25,35778,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000310,CUS00125,Indore,Home & Kitchen,2026-05-31,2026-06-07,,30627,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000843,CUS00168,Ahmedabad,Electronics,2026-02-21,2026-03-01,,62271,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000007,CUS00194,Jaipur,Books,2026-07-30,2026-08-01,2026-08-04,59198,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO001421,CUS00751,Indore,Fashion,2026-01-25,2026-02-01,,22040,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO001244,CUS00564,Mumbai,Books,2026-06-29,2026-07-05,,14494,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000784,CUS00710,Noida,Fashion,2026-05-28,2026-06-05,2026-06-06,47741,Delivered,1.0,0,0,0,1,1,False,False,False,0,Low
+FKO000402,CUS00171,Ahmedabad,Fashion,2026-03-19,2026-03-22,,52869,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO001362,CUS00493,Hyderabad,Beauty,2026-05-15,2026-05-17,2026-05-17,49137,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000576,CUS00606,Jaipur,Sports,2026-08-17,2026-08-21,,11276,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000431,CUS00362,Indore,Appliances,2026-03-24,2026-03-30,2026-04-01,59347,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000789,CUS00454,Hyderabad,Sports,2026-08-19,2026-08-25,2026-08-24,12763,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000363,CUS00096,Noida,Fashion,2026-03-25,2026-04-01,2026-04-01,3606,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000623,CUS00253,Noida,Beauty,2026-05-13,2026-05-20,2026-05-17,1891,Delivered,-3.0,0,0,0,1,1,False,False,False,0,Low
+FKO001269,CUS00636,Pune,Home & Kitchen,2026-01-07,2026-01-12,,29570,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO000072,CUS00176,Chennai,Fashion,2026-03-07,2026-03-10,2026-03-11,34112,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001192,CUS00362,Kolkata,Electronics,2026-06-09,2026-06-14,2026-06-16,55874,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000024,CUS00199,Hyderabad,Sports,2026-08-01,2026-08-07,2026-08-07,9323,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001521,CUS00236,Ahmedabad,Books,2026-08-11,2026-08-17,2026-08-19,43591,Delivered,2.0,0,0,0,1,1,False,False,False,0,Low
+FKO000460,CUS00090,Mumbai,Beauty,2026-07-18,2026-07-22,2026-07-24,6813,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO001139,CUS00651,Hyderabad,Home & Kitchen,2026-03-19,2026-03-25,2026-03-25,27651,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001278,CUS00270,Delhi,Home & Kitchen,2026-05-18,2026-05-23,2026-05-24,26122,Delivered,1.0,0,0,0,1,1,False,False,False,0,Low
+FKO000017,CUS00179,Lucknow,Electronics,2026-07-06,2026-07-10,,44614,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000904,CUS00518,Mumbai,Grocery,2026-05-12,2026-05-15,2026-05-15,2911,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001456,CUS00404,Noida,Appliances,2026-08-08,2026-08-10,,39348,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO001467,CUS00330,Ahmedabad,Electronics,2026-06-22,2026-06-28,2026-06-28,62024,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001553,CUS00459,Indore,Electronics,2026-03-10,2026-03-18,,333,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO000445,CUS00177,Indore,Appliances,2026-03-18,2026-03-20,,8316,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO000821,CUS00620,Ahmedabad,Beauty,2026-03-14,2026-03-21,,3408,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO001084,CUS00344,Mumbai,Home & Kitchen,2026-05-24,2026-06-01,2026-06-04,14270,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000646,CUS00610,Ahmedabad,Sports,2026-02-23,2026-02-28,2026-03-03,1401,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO001417,CUS00397,Delhi,Beauty,2026-03-09,2026-03-14,,17109,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO001205,CUS00218,Delhi,Electronics,2026-04-07,2026-04-09,2026-04-08,2184,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001232,CUS00280,Jaipur,Books,2026-08-06,2026-08-09,,5527,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO000839,CUS00014,Jaipur,Beauty,2026-06-10,2026-06-14,2026-06-14,19020,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000571,CUS00575,Delhi,Sports,2026-04-23,2026-05-01,2026-05-03,41215,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000046,CUS00050,Kolkata,Books,2026-06-01,2026-06-07,2026-06-08,49650,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001372,CUS00267,Noida,Home & Kitchen,2026-03-09,2026-03-12,2026-03-14,40925,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000564,CUS00713,Chennai,Sports,2026-02-07,2026-02-12,2026-02-13,2812,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001017,CUS00396,Chennai,Fashion,2026-03-26,2026-04-03,,45528,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000359,CUS00608,Chennai,Home & Kitchen,2026-03-21,2026-03-29,2026-03-28,34125,Delivered,-1.0,0,0,0,1,1,False,False,False,0,Low
+FKO001350,CUS00534,Pune,Beauty,2026-06-20,2026-06-23,2026-06-25,25374,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000802,CUS00464,Jaipur,Grocery,2026-06-20,2026-06-26,,50675,Pending,,0,0,0,1,0,False,False,False,0,Low
+FKO001496,CUS00662,Kolkata,Books,2026-06-15,2026-06-23,2026-06-24,58015,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000471,CUS00199,Lucknow,Beauty,2026-04-19,2026-04-21,,8992,Pending,,0,0,0,1,0,False,False,False,0,Low
+FKO001488,CUS00332,Lucknow,Appliances,2026-03-28,2026-03-30,2026-03-30,30929,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000676,CUS00544,Pune,Home & Kitchen,2026-01-22,2026-01-25,2026-01-27,16500,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO001166,CUS00046,Chennai,Grocery,2026-02-12,2026-02-14,2026-02-17,49370,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO000155,CUS00623,Jaipur,Electronics,2026-04-24,2026-04-26,2026-04-27,22910,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000374,CUS00575,Chennai,Appliances,2026-07-09,2026-07-14,2026-07-14,36103,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001345,CUS00129,Mumbai,Sports,2026-02-03,2026-02-06,2026-02-05,53917,Delivered,-1.0,0,0,0,1,1,False,False,False,0,Low
+FKO000482,CUS00603,Delhi,Fashion,2026-04-16,2026-04-22,2026-04-24,41563,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000632,CUS00428,Indore,Books,2026-05-17,2026-05-19,,40456,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO000103,CUS00147,Hyderabad,Home & Kitchen,2026-07-27,2026-08-02,2026-08-05,9060,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000527,CUS00380,Delhi,Grocery,2026-02-21,2026-02-26,,48416,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO001307,CUS00312,Pune,Electronics,2026-07-30,2026-08-03,,28322,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO000276,CUS00216,Indore,Sports,2026-08-08,2026-08-14,2026-08-15,38126,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001504,CUS00716,Mumbai,Home & Kitchen,2026-06-14,2026-06-17,2026-06-16,17304,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000656,CUS00724,Hyderabad,Appliances,2026-04-28,2026-05-02,,13748,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000813,CUS00725,Delhi,Sports,2026-05-13,2026-05-21,2026-05-21,28930,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000755,CUS00152,Chennai,Electronics,2026-01-13,2026-01-16,2026-01-19,32312,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO001450,CUS00415,Ahmedabad,Sports,2026-05-28,2026-06-05,2026-06-08,27035,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO001065,CUS00754,Mumbai,Fashion,2026-03-02,2026-03-05,,3963,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO001566,CUS00480,Jaipur,Electronics,2026-02-15,2026-02-20,2026-02-20,6704,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001224,CUS00435,Chennai,Home & Kitchen,2026-01-04,2026-01-07,2026-01-07,23190,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO001322,CUS00189,Mumbai,Books,2026-02-27,2026-03-03,,62493,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO001455,CUS00439,Bengaluru,Home & Kitchen,2026-04-20,2026-04-23,,23507,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000958,CUS00176,Indore,Grocery,2026-02-06,2026-02-08,2026-02-08,47254,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001375,CUS00061,Bengaluru,Grocery,2026-07-24,2026-07-29,2026-07-29,36332,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000083,CUS00150,Mumbai,Sports,2026-03-21,2026-03-23,,45481,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO001300,CUS00265,Pune,Grocery,2026-07-04,2026-07-08,2026-07-10,9345,Delivered,2.0,0,0,0,1,0,False,False,False,0,Low
+FKO000351,CUS00175,Indore,Beauty,2026-07-13,2026-07-20,2026-07-20,48989,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000704,CUS00397,Kolkata,Grocery,2026-06-29,2026-07-01,2026-07-02,451,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000710,CUS00379,Bengaluru,Electronics,2026-05-23,2026-05-27,2026-05-28,49294,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001124,CUS00638,Mumbai,Books,2026-03-04,2026-03-11,2026-03-11,27262,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000164,CUS00489,Kolkata,Books,2026-03-14,2026-03-17,2026-03-18,31036,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000368,CUS00381,Bengaluru,Electronics,2026-03-08,2026-03-13,,16015,Shipped,,0,0,0,1,1,False,False,False,0,Low
+FKO000167,CUS00242,Hyderabad,Grocery,2026-08-08,2026-08-15,2026-08-15,25870,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001522,CUS00203,Hyderabad,Books,2026-04-09,2026-04-13,,24032,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO001276,CUS00076,Ahmedabad,Electronics,2026-01-16,2026-01-20,,5120,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000091,CUS00164,Delhi,Grocery,2026-06-12,2026-06-15,2026-06-18,39121,Delivered,3.0,0,0,0,1,1,False,False,False,0,Low
+FKO000567,CUS00051,Jaipur,Beauty,2026-04-09,2026-04-12,2026-04-15,42232,Delivered,3.0,0,0,0,1,0,False,False,False,0,Low
+FKO000681,CUS00323,Kolkata,Grocery,2026-01-04,2026-01-09,2026-01-07,27561,Delivered,-2.0,0,0,0,1,1,False,False,False,0,Low
+FKO000512,CUS00158,Pune,Books,2026-03-05,2026-03-10,,23472,Pending,,0,0,0,1,1,False,False,False,0,Low
+FKO000479,CUS00429,Indore,Books,2026-05-23,2026-05-28,2026-05-28,16624,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO001384,CUS00026,Mumbai,Appliances,2026-07-22,2026-07-28,,26637,Pending,,0,0,0,1,0,False,False,False,0,Low
+FKO000317,CUS00444,Ahmedabad,Home & Kitchen,2026-04-25,2026-05-03,2026-05-04,6870,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000193,CUS00714,Bengaluru,Beauty,2026-06-20,2026-06-27,2026-06-27,60625,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000082,CUS00686,Delhi,Electronics,2026-06-27,2026-07-04,2026-07-03,1042,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001428,CUS00064,Lucknow,Books,2026-06-24,2026-07-01,,7690,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO000306,CUS00753,Jaipur,Electronics,2026-07-05,2026-07-08,,50282,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO001088,CUS00029,Ahmedabad,Electronics,2026-08-12,2026-08-16,,28425,Cancelled,,0,0,0,1,1,False,False,False,0,Low
+FKO000741,CUS00183,Hyderabad,Sports,2026-06-02,2026-06-05,2026-06-05,15003,Delivered,0.0,0,0,0,1,0,False,False,False,0,Low
+FKO000041,CUS00506,Lucknow,Books,2026-03-04,2026-03-09,,56138,Pending,,0,0,0,1,0,False,False,False,0,Low
+FKO000541,CUS00112,Mumbai,Grocery,2026-07-13,2026-07-18,,19232,Shipped,,0,0,0,1,0,False,False,False,0,Low
+FKO001476,CUS00143,Jaipur,Sports,2026-07-15,2026-07-20,2026-07-19,1496,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000034,CUS00234,Mumbai,Books,2026-06-03,2026-06-11,2026-06-10,2122,Delivered,-1.0,0,0,0,1,0,False,False,False,0,Low
+FKO000678,CUS00707,Chennai,Fashion,2026-07-11,2026-07-17,2026-07-17,31159,Delivered,0.0,0,0,0,1,1,False,False,False,0,Low
+FKO000125,CUS00278,Noida,Sports,2026-07-02,2026-07-07,,43468,Cancelled,,0,0,0,1,0,False,False,False,0,Low
+FKO001494,CUS00089,Chennai,Electronics,2026-03-08,2026-03-14,,36981,Delivered,,0,0,0,1,0,False,False,False,0,Low
+FKO000282,CUS00202,Bengaluru,Appliances,2026-07-10,2026-07-15,2026-07-16,59343,Delivered,1.0,0,0,0,1,0,False,False,False,0,Low
+FKO001570,CUS00222,Pune,Home & Kitchen,2026-01-23,2026-01-30,,43254,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000401,CUS00443,Kolkata,Appliances,2026-03-26,2026-03-29,2026-03-29,20154,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000931,CUS00633,Lucknow,Home & Kitchen,2026-04-04,2026-04-11,2026-04-08,18010,Delivered,-3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000677,CUS00478,Bengaluru,Appliances,2026-05-02,2026-05-06,2026-05-07,18954,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001226,CUS00651,Noida,Electronics,2026-05-18,2026-05-25,2026-05-28,13186,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000027,CUS00404,Jaipur,Home & Kitchen,2026-01-09,2026-01-16,,54182,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000081,CUS00001,Chennai,Books,2026-03-22,2026-03-26,2026-03-27,19465,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000630,CUS00194,Hyderabad,Fashion,2026-05-25,2026-05-30,2026-05-31,44482,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000264,CUS00684,Pune,Grocery,2026-05-30,2026-06-05,2026-06-05,1539,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000556,CUS00502,Indore,Appliances,2026-01-08,2026-01-15,,25250,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000690,CUS00543,Ahmedabad,Home & Kitchen,2026-03-16,2026-03-24,2026-03-24,7444,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001257,CUS00299,Hyderabad,Electronics,2026-04-08,2026-04-16,,10851,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001172,CUS00032,Chennai,Electronics,2026-06-12,2026-06-19,2026-06-21,11640,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000998,CUS00215,Hyderabad,Home & Kitchen,2026-04-01,2026-04-03,2026-04-03,15781,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000732,CUS00218,Kolkata,Appliances,2026-07-19,2026-07-26,,1499,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001235,CUS00643,Chennai,Grocery,2026-01-10,2026-01-18,,2676,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000502,CUS00752,Lucknow,Appliances,2026-01-10,2026-01-15,,39934,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000605,CUS00290,Hyderabad,Books,2026-06-22,2026-06-24,2026-06-26,27246,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001389,CUS00671,Indore,Beauty,2026-02-01,2026-02-03,2026-02-04,11548,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000272,CUS00458,Hyderabad,Grocery,2026-05-05,2026-05-11,,2483,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000320,CUS00369,Kolkata,Fashion,2026-07-22,2026-07-24,2026-07-24,44059,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000286,CUS00663,Hyderabad,Books,2026-08-16,2026-08-24,2026-08-23,4442,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001554,CUS00742,Indore,Home & Kitchen,2026-03-30,2026-04-03,2026-04-02,58541,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001339,CUS00631,Pune,Home & Kitchen,2026-03-03,2026-03-10,2026-03-12,55515,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000735,CUS00091,Ahmedabad,Beauty,2026-04-22,2026-04-25,2026-04-27,34286,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000737,CUS00188,Mumbai,Fashion,2026-04-04,2026-04-12,,53108,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001580,CUS00338,Jaipur,Fashion,2026-03-22,2026-03-24,2026-03-26,30691,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000274,CUS00730,Kolkata,Fashion,2026-06-29,2026-07-06,2026-07-06,58635,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001256,CUS00001,Indore,Books,2026-01-16,2026-01-19,,1517,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001078,CUS00450,Kolkata,Electronics,2026-06-13,2026-06-17,,24368,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000832,CUS00457,Hyderabad,Beauty,2026-02-24,2026-03-01,,47262,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001282,CUS00177,Jaipur,Beauty,2026-08-14,2026-08-16,,40660,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000384,CUS00154,Hyderabad,Appliances,2026-04-14,2026-04-17,2026-04-20,16728,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000951,CUS00444,Ahmedabad,Electronics,2026-07-01,2026-07-09,,42969,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000366,CUS00106,Lucknow,Home & Kitchen,2026-06-27,2026-06-29,2026-06-29,17375,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000450,CUS00584,Hyderabad,Beauty,2026-02-12,2026-02-14,2026-02-16,6448,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001314,CUS00456,Delhi,Home & Kitchen,2026-05-06,2026-05-12,2026-05-11,12362,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000651,CUS00529,Indore,Books,2026-05-15,2026-05-23,2026-05-24,51220,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000693,CUS00293,Kolkata,Sports,2026-04-23,2026-04-28,2026-04-28,45097,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001102,CUS00248,Delhi,Electronics,2026-06-04,2026-06-10,,56360,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001324,CUS00387,Jaipur,Appliances,2026-05-25,2026-05-27,2026-05-27,15862,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000944,CUS00113,Indore,Sports,2026-04-05,2026-04-12,2026-04-10,51435,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000553,CUS00334,Kolkata,Sports,2026-05-02,2026-05-09,2026-05-11,59865,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000307,CUS00080,Chennai,Home & Kitchen,2026-05-03,2026-05-09,2026-05-10,16739,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001587,CUS00238,Mumbai,Grocery,2026-04-28,2026-05-02,2026-05-02,11213,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000717,CUS00562,Hyderabad,Electronics,2026-02-14,2026-02-22,,42281,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000232,CUS00153,Hyderabad,Grocery,2026-06-21,2026-06-25,2026-06-25,51094,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000979,CUS00695,Delhi,Appliances,2026-04-15,2026-04-18,,3685,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000152,CUS00563,Delhi,Home & Kitchen,2026-03-11,2026-03-14,2026-03-12,1722,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001492,CUS00005,Chennai,Home & Kitchen,2026-06-13,2026-06-16,,34309,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000669,CUS00723,Noida,Appliances,2026-06-11,2026-06-17,2026-06-18,36410,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001222,CUS00117,Chennai,Beauty,2026-06-25,2026-06-28,2026-06-27,35164,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000491,CUS00328,Noida,Grocery,2026-06-15,2026-06-20,2026-06-19,60783,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000301,CUS00365,Hyderabad,Books,2026-06-30,2026-07-06,2026-07-06,13403,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001410,CUS00180,Hyderabad,Beauty,2026-04-26,2026-05-01,2026-05-01,5938,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001584,CUS00560,Noida,Beauty,2026-07-14,2026-07-16,2026-07-15,26606,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000725,CUS00006,Ahmedabad,Grocery,2026-06-09,2026-06-11,,19495,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001168,CUS00188,Chennai,Books,2026-01-28,2026-02-01,2026-02-01,14580,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000009,CUS00101,Lucknow,Beauty,2026-01-04,2026-01-09,2026-01-10,44412,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000270,CUS00551,Kolkata,Appliances,2026-05-11,2026-05-18,,16773,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000263,CUS00696,Pune,Grocery,2026-01-30,2026-02-01,2026-02-03,36280,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001231,CUS00250,Noida,Electronics,2026-07-07,2026-07-13,,45470,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000038,CUS00592,Noida,Beauty,2026-05-05,2026-05-11,,39413,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000194,CUS00420,Bengaluru,Electronics,2026-05-27,2026-05-29,,45722,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000343,CUS00560,Kolkata,Fashion,2026-07-20,2026-07-22,,26257,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000573,CUS00672,Noida,Electronics,2026-06-11,2026-06-18,2026-06-17,25877,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001557,CUS00075,Kolkata,Appliances,2026-04-01,2026-04-03,,4791,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000830,CUS00041,Bengaluru,Grocery,2026-04-29,2026-05-01,,40065,Delivered,,0,0,0,0,0,False,False,False,0,Low
+FKO000347,CUS00308,Chennai,Electronics,2026-03-23,2026-03-26,2026-03-27,19196,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000279,CUS00526,Pune,Home & Kitchen,2026-06-06,2026-06-11,2026-06-11,63020,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000162,CUS00032,Chennai,Appliances,2026-05-26,2026-05-30,2026-06-02,10307,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000645,CUS00749,Delhi,Electronics,2026-05-23,2026-05-31,2026-05-29,41400,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000939,CUS00308,Lucknow,Sports,2026-05-25,2026-05-27,2026-05-27,55329,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001144,CUS00681,Hyderabad,Grocery,2026-01-29,2026-02-01,,14368,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000680,CUS00463,Kolkata,Home & Kitchen,2026-05-04,2026-05-07,2026-05-08,21743,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000173,CUS00639,Kolkata,Grocery,2026-04-08,2026-04-15,2026-04-18,8650,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000733,CUS00447,Hyderabad,Home & Kitchen,2026-01-19,2026-01-22,2026-01-22,59785,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000604,CUS00222,Indore,Beauty,2026-06-20,2026-06-26,,22251,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001286,CUS00093,Noida,Grocery,2026-08-02,2026-08-07,2026-08-07,29222,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000916,CUS00144,Kolkata,Fashion,2026-02-07,2026-02-10,2026-02-09,10838,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000346,CUS00492,Hyderabad,Electronics,2026-06-02,2026-06-06,,5831,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001196,CUS00574,Bengaluru,Electronics,2026-03-18,2026-03-20,2026-03-20,52270,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000738,CUS00467,Hyderabad,Sports,2026-07-01,2026-07-09,,37805,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000432,CUS00590,Chennai,Electronics,2026-06-27,2026-07-02,2026-07-01,10463,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001248,CUS00675,Indore,Electronics,2026-07-08,2026-07-14,,8429,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000067,CUS00757,Chennai,Beauty,2026-04-02,2026-04-06,2026-04-07,7744,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001359,CUS00230,Bengaluru,Home & Kitchen,2026-06-02,2026-06-08,2026-06-11,57174,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000406,CUS00722,Delhi,Sports,2026-03-03,2026-03-07,2026-03-06,9010,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000020,CUS00536,Pune,Home & Kitchen,2026-08-07,2026-08-13,2026-08-15,58949,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000295,CUS00113,Hyderabad,Beauty,2026-02-04,2026-02-11,2026-02-11,9227,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001462,CUS00648,Hyderabad,Appliances,2026-01-02,2026-01-05,2026-01-06,33801,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001178,CUS00068,Lucknow,Grocery,2026-05-30,2026-06-05,2026-06-05,35260,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000240,CUS00445,Mumbai,Home & Kitchen,2026-08-14,2026-08-16,2026-08-18,39110,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001216,CUS00328,Lucknow,Fashion,2026-05-14,2026-05-18,,54359,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000260,CUS00264,Delhi,Books,2026-04-18,2026-04-25,,46266,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000224,CUS00379,Chennai,Fashion,2026-01-25,2026-01-28,2026-01-27,44143,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000328,CUS00490,Hyderabad,Fashion,2026-03-14,2026-03-18,,42016,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000205,CUS00726,Delhi,Grocery,2026-01-19,2026-01-24,,21680,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000284,CUS00619,Noida,Grocery,2026-01-27,2026-01-29,2026-01-30,41285,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000327,CUS00103,Bengaluru,Electronics,2026-08-15,2026-08-17,2026-08-18,5128,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000112,CUS00380,Ahmedabad,Books,2026-03-09,2026-03-15,2026-03-15,21648,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000045,CUS00477,Pune,Appliances,2026-04-04,2026-04-10,2026-04-11,9556,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001471,CUS00740,Lucknow,Electronics,2026-05-01,2026-05-08,2026-05-08,3811,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001306,CUS00078,Hyderabad,Grocery,2026-08-09,2026-08-13,2026-08-12,32789,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000535,CUS00370,Kolkata,Beauty,2026-07-13,2026-07-20,,3297,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001147,CUS00216,Noida,Appliances,2026-06-24,2026-06-29,2026-06-26,7468,Delivered,-3.0,0,0,0,0,0,False,False,False,0,Low
+FKO001093,CUS00070,Indore,Grocery,2026-05-23,2026-05-29,,44745,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001112,CUS00232,Lucknow,Electronics,2026-06-16,2026-06-22,2026-06-22,48698,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000256,CUS00014,Chennai,Appliances,2026-02-07,2026-02-10,,63490,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001123,CUS00486,Lucknow,Appliances,2026-05-03,2026-05-10,,59506,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000818,CUS00654,Bengaluru,Books,2026-07-24,2026-07-31,2026-07-30,14652,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000972,CUS00180,Indore,Appliances,2026-01-18,2026-01-21,,10656,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000771,CUS00509,Noida,Appliances,2026-03-17,2026-03-22,2026-03-24,12932,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000797,CUS00268,Bengaluru,Home & Kitchen,2026-07-07,2026-07-14,,61798,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001233,CUS00076,Indore,Fashion,2026-02-01,2026-02-08,,6427,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000235,CUS00719,Bengaluru,Home & Kitchen,2026-07-02,2026-07-10,2026-07-11,6170,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000221,CUS00011,Kolkata,Books,2026-06-05,2026-06-13,,17655,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO001326,CUS00715,Pune,Appliances,2026-02-26,2026-03-06,2026-03-08,29463,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000914,CUS00180,Mumbai,Home & Kitchen,2026-05-16,2026-05-20,2026-05-21,48543,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001493,CUS00590,Delhi,Books,2026-06-23,2026-06-26,2026-06-27,30308,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001501,CUS00114,Noida,Beauty,2026-05-26,2026-05-28,,2928,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO001497,CUS00311,Pune,Beauty,2026-08-13,2026-08-15,,53413,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000708,CUS00692,Mumbai,Electronics,2026-02-27,2026-03-06,2026-03-06,25203,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000089,CUS00519,Kolkata,Sports,2026-01-29,2026-02-05,,51743,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000130,CUS00579,Jaipur,Grocery,2026-08-14,2026-08-20,2026-08-22,59695,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000819,CUS00586,Lucknow,Grocery,2026-05-24,2026-05-26,2026-05-25,41365,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000648,CUS00069,Ahmedabad,Appliances,2026-08-02,2026-08-07,2026-08-09,49051,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000930,CUS00757,Ahmedabad,Electronics,2026-05-01,2026-05-05,2026-05-06,8088,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001321,CUS00190,Lucknow,Sports,2026-02-01,2026-02-06,,31220,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000076,CUS00325,Bengaluru,Fashion,2026-06-13,2026-06-19,,39233,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000487,CUS00532,Lucknow,Home & Kitchen,2026-03-21,2026-03-25,2026-03-25,11525,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001273,CUS00744,Lucknow,Appliances,2026-04-15,2026-04-17,2026-04-17,16548,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001021,CUS00232,Lucknow,Beauty,2026-02-08,2026-02-13,2026-02-13,19721,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000114,CUS00012,Ahmedabad,Fashion,2026-06-18,2026-06-21,2026-06-23,40806,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001579,CUS00336,Chennai,Grocery,2026-01-18,2026-01-23,,11593,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000104,CUS00692,Indore,Appliances,2026-06-25,2026-06-27,2026-06-27,41192,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001104,CUS00570,Indore,Beauty,2026-04-02,2026-04-06,2026-04-08,43172,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001365,CUS00755,Kolkata,Beauty,2026-08-16,2026-08-19,2026-08-17,3173,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001556,CUS00486,Hyderabad,Beauty,2026-06-12,2026-06-19,,27773,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000356,CUS00086,Delhi,Home & Kitchen,2026-06-16,2026-06-18,,29264,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000057,CUS00257,Ahmedabad,Fashion,2026-06-14,2026-06-17,2026-06-15,24553,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001212,CUS00278,Noida,Home & Kitchen,2026-02-01,2026-02-04,2026-02-06,29597,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001134,CUS00030,Hyderabad,Books,2026-04-16,2026-04-18,,36064,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000342,CUS00182,Chennai,Fashion,2026-01-15,2026-01-18,,17221,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000339,CUS00654,Lucknow,Books,2026-02-13,2026-02-21,,56898,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000578,CUS00244,Delhi,Electronics,2026-08-15,2026-08-23,2026-08-25,43338,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001029,CUS00349,Chennai,Appliances,2026-04-22,2026-04-26,2026-04-23,57144,Delivered,-3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000452,CUS00179,Lucknow,Home & Kitchen,2026-04-22,2026-04-27,,33812,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001243,CUS00209,Bengaluru,Books,2026-03-03,2026-03-09,2026-03-11,38549,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000641,CUS00028,Chennai,Grocery,2026-02-19,2026-02-21,2026-02-21,21832,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001077,CUS00501,Pune,Grocery,2026-01-03,2026-01-07,2026-01-08,20496,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000396,CUS00754,Indore,Beauty,2026-04-07,2026-04-11,2026-04-11,63061,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000566,CUS00436,Lucknow,Home & Kitchen,2026-05-10,2026-05-15,2026-05-16,29557,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000010,CUS00031,Ahmedabad,Books,2026-03-30,2026-04-06,,35527,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000058,CUS00065,Mumbai,Fashion,2026-05-20,2026-05-27,2026-05-28,3224,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000759,CUS00390,Lucknow,Sports,2026-07-07,2026-07-10,2026-07-10,8489,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000108,CUS00109,Delhi,Fashion,2026-06-01,2026-06-07,2026-06-07,54421,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000581,CUS00164,Pune,Beauty,2026-01-23,2026-01-31,,7741,Delivered,,0,0,0,0,0,False,False,False,0,Low
+FKO000442,CUS00178,Jaipur,Beauty,2026-07-19,2026-07-23,2026-07-23,11194,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001008,CUS00058,Lucknow,Electronics,2026-07-16,2026-07-18,2026-07-21,37693,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO001533,CUS00585,Lucknow,Grocery,2026-05-29,2026-06-06,,16105,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001485,CUS00487,Noida,Home & Kitchen,2026-08-01,2026-08-09,,5703,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001343,CUS00523,Indore,Beauty,2026-06-09,2026-06-11,2026-06-11,6086,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000886,CUS00136,Jaipur,Appliances,2026-01-08,2026-01-15,2026-01-15,57924,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000530,CUS00112,Chennai,Beauty,2026-06-23,2026-06-29,2026-07-01,48189,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000161,CUS00547,Indore,Appliances,2026-05-23,2026-05-26,2026-05-29,4896,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000782,CUS00105,Ahmedabad,Fashion,2026-02-03,2026-02-06,2026-02-07,46152,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000751,CUS00021,Chennai,Fashion,2026-01-17,2026-01-21,2026-01-21,47094,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000275,CUS00688,Indore,Sports,2026-01-28,2026-02-05,,7235,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001237,CUS00086,Delhi,Sports,2026-05-11,2026-05-15,2026-05-13,55487,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000547,CUS00172,Delhi,Sports,2026-01-22,2026-01-28,2026-01-28,15848,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000068,CUS00399,Indore,Grocery,2026-03-03,2026-03-06,,55429,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000059,CUS00419,Delhi,Books,2026-07-25,2026-07-30,2026-07-31,54861,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000429,CUS00730,Noida,Beauty,2026-02-12,2026-02-19,2026-02-18,48613,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000665,CUS00322,Noida,Electronics,2026-01-05,2026-01-10,2026-01-10,31208,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001319,CUS00384,Chennai,Grocery,2026-08-14,2026-08-21,2026-08-21,2682,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000237,CUS00203,Chennai,Beauty,2026-08-17,2026-08-24,2026-08-23,52187,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000666,CUS00162,Pune,Sports,2026-08-05,2026-08-10,2026-08-08,27624,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000168,CUS00407,Delhi,Electronics,2026-04-19,2026-04-27,2026-04-27,23596,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001342,CUS00093,Jaipur,Appliances,2026-01-27,2026-02-03,2026-02-03,37373,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000350,CUS00260,Lucknow,Home & Kitchen,2026-06-08,2026-06-11,2026-06-11,53988,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000563,CUS00550,Chennai,Fashion,2026-04-05,2026-04-12,,21412,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000841,CUS00335,Chennai,Books,2026-01-26,2026-02-03,2026-02-02,48483,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001058,CUS00709,Hyderabad,Home & Kitchen,2026-02-28,2026-03-04,2026-03-02,52209,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001523,CUS00279,Delhi,Grocery,2026-04-25,2026-05-02,,34042,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001369,CUS00386,Pune,Fashion,2026-04-22,2026-04-27,,40754,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000719,CUS00578,Indore,Appliances,2026-05-12,2026-05-16,2026-05-17,17912,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000829,CUS00474,Chennai,Beauty,2026-04-15,2026-04-20,,9852,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO001249,CUS00534,Kolkata,Beauty,2026-02-28,2026-03-04,2026-03-04,2869,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001505,CUS00618,Kolkata,Books,2026-01-22,2026-01-25,2026-01-28,54406,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000293,CUS00374,Pune,Books,2026-06-23,2026-07-01,,8222,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000102,CUS00603,Indore,Grocery,2026-08-08,2026-08-16,2026-08-19,39363,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO001336,CUS00562,Ahmedabad,Home & Kitchen,2026-05-29,2026-06-04,2026-06-03,37080,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000976,CUS00047,Kolkata,Home & Kitchen,2026-07-21,2026-07-27,,39115,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001424,CUS00411,Chennai,Electronics,2026-06-12,2026-06-14,,28270,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000864,CUS00186,Noida,Home & Kitchen,2026-08-06,2026-08-13,,40406,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001081,CUS00216,Lucknow,Fashion,2026-08-05,2026-08-13,,2334,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000157,CUS00488,Lucknow,Fashion,2026-06-15,2026-06-19,2026-06-20,4223,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000881,CUS00336,Jaipur,Beauty,2026-01-22,2026-01-24,2026-01-26,38165,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001396,CUS00367,Pune,Grocery,2026-01-01,2026-01-08,2026-01-08,5185,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000718,CUS00709,Lucknow,Electronics,2026-07-30,2026-08-07,,21186,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000116,CUS00495,Lucknow,Electronics,2026-06-01,2026-06-09,2026-06-10,10501,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001047,CUS00328,Pune,Home & Kitchen,2026-06-25,2026-07-02,2026-07-01,36536,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000561,CUS00671,Mumbai,Grocery,2026-04-26,2026-04-28,2026-04-28,6790,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001206,CUS00043,Noida,Beauty,2026-07-11,2026-07-16,2026-07-15,19853,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001190,CUS00632,Kolkata,Grocery,2026-01-23,2026-01-27,2026-01-29,38783,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001060,CUS00452,Pune,Beauty,2026-03-05,2026-03-13,2026-03-16,1716,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000850,CUS00698,Mumbai,Appliances,2026-02-03,2026-02-11,2026-02-09,61597,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000018,CUS00156,Mumbai,Books,2026-06-15,2026-06-23,,38338,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO000251,CUS00183,Mumbai,Sports,2026-05-02,2026-05-08,2026-05-09,51710,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000035,CUS00702,Delhi,Appliances,2026-04-30,2026-05-06,2026-05-06,40672,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001454,CUS00655,Chennai,Electronics,2026-06-02,2026-06-06,2026-06-06,52888,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000177,CUS00008,Noida,Grocery,2026-06-03,2026-06-07,2026-06-06,11238,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000222,CUS00669,Bengaluru,Books,2026-04-24,2026-04-28,2026-04-28,15444,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000245,CUS00536,Indore,Electronics,2026-05-23,2026-05-27,,59820,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000032,CUS00518,Hyderabad,Grocery,2026-07-27,2026-08-02,,9777,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001381,CUS00408,Jaipur,Books,2026-02-04,2026-02-08,,40357,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000785,CUS00743,Delhi,Books,2026-05-28,2026-06-02,,39560,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000319,CUS00286,Ahmedabad,Sports,2026-07-09,2026-07-12,,46303,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000210,CUS00416,Bengaluru,Books,2026-03-23,2026-03-28,,55059,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000615,CUS00581,Hyderabad,Books,2026-06-04,2026-06-06,,6190,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000052,CUS00075,Ahmedabad,Electronics,2026-02-25,2026-03-02,2026-03-02,14251,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000376,CUS00117,Mumbai,Home & Kitchen,2026-07-14,2026-07-18,2026-07-17,54258,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001161,CUS00176,Bengaluru,Grocery,2026-02-28,2026-03-04,2026-03-05,30486,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000424,CUS00122,Noida,Grocery,2026-06-03,2026-06-06,2026-06-06,29931,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000803,CUS00634,Kolkata,Home & Kitchen,2026-05-15,2026-05-19,2026-05-20,54517,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000900,CUS00445,Hyderabad,Sports,2026-01-17,2026-01-19,,23954,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001015,CUS00601,Hyderabad,Sports,2026-01-03,2026-01-06,2026-01-05,3472,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000352,CUS00553,Bengaluru,Fashion,2026-05-10,2026-05-15,2026-05-15,56926,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000917,CUS00154,Jaipur,Appliances,2026-05-27,2026-05-30,2026-05-29,58827,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000287,CUS00486,Delhi,Electronics,2026-08-12,2026-08-19,,42648,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000889,CUS00743,Kolkata,Sports,2026-06-30,2026-07-06,2026-07-07,11838,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000371,CUS00676,Mumbai,Home & Kitchen,2026-01-18,2026-01-20,2026-01-22,52487,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001229,CUS00094,Pune,Grocery,2026-01-29,2026-02-05,2026-02-05,19483,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000382,CUS00172,Mumbai,Books,2026-06-15,2026-06-23,2026-06-22,27687,Delivered,-1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001437,CUS00560,Lucknow,Electronics,2026-02-04,2026-02-11,2026-02-12,30079,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001379,CUS00476,Jaipur,Beauty,2026-08-01,2026-08-06,2026-08-08,59410,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000520,CUS00546,Chennai,Home & Kitchen,2026-06-07,2026-06-10,2026-06-11,38722,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001589,CUS00405,Mumbai,Sports,2026-01-04,2026-01-06,2026-01-06,55924,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001577,CUS00558,Pune,Appliances,2026-08-08,2026-08-11,,49226,Delivered,,0,0,0,0,0,False,False,False,0,Low
+FKO000309,CUS00372,Noida,Home & Kitchen,2026-04-05,2026-04-12,,57059,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000777,CUS00212,Jaipur,Beauty,2026-08-17,2026-08-21,2026-08-22,38640,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO000490,CUS00730,Indore,Sports,2026-06-07,2026-06-11,2026-06-09,30203,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000110,CUS00400,Chennai,Home & Kitchen,2026-07-08,2026-07-16,,15786,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000392,CUS00681,Chennai,Electronics,2026-08-08,2026-08-16,2026-08-14,42257,Delivered,-2.0,0,0,0,0,0,False,False,False,0,Low
+FKO000587,CUS00332,Hyderabad,Appliances,2026-07-03,2026-07-10,2026-07-13,3089,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO000105,CUS00519,Lucknow,Grocery,2026-03-30,2026-04-05,,62734,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO001427,CUS00563,Pune,Sports,2026-05-30,2026-06-06,,11940,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO000280,CUS00737,Delhi,Books,2026-05-01,2026-05-07,,44506,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001311,CUS00511,Bengaluru,Fashion,2026-08-18,2026-08-26,,32871,Cancelled,,0,0,0,0,0,False,False,False,0,Low
+FKO001028,CUS00158,Jaipur,Electronics,2026-05-06,2026-05-11,,11050,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000893,CUS00271,Noida,Home & Kitchen,2026-01-21,2026-01-24,,31411,Pending,,0,0,0,0,0,False,False,False,0,Low
+FKO001392,CUS00082,Delhi,Beauty,2026-06-26,2026-07-03,2026-07-03,30727,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001016,CUS00353,Noida,Home & Kitchen,2026-08-08,2026-08-11,2026-08-12,17281,Delivered,1.0,0,0,0,0,0,False,False,False,0,Low
+FKO001121,CUS00177,Delhi,Beauty,2026-04-19,2026-04-26,,37363,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO001129,CUS00573,Noida,Appliances,2026-01-19,2026-01-22,,48351,Shipped,,0,0,0,0,0,False,False,False,0,Low
+FKO000386,CUS00079,Delhi,Electronics,2026-05-29,2026-06-06,2026-06-06,27415,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO001263,CUS00121,Kolkata,Grocery,2026-03-01,2026-03-07,2026-03-07,18406,Delivered,0.0,0,0,0,0,0,False,False,False,0,Low
+FKO000714,CUS00151,Mumbai,Books,2026-03-08,2026-03-12,2026-03-14,18345,Delivered,2.0,0,0,0,0,0,False,False,False,0,Low
+FKO001191,CUS00336,Delhi,Appliances,2026-06-11,2026-06-19,2026-06-22,51095,Delivered,3.0,0,0,0,0,0,False,False,False,0,Low
+FKO001318,CUS00456,Mumbai,Fashion,2026-03-03,2026-03-10,,30561,Pending,,0,0,0,0,0,False,False,False,0,Low
