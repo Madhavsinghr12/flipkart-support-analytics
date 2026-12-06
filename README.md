@@ -218,6 +218,6 @@ Run all cells. The notebook rewrites the charts and both handover files under `r
 
 ## Author
 
-**Madhav Singh Rathore** — data analytics capstone project.
+**Madhav Singh Rathore** — 
 
 Released under the [MIT License](LICENSE).
